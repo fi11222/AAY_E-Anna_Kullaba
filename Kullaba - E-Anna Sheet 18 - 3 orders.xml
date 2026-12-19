@@ -1,0 +1,383 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna18">Sheet 18 — The Medieval Compromise — The Three Orders and the Archaic Regression of the West</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 18 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from medieval historiography, focusing on the intellectual milieu of the Carolingian renaissance, the Peace of God movement, and Dumézilian comparative mythology.</p>
+        <listEvent>
+          <event xml:id="Peace_of_God" notBefore="0989" notAfter="1050">
+            <label>Peace of God</label>
+            <desc>Ecclesiastical and popular movement (Pax Dei) initiated in late 10th-century Aquitaine to curb feudal violence.</desc>
+          </event>
+          <event xml:id="Truce_of_God" notBefore="1027" notAfter="1150">
+            <label>Truce of God</label>
+            <desc>Ecclesiastical movement (Treuga Dei) prohibiting private warfare on specified days and liturgical seasons.</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Vedas">
+            <title level="m">Vedas</title>
+            <note>Ancient Indo-Aryan sacred scriptures of early Vedic India (c. 1500–500 BCE).</note>
+          </bibl>
+          <bibl xml:id="Timaeus">
+            <author ref="Plato">Plato</author>
+            <title level="m" rend="italic">Timaeus</title>
+            <respStmt>
+              <resp>Translator</resp>
+              <persName ref="CALCIDIUS-Calcidius">Calcidius</persName>
+            </respStmt>
+            <note>Plato's cosmological dialogue, partially translated into Latin with commentary by Calcidius in the 4th century CE.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Jupiter">Jupiter</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Mars">Mars</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Quirinus">Quirinus</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Varuna">Varuna</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Flamen" rend="italic" xml:lang="la">flamines</term>
+          </item>
+          <item>
+            <term xml:id="Orator" rend="italic" xml:lang="la">oratores</term>
+          </item>
+          <item>
+            <term xml:id="Bellator" rend="italic" xml:lang="la">bellatores</term>
+          </item>
+          <item>
+            <term xml:id="Laboratores" xml:lang="la" rend="italic">laboratores</term>
+          </item>
+          <item>
+            <term xml:id="Druid">druid</term>
+          </item>
+          <item>
+            <term xml:id="Irish_Peregrini" rend="italic" xml:lang="la">peregrini</term>
+          </item>
+          <item>
+            <term xml:id="Lupanarium" xml:lang="la" rend="italic">lupanarium</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="BMAC">BMAC</term>
+          </item>
+          <item>
+            <term xml:id="Kavi" xml:lang="sa" rend="italic">kavi</term>
+          </item>
+          <item>
+            <term xml:id="Caliphate">Caliphates</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Hammurabi" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Hammurabi</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Babylon</placeName>
+              </addName>
+            </persName>
+            <birth notBefore="-1820" notAfter="-1800">c. 1810 BCE</birth>
+            <death when="-1750">c. 1750 BCE</death>
+          </person>
+          <person xml:id="Ashurbanipal" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Ashurbanipal</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Assyria</placeName>
+              </addName>
+            </persName>
+            <birth when="-0685">c. 685 BCE</birth>
+            <death when="-0631">c. 631 BCE</death>
+          </person>
+          <person xml:id="DUMEZIL-Georges" type="scholar">
+            <persName>
+              <forename type="first">Georges</forename>
+              <forename type="middle">Edmond</forename>
+              <forename type="middle">Raoul</forename>
+              <surname>Dumézil</surname>
+            </persName>
+            <birth when="1898-03-04"/>
+            <death when="1986-10-11"/>
+          </person>
+          <person xml:id="Justinian" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Justinian</forename>
+              <genName type="regnal">I</genName>
+              <addName type="epithet">the Great</addName>
+              <addName type="birth">Flavius Petrus Sabbatius</addName>
+              <addName type="regnal">Flavius Petrus Sabbatius Iustinianus</addName>
+            </persName>
+            <birth when="0482"/>
+            <death when="0565-11-14"/>
+          </person>
+          <person xml:id="Charlemagne" type="ruler">
+            <persName>
+              <roleName type="royal">King of the Franks and Emperor of the Romans</roleName>
+              <forename>Charlemagne</forename>
+              <addName type="latin">Carolus Magnus</addName>
+            </persName>
+            <birth notBefore="0747" notAfter="0748">c. 747–748</birth>
+            <death when="0814-01-28">28 January 814</death>
+            <note>Carolingian king of the Franks (r. 768–814) and of the Lombards (from 774), crowned Emperor of the Romans by Pope Leo III in Rome on 25 December 800.</note>
+          </person>
+          <person xml:id="HAIMO_OF_AUXERRE-Haimo" type="scholar">
+            <persName>
+              <forename>Haimo</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Auxerre">Auxerre</placeName>
+              </addName>
+            </persName>
+            <death when="0865">c. 865</death>
+          </person>
+          <person xml:id="HEIRIC_OF_AUXERRE-Heiric" type="scholar">
+            <persName>
+              <forename>Heiric</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Auxerre">Auxerre</placeName>
+              </addName>
+            </persName>
+            <birth when="0841"/>
+            <death when="0876"/>
+          </person>
+          <person xml:id="Saint-Germain" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Bishop</roleName>
+              <forename>Germain</forename>
+              <addName type="toponymic">
+                <nameLink>d'</nameLink>
+                <placeName ref="Auxerre">Auxerre</placeName>
+              </addName>
+              <addName type="birth" xml:lang="la">Germanus</addName>
+            </persName>
+            <birth when="0378">c. 378</birth>
+            <death when="0448-07-31"/>
+          </person>
+          <person xml:id="CALCIDIUS-Calcidius" type="scholar">
+            <persName>
+              <forename>Calcidius</forename>
+            </persName>
+            <note>4th-century CE Christian philosopher and translator of Plato's Timaeus.</note>
+          </person>
+          <person xml:id="PLINY-Pliny" type="scholar">
+            <persName>
+              <forename>Gaius</forename>
+              <surname>Plinius</surname>
+              <addName type="cognomen">Secundus</addName>
+              <addName type="epithet">the Elder</addName>
+            </persName>
+            <birth when="0023">23/24 CE</birth>
+            <death when="0079-08-24"/>
+          </person>
+          <person xml:id="ISIDORE_OF_SEVILLE-Isidore" type="scholar">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Archbishop</roleName>
+              <forename>Isidore</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Seville</placeName>
+              </addName>
+            </persName>
+            <birth when="0560">c. 560</birth>
+            <death when="0636-04-04"/>
+          </person>
+          <person xml:id="COLUMBANUS-Saint" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Abbot</roleName>
+              <forename>Columbanus</forename>
+            </persName>
+            <birth when="0543"/>
+            <death when="0615-11-23"/>
+          </person>
+          <person xml:id="ERIUGENA-John_Scottus" type="scholar">
+            <persName>
+              <forename>John</forename>
+              <addName type="toponymic">Scottus</addName>
+              <addName type="toponymic">Eriugena</addName>
+            </persName>
+            <birth when="0800">c. 800</birth>
+            <death when="0877">c. 877</death>
+          </person>
+          <person xml:id="Augustus" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Augustus</forename>
+              <addName type="birth">Gaius Octavius</addName>
+              <addName type="alias">Gaius Julius Caesar Octavianus</addName>
+            </persName>
+            <birth when="-0063-09-23">63 BCE</birth>
+            <death when="0014-08-19"/>
+          </person>
+          <person xml:id="Diocletian" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename type="first">Gaius</forename>
+              <forename type="middle">Aurelius</forename>
+              <surname>Valerius</surname>
+              <addName type="cognomen">Diocletianus</addName>
+              <addName type="birth">Diocles</addName>
+            </persName>
+            <birth when="0244-12-22">c. 244</birth>
+            <death when="0311-12-03">311/312</death>
+          </person>
+          <person xml:id="Constantine" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename type="first">Flavius</forename>
+              <forename type="middle">Valerius</forename>
+              <surname>Constantinus</surname>
+              <genName type="regnal">I</genName>
+              <addName type="epithet">the Great</addName>
+            </persName>
+            <birth when="0272-02-27">c. 272</birth>
+            <death when="0337-05-22"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+          <org xml:id="Franks" type="people">
+            <orgName>Franks</orgName>
+            <desc>Germanic confederation and early medieval people ruling Gaul and Francia.</desc>
+          </org>
+          <org xml:id="Merovingians" type="dynasty">
+            <orgName>Merovingians</orgName>
+            <desc>Frankish royal dynasty ruling from the mid-5th century until 751.</desc>
+          </org>
+          <org xml:id="Carolingians" type="dynasty">
+            <orgName>Carolingians</orgName>
+            <desc>Frankish imperial dynasty founded by Charles Martel and Pepin the Short, peaking under Charlemagne.</desc>
+          </org>
+          <org xml:id="Vikings" type="people">
+            <orgName>Vikings</orgName>
+            <desc>Norse seafaring raiders, traders, and settlers of the 8th–11th centuries.</desc>
+          </org>
+          <org xml:id="Indo-Aryans" type="people">
+            <orgName>Indo-Aryans</orgName>
+            <desc>Indo-Iranian peoples speaking Indo-Aryan languages who migrated into South Asia.</desc>
+          </org>
+          <org xml:id="Kievan_Rus" type="polity">
+            <orgName>Kievan Rus'</orgName>
+            <desc>East Slavic medieval federation centered on Kyiv (9th–13th centuries).</desc>
+          </org>
+          <org xml:id="Muscovy" type="polity">
+            <orgName>Grand Duchy of Moscow (Muscovy)</orgName>
+            <desc>Late medieval Russian principality centered on Moscow.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity, later seat of the Papacy.</desc>
+          </place>
+          <place xml:id="Kuru-Panchala" type="kingdom">
+            <placeName>Kuru-Panchala</placeName>
+            <desc>Archaic Vedic kingdom of northern India.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Sacred temple precinct of Inanna-Ishtar in Uruk; used analytically for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Sacred temple precinct of Anu in Uruk; used analytically for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Auxerre" type="city">
+            <placeName>Auxerre</placeName>
+            <desc>City in Burgundy, France, site of the Abbey of Saint-Germain d'Auxerre.</desc>
+          </place>
+          <place xml:id="Maykop" type="city">
+            <placeName>Maykop</placeName>
+            <desc>City in the North Caucasus giving its name to the Bronze Age Maykop culture.</desc>
+          </place>
+          <place xml:id="Byzantium" type="empire">
+            <placeName>Byzantium</placeName>
+            <desc>Eastern Roman (Byzantine) Empire centered on Constantinople.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="18" xml:id="Sheet_18_Medieval_Compromise">
+        <head>18. The Medieval Compromise: The Three Orders and the Archaic Regression of the West</head>
+
+        <div type="section" n="1">
+          <head>18.1 The Forgotten IE Roots of the <name ref="Rome">Roman</name> West</head>
+          <p>The emergence of a renewed trifunctional ideology in Western Europe during the Middle Ages was far from a given historical inevitability. For centuries, the <name ref="Rome">Roman</name> Empire had functioned much more like the highly centralized, bureaucratic Middle Eastern empires of <name ref="Hammurabi">Hammurabi</name> and <name ref="Ashurbanipal">Ashurbanipal</name> (see Sheets 3 and 6) than like the archaic, trifunctional <name ref="Kuru-Panchala">Kuru-Panchala</name> kingdom of <name ref="Vedas">Vedic</name> India (see Sheet 5). The <name ref="Proto-Indo-European">Indo-European</name> roots of <name ref="Rome">Rome</name> were deeply buried in religious remnants that had been almost universally forgotten—such as the three major <term rend="italic" xml:lang="la" ref="Flamen">flamines</term> and the mythological accounts of the early kings of <name ref="Rome">Rome</name>.<note place="foot"><bibl><author ref="DUMEZIL-Georges">Georges Dumézil</author>, <title level="m" rend="italic">Archaic Roman Religion</title>, trans. Philip Krapp (<pubPlace>Baltimore</pubPlace>: <publisher>Johns Hopkins University Press</publisher>, <date when="1996">1996</date>), pp. <citedRange unit="page">148-151</citedRange>.</bibl> <name ref="DUMEZIL-Georges">Dumézil</name> meticulously excavated these fossilized <name ref="Proto-Indo-European">Indo-European</name> remnants from the bedrock of <name ref="Rome">Roman</name> antiquarianism. He demonstrated that the archaic triad of <name ref="Jupiter">Jupiter</name>, <name ref="Mars">Mars</name>, and <name ref="Quirinus">Quirinus</name>, served by the three <term ref="Flamen" xml:lang="la" rend="italic">flamines maiores</term>, perfectly preserved the original trifunctional ideology before it was functionally buried by later <name ref="Rome">Roman</name> syncretism and legalism.</note></p>
+
+          <p>For centuries after the fall of the Western <name ref="Rome">Roman</name> Empire, the intellectual elite of the West (primarily the bishops and abbots) continued to think along the strict clergy/laity dichotomy they shared with the <name ref="Rome">Roman</name> rump state in the East. The Byzantine Empire's <name ref="E-Anna">E-Anna</name>/<name ref="Kullaba">Kullaba</name> synthesis, operating in the covert sphere under <name ref="Justinian">Justinian</name> (see Sheet 17), owed absolutely nothing to <name ref="Proto-Indo-European">Indo-European</name> trifunctional precedents. It was fundamentally a continuation of the Mesopotamian dual sovereignty model applied to a highly developed, bureaucratic Mediterranean state.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>18.2 The Bankruptcy of the Centralized Imperial Model</head>
+          <p>In the West, however, the material and demographic realities no longer supported such a massive administrative apparatus. Despite this, Western European clerics continued for four centuries to attempt to recreate a central authority on the classical Imperial model, aggressively patronizing the <name xml:id="Franks" type="people">Frankish</name> state under the <name ref="Merovingians">Merovingians</name><note place="foot">For the symbiotic relationship between the early medieval Church and the <name ref="Merovingians">Merovingian</name> dynasty, wherein bishops and monks actively legitimized <name ref="Franks">Frankish</name> martial supremacy in exchange for state protection and patronage, see <bibl><author xml:id="WALLACE_HADRILL-J_M">J. M. Wallace-Hadrill</author>, <title level="m" rend="italic">The Frankish Church</title> (<pubPlace>Oxford</pubPlace>: <publisher>Clarendon Press</publisher>, <date when="1983">1983</date>), pp. <citedRange unit="page">55-74</citedRange></bibl>.</note> and subsequently the <name xml:id="Carolingians" type="people">Carolingians</name>.<note place="foot">The Carolingian alliance culminated in the papal coronation of <name xml:id="Charlemagne" type="ruler">Charlemagne</name> in 800 CE, representing a concerted ideological effort by the Latin Church to resurrect a unified, centralized Christian <name ref="Rome">Roman</name> Empire. See <bibl><author xml:id="MCKITTERICK-Rosamond">Rosamond McKitterick</author>, <title level="m" rend="italic">The Frankish Kingdoms under the Carolingians, 751-987</title> (<pubPlace>London</pubPlace>: <publisher>Longman</publisher>, <date when="1983">1983</date>), pp. <citedRange unit="page">106-124</citedRange></bibl>.</note> They sought a singular, powerful monarch who could act as the secular arm of the Church's <name ref="Kullaba">Kullaba</name>.</p>
+
+          <p>By the middle of the 9th century, the thermodynamic bankruptcy of that strategy was painfully apparent.<note place="foot">On the rapid disintegration of the Carolingian imperial project, culminating in the Treaty of Verdun (843) and the subsequent inability of the central monarchy to maintain structural cohesion or defend ecclesiastical institutions from external raids and internal aristocratic predation, see <bibl><author xml:id="FICHTENAU-Heinrich">Heinrich Fichtenau</author>, <title level="m" rend="italic">The Carolingian Empire: The Age of Charlemagne</title>, trans. Peter Munz (<pubPlace>Oxford</pubPlace>: <publisher>Basil Blackwell</publisher>, <date when="1957">1957</date>), pp. <citedRange unit="page">177-188</citedRange></bibl>.</note> The Carolingian Empire had dissolved into brutal civil war. Worst of all, the central royal authority was proving structurally unable to protect the Church—not to mention the agrarian populace—against the highly decentralized, highly mobile, and constantly shifting menace of the <name type="people" xml:id="Vikings">Vikings</name>.<note place="foot"><bibl><author xml:id="BLOCH-Marc">Marc Bloch</author>, <title level="m" rend="italic">Feudal Society</title>, trans. L. A. Manyon (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="1961">1961</date>), pp. <citedRange unit="page">15-38</citedRange></bibl>. Bloch details how the devastating psychological and institutional impact of the Viking raids exposed the utter inability of the Carolingian central authority to defend its territories, accelerating the fragmentation of power into localized hands.</note> The centralized state had failed, and the local populations were left entirely at the mercy of localized, heavily armed strongmen.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>18.3 The Monks of <name xml:id="Auxerre" type="place">Auxerre</name> and the Irish Transmission</head>
+          <p>This profound existential and institutional crisis prompted two <name ref="Franks">Frankish</name> monks from <name ref="Auxerre">Auxerre</name>—<name type="prophet" xml:id="HAIMO_OF_AUXERRE-Haimo">Haimo</name> and his pupil <name type="prophet" xml:id="HEIRIC_OF_AUXERRE-Heiric">Heiric</name>—to conceptually reinvent the archaic <name ref="Proto-Indo-European">Indo-European</name> trifunctional structure. They articulated society not as a binary of clergy and laity, but as a functionally interdependent triplet: the <term rend="italic" xml:lang="la" ref="Orator">oratores</term> (those who pray), the <term rend="italic" xml:lang="la" ref="Bellator">bellatores</term> (those who fight), and the <term xml:lang="la" rend="italic" xml:id="Laboratores">laboratores</term> (those who work).<note place="foot"><bibl><author xml:id="DUBY-Georges">Georges Duby</author>, <title level="m" rend="italic">The Three Orders: Feudal Society Imagined</title>, trans. Arthur Goldhammer (<pubPlace>Chicago</pubPlace>: <publisher>University of Chicago Press</publisher>, <date when="1980">1980</date>), pp. <citedRange unit="page">99-109</citedRange></bibl>. Duby definitively traces the earliest explicit medieval formulations of this trifunctional schema to the intellectual milieu of the Abbey of <name xml:id="Saint-Germain" type="prophet">Saint-Germain</name> d'Auxerre in the 9th century, well before its famous articulation by Adalbero of Laon and Gerard of Cambrai in the 11th century, who had long been thought of as the initiators of the three orders ideology.</note></p>
+
+          <p>As previously established, the Romans had lost all conscious awareness of <name ref="Proto-Indo-European">Indo-European</name> trifunctionality. The <name ref="Franks">Frankish</name> monks possessed only very diluted, textual echoes of it: primarily through a Latin translation of Plato's <name type="source" xml:id="Timaeus">Timaeus</name> by the late antique philosopher <name type="prophet" xml:id="CALCIDIUS-Calcidius">Calcidius</name>, and the <name type="source" xml:id="PLINY-Pliny">Plinian</name> social triplet of <hi rend="italic" xml:lang="la">senatores</hi>, <hi rend="italic" xml:lang="la">equites</hi>, and <hi rend="italic" xml:lang="la">plebs</hi> transmitted through the encyclopedic works of <name type="prophet" xml:id="ISIDORE_OF_SEVILLE-Isidore">Isidore of Seville</name>. However, this sparse textual transmission has led historians to posit a much more direct, cultural return of trifunctional thinking to the continent via Irish monastic networks.<note place="foot">Ireland, having never been conquered or administratively homogenized by the <name ref="Rome">Roman</name> Empire, retained its pristine, archaic <name ref="Proto-Indo-European">Indo-European</name> tripartite social structure (<term ref="Druid">druid</term>/filid, flaith, bóaire). See <bibl><author xml:id="REES-Alwyn">Alwyn Rees</author> and <author xml:id="REES-Brinley">Brinley Rees</author>, <title level="m" rend="italic">Celtic Heritage: Ancient Tradition in Ireland and Wales</title> (<pubPlace>London</pubPlace>: <publisher>Thames and Hudson</publisher>, <date when="1961">1961</date>), pp. <citedRange unit="page">112-118</citedRange></bibl>. Irish monastic foundations across the continent acted as vectors for this un-Romanized intellectual memory.</note> Irish monks had been highly active in the region of <name ref="Auxerre">Auxerre</name> since the 6th century, and they exerted a profound intellectual influence specifically at the Abbey of <name ref="Saint-Germain">Saint-Germain</name> d'Auxerre to which <name ref="HAIMO_OF_AUXERRE-Haimo">Haimo</name> and <name ref="HEIRIC_OF_AUXERRE-Heiric">Heiric</name> belonged.<note place="foot"><bibl><author xml:id="RICHE-Pierre">Pierre Riché</author>, <title level="m" rend="italic">Education and Culture in the Barbarian West, Sixth Through Eighth Centuries</title>, trans. John J. Contreni (<pubPlace>Columbia</pubPlace>: <publisher>University of South Carolina Press</publisher>, <date when="1976">1976</date>), pp. <citedRange unit="page">324-336</citedRange></bibl>. Riché details the extensive intellectual networks and cultural influence of Irish and insular monks on the Carolingian continent, establishing them as key vectors for archaic, non-Romanized conceptual frameworks.</note></p>
+
+          <p>Interestingly, this shows that the Irish influence<note place="foot">For a comprehensive account of the enduring intellectual and theological impact of the Irish diaspora (<term xml:id="Irish_Peregrini" rend="italic" xml:lang="la">peregrini</term>) across continental Europe, evolving from the rigorous monastic asceticism of <name ref="COLUMBANUS-Saint">Columbanus</name> in the <name ref="Merovingians">Merovingian</name> era to the sophisticated philosophical contributions of figures like <name type="prophet" xml:id="ERIUGENA-John_Scottus">John Scottus Eriugena</name> in the Carolingian court, see <bibl><author xml:id="O_CROININ-Daibhi">Dáibhí Ó Cróinín</author>, <title level="m" rend="italic">Early Medieval Ireland, 400-1200</title> (<pubPlace>London</pubPlace>: <publisher>Longman</publisher>, <date when="1995">1995</date>), pp. <citedRange unit="page">195-232</citedRange></bibl>.</note> on the continent had shifted from chastising the <name ref="Merovingians">Merovingian</name> court as a <q xml:lang="la" rend="italic"><term ref="Lupanarium" xml:lang="la" rend="italic">lupanarium</term></q> (as St. <name ref="COLUMBANUS-Saint">Columbanus</name> did in the 6th century) to advising a return to a much more modest, functional equilibrium by the mid-9th century. During the earlier period, Irish missionaries operated as radical outsiders, launching blistering moral critiques against the overtly <term ref="Ishtarian">Ishtarian</term> excesses of the ascendant <name ref="Franks">Frankish</name> warlords in an attempt to achieve a total moral purification of the <term ref="BDMB">BDMB</term> archetype. However, three centuries later, the geopolitical landscape had catastrophically deteriorated. The grand strategy of resurrecting a centralized, Christianized <name ref="Rome">Roman</name> Empire—the Carolingian project—had ended in bankruptcy, dissolving into bitter civil wars and dynastic fracturing. Concurrently, the social positioning of the Irish intellectual diaspora had fundamentally changed; they were no longer wandering ascetics crying in the wilderness, but established masters operating within the prestigious monastic <hi rend="italic" xml:lang="la">scriptoria</hi> of the Carolingian heartland. As the central state evaporated under the relentless pressure of Viking raids and internal collapse, these monks recognized that moral perfectionism was a luxury they could no longer afford. Survival required a pragmatic, localized containment strategy. The trifunctional model was thus deployed not to purify the state, but to functionally harness and limit the violence of the localized <term rend="italic" xml:lang="la" ref="Bellator">bellatores</term>, ensuring the immediate physical survival of the Church and the peasantry.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>18.4 Archaic Regression and the Coalitions of the Meek</head>
+          <p>In adopting this trifunctional model, Western Europe effectively bypassed the <name ref="Augustus">Augustan</name>, <name xml:id="Diocletian" type="ruler">Diocletianic</name>, and <name ref="Constantine">Constantinian</name> syntheses, returning to a much more primitive, decentralized version of the dual sovereignty engine. In many ways, it was a profound historical regression—a return to the sociological landscape of the <term ref="BMAC">BMAC</term> <term ref="Kavi" xml:lang="sa" rend="italic">kavi</term>s introducing <name ref="Varuna">Varuna</name> (see Sheet 4) to sedate early <name ref="Indo-Aryans">Indo-Aryan</name> warbands, or even further back to the ancient poet-seers who had originally invented <name ref="Proto-Indo-European">Proto-Indo-European</name> trifunctionality in the 4th millennium BCE somewhere north of <name xml:id="Maykop" type="place">Maykop</name>.</p>
+
+          <p>This ideological regression, however, provided a brilliantly effective survival mechanism. By explicitly defining the <term rend="italic" xml:lang="la" ref="Bellator">bellatores</term> as a distinct, specialized caste with specific cosmic duties (protecting the Church and the poor), the <name ref="Kullaba">Kullaba</name> localized its containment strategy. This schema enabled the Western Church to mobilize local <q>coalitions of the meek</q> on the exact model of the old <name ref="Proto-Indo-European">PIE</name> village elders. When the localized <name ref="E-Anna">E-Anna</name> warlords (the castellans and rogue knights) overstepped their boundaries, the clergy federated the <term rend="italic" xml:lang="la" ref="Laboratores">laboratores</term> (the peasantry) to collectively demand thermodynamic regulation. This was spectacularly actualized in the <name xml:id="Peace_of_God" type="event">Peace of God</name> and <name type="event" xml:id="Truce_of_God">Truce of God</name> movements of the High Middle Ages, where bishops literally marshaled massive crowds of commoners and holy relics to force warlords to swear oaths of non-violence.<note place="foot">For the Church's mobilization of the masses against the unchecked mimetic violence of the feudal warlords, see <bibl><author xml:id="BISSON-Thomas_N">Thomas N. Bisson</author>, <title level="a">The 'Feudal Revolution'</title>, <title level="j" rend="italic">Past &amp; Present</title> <biblScope unit="volume">142</biblScope> (<date when="1994">1994</date>): <citedRange unit="page">6-42</citedRange></bibl>.</note></p>
+
+          <p>This return to a very archaic, but tried and true, trifunctional model of managing the <term ref="BDMB">BDMB</term> archetype would play a huge role in shaping the specific, highly localized, and ultimately dynamic aspects of Western Christian culture, differentiating it permanently from the centralized, autocratic trajectories of <name ref="Byzantium">Byzantium</name>, the Islamic <term ref="Caliphate">Caliphates</term>, and the successive <name type="people" xml:id="Kievan_Rus">Kievan</name> and <name type="people" xml:id="Muscovy">Muscovite</name> Russian states.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

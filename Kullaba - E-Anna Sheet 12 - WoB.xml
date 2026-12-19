@@ -1,0 +1,352 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna12">Sheet 12 — The Book of Revelation — Unveiling the Whore, the Prophetic Lineage, and the E-Anna-Free Utopia</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 12 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from biblical exegesis, Assyriology, feminist critical theory, and the history of apocalyptic literature.</p>
+        <listEvent>
+          <event xml:id="Book_of_Revelation" when="0095">
+            <label>Composition of the Book of Revelation</label>
+            <desc>Apocalyptic Christian text attributed to John of Patmos (c. 95 CE), critiquing Roman imperial theology.</desc>
+          </event>
+          <event xml:id="Salem_Witch_Trials" from="1692-02" to="1693-05">
+            <label>Salem Witch Trials</label>
+            <desc>Series of witchcraft hearings and prosecutions in colonial Massachusetts (1692–1693) reflecting socio-religious tensions between Salem Village and Salem Town.</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Enochian_Literature">
+            <title level="m">Enochic literature (1 Enoch)</title>
+            <note>Second Temple Jewish apocalyptic corpus detailing the rebellion of the Watchers and Azazel's transmission of weapons and cosmetics.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Whore_of_Babylon">Whore of Babylon</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Parashurama">Parashurama</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Azazel">Azazel</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Watchers">Watchers</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Religionsgeschichtliche_Schule" xml:lang="de" rend="italic">Religionsgeschichtliche Schule</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="Chaoskampf" xml:lang="de" rend="italic">Chaoskampf</term>
+          </item>
+          <item>
+            <term xml:id="Second_Temple_Judaism">Second Temple</term>
+          </item>
+          <item>
+            <term xml:id="Hieros_Gamos">hieros gamos</term>
+          </item>
+          <item>
+            <term xml:id="Brahmin">Brahmin</term>
+          </item>
+          <item>
+            <term xml:id="Kshatriya" xml:lang="sa" rend="italic">Kshatriya</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="preterist">preterist</term>
+          </item>
+          <item>
+            <term xml:id="Porneia">porneia</term>
+          </item>
+          <item>
+            <term xml:id="Parousia">parousia</term>
+          </item>
+          <item>
+            <term xml:id="The_Black">the black</term>
+          </item>
+          <item>
+            <term xml:id="Lupanarium" xml:lang="la" rend="italic">lupanarium</term>
+          </item>
+          <item>
+            <term xml:id="Liberal_State">liberal modern state</term>
+          </item>
+          <item>
+            <term xml:id="Mimetic_Desire">mimetic</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Nahum" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Prophet</roleName>
+              <forename>Nahum</forename>
+            </persName>
+            <note>7th-century BCE Hebrew minor prophet who foretold the fall of Nineveh.</note>
+          </person>
+          <person xml:id="GUNKEL-Hermann" type="scholar">
+            <persName>
+              <forename>Hermann</forename>
+              <surname>Gunkel</surname>
+            </persName>
+            <birth when="1862-05-23"/>
+            <death when="1932-03-11"/>
+          </person>
+          <person xml:id="John_of_Patmos" type="prophet">
+            <persName>
+              <forename>John</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Patmos</placeName>
+              </addName>
+            </persName>
+            <note>1st-century CE Christian visionary and author of the Book of Revelation.</note>
+          </person>
+          <person xml:id="HORSLEY-Richard_A" type="scholar">
+            <persName>
+              <forename type="first">Richard</forename>
+              <forename type="middle">A.</forename>
+              <surname>Horsley</surname>
+            </persName>
+            <birth when="1939"/>
+          </person>
+          <person xml:id="Gilgamesh" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Gilgamesh</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Uruk</placeName>
+              </addName>
+            </persName>
+            <note>Legendary Early Dynastic Sumerian king of Uruk.</note>
+          </person>
+          <person xml:id="Zarathustra" type="prophet">
+            <persName>
+              <forename>Zarathustra</forename>
+              <addName type="alias" xml:lang="grc">Zoroaster</addName>
+            </persName>
+            <note>Ancient Iranian prophet and religious reformer, founder of Zoroastrianism.</note>
+          </person>
+          <person xml:id="Nimrod" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Nimrod</forename>
+            </persName>
+            <note>Biblical figure (Genesis 10) described as a mighty hunter and king in Shinar.</note>
+          </person>
+          <person xml:id="COLUMBANUS-Saint" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Abbot</roleName>
+              <forename>Columbanus</forename>
+            </persName>
+            <birth when="0543"/>
+            <death when="0615-11-23"/>
+          </person>
+          <person xml:id="CHRYSOSTOM-John" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Archbishop of Constantinople</roleName>
+              <forename>John</forename>
+              <addName type="epithet">Chrysostom</addName>
+            </persName>
+            <birth when="0347">c. 347</birth>
+            <death when="0407-09-14"/>
+          </person>
+          <person xml:id="Eudoxia" type="ruler">
+            <persName>
+              <roleName type="imperial">Empress</roleName>
+              <forename type="first">Aelia</forename>
+              <surname>Eudoxia</surname>
+            </persName>
+            <death when="0404-10-06"/>
+            <note>Byzantine Empress, wife of Arcadius, denounced by John Chrysostom.</note>
+          </person>
+          <person xml:id="Jezebel" type="ruler">
+            <persName>
+              <roleName type="royal">Queen of Israel</roleName>
+              <forename>Jezebel</forename>
+            </persName>
+            <note>9th-century BCE Phoenician princess and queen consort of King Ahab of Israel.</note>
+          </person>
+          <person xml:id="CALVIN-John" type="prophet">
+            <persName>
+              <forename>John</forename>
+              <surname>Calvin</surname>
+              <addName type="birth" xml:lang="fr">Jean Cauvin</addName>
+            </persName>
+            <birth when="1509-07-10"/>
+            <death when="1564-05-27"/>
+          </person>
+          <person xml:id="MATHER-Cotton" type="prophet">
+            <persName>
+              <forename>Cotton</forename>
+              <surname>Mather</surname>
+            </persName>
+            <birth when="1663-02-12"/>
+            <death when="1728-02-13"/>
+          </person>
+          <person xml:id="GIRARD-Rene" type="scholar">
+            <persName>
+              <forename type="first">René</forename>
+              <forename type="middle">Noël</forename>
+              <forename type="middle">Théophile</forename>
+              <surname>Girard</surname>
+            </persName>
+            <birth when="1923-12-25"/>
+            <death when="2015-11-04"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Assyrians" type="polity">
+            <orgName>Neo-Assyrian Empire</orgName>
+            <desc>Iron Age Mesopotamian empire (911–609 BCE).</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Semitic-speaking inhabitants of Babylonia.</desc>
+          </org>
+          <org xml:id="Indo-Iranians" type="people">
+            <orgName>Indo-Iranians</orgName>
+            <desc>Eastern branch of Indo-European peoples comprising Indo-Aryans and Iranians.</desc>
+          </org>
+          <org xml:id="Nephilim" type="people">
+            <orgName>Nephilim</orgName>
+            <desc>Mythic giants of Genesis 6 and 1 Enoch fathered by the fallen Watchers.</desc>
+          </org>
+          <org xml:id="Merovingians" type="dynasty">
+            <orgName>Merovingians</orgName>
+            <desc>Frankish royal dynasty ruling from the mid-5th century until 751.</desc>
+          </org>
+          <org xml:id="Papacy" type="institution">
+            <orgName>The Papacy</orgName>
+            <desc>Central ecclesiastical authority of the Roman Catholic Church.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Nineveh" type="city">
+            <placeName>Nineveh</placeName>
+            <desc>Late Neo-Assyrian imperial capital on the Tigris River, destroyed in 612 BCE.</desc>
+          </place>
+          <place xml:id="Babylon" type="city">
+            <placeName>Babylon</placeName>
+            <desc>Ancient Mesopotamian city on the Euphrates; symbolic cipher for imperial power in Revelation.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="New_Jerusalem" type="city">
+            <placeName>New Jerusalem</placeName>
+            <desc>Eschatological, temple-free holy city envisioned in Revelation 21.</desc>
+          </place>
+          <place xml:id="Geneva" type="city">
+            <placeName>Geneva</placeName>
+            <desc>Swiss city and Reformed Protestant republic shaped by John Calvin in the 16th century.</desc>
+          </place>
+          <place xml:id="Amsterdam" type="city">
+            <placeName>Amsterdam</placeName>
+            <desc>Mercantile Protestant republic and commercial metropolis of the Dutch Golden Age.</desc>
+          </place>
+          <place xml:id="Boston" type="city">
+            <placeName>Boston</placeName>
+            <desc>Capital of the Puritan Massachusetts Bay Colony in 17th-century New England.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="12" xml:id="Sheet_12_Book_of_Revelation">
+        <head>12. The <name ref="Book_of_Revelation">Book of Revelation</name>: Unveiling the Whore and the <name ref="E-Anna">E-Anna</name>-Free Utopia</head>
+
+        <div type="section" n="1">
+          <head>12.1 Assyriology, the <term xml:id="Religionsgeschichtliche_Schule" xml:lang="de" rend="italic">Religionsgeschichtliche Schule</term>, and Marxist Paradigms</head>
+          <p>The apocalyptic imagery of the <name ref="Whore_of_Babylon">Whore of Babylon</name> in the <name ref="Book_of_Revelation">Book of Revelation</name> does not emerge from a theological vacuum; it is the culminating expression of a deep, prophetic resistance to the <term ref="Ishtarian">Ishtarian</term> sovereignty engine. Its immediate literary antecedent is the prophet <name ref="Nahum">Nahum</name>’s searing denunciation of <name ref="Nineveh">Nineveh</name>, the capital of the <name ref="Assyrians">Neo-Assyrian Empire</name>, which he explicitly castigates as a <q>harlot</q> and <q>mistress of sorceries</q> operating a state-sponsored matrix of mimetic terror (see Sheet 6). For centuries, however, the precise mythological dimensions of this biblical archetype remained obscured.</p>
+
+          <p>This changed dramatically from the mid-19th century onward, as the rapid progress of Assyriology resurrected the primary texts of the ancient Near East. Recognizing these striking parallels, the German <term ref="Religionsgeschichtliche_Schule">Religionsgeschichtliche Schule</term> (History of Religions school)—led by figures like <name type="scholar" xml:id="GUNKEL-Hermann">Hermann Gunkel</name>—systematically mapped the <name ref="Book_of_Revelation">Book of Revelation</name> against Mesopotamian mythological material, demonstrating how archaic combat myths and the terrifying, dualistic nature of the Near Eastern martial-erotic goddess heavily informed <name type="prophet" xml:id="John_of_Patmos">John of Patmos</name>'s apocalyptic vocabulary.<note place="foot"><bibl><author ref="GUNKEL-Hermann">Hermann Gunkel</author>, <title level="m" rend="italic">Schöpfung und Chaos in Urzeit und Endzeit: Eine religionsgeschichtliche Untersuchung über Gen 1 und Ap Joh 12</title> (<pubPlace>Göttingen</pubPlace>: <publisher>Vandenhoeck &amp; Ruprecht</publisher>, <date when="1895">1895</date>), pp. <citedRange unit="page">379-398</citedRange>.</bibl> <name ref="GUNKEL-Hermann">Gunkel</name> pioneered the comparative method that permanently linked the apocalyptic beasts and the <q><name ref="Babylonians">Babylonian</name></q> imagery of Revelation to archaic Mesopotamian chaos-combat myths (<term xml:lang="de" rend="italic" xml:id="Chaoskampf">Chaoskampf</term>) and the overarching Near Eastern imperial ideologies.</note> Following World War II, as scholarship took a decidedly materialist turn, the text was radically re-read through a Marxist-inspired paradigm. Spearheaded by scholars such as <name type="scholar" xml:id="HORSLEY-Richard_A">Richard A. Horsley</name>, this school interpreted Revelation's denunciation of <name ref="Babylon">Babylon</name> primarily as a <q>masterful propaganda attack against <name ref="Rome">Roman</name> imperialism.</q> In this view, the Whore was simply an allegorical cipher for <name ref="Rome">Rome</name>'s exploitative political economy and the rapacious extraction of wealth from its provincial peripheries.<note place="foot"><bibl><author ref="HORSLEY-Richard_A">Richard A. Horsley</author>, <title level="m" rend="italic">Jesus and Empire: The Kingdom of God and the New World Disorder</title> (<pubPlace>Minneapolis</pubPlace>: <publisher>Fortress Press</publisher>, <date when="2003">2003</date>), p. <citedRange unit="page">134</citedRange>.</bibl> <name ref="HORSLEY-Richard_A">Horsley</name> states: <q>Revelation 17–18 is a masterful propaganda attack against <name ref="Rome">Rome</name> imperialism, unmasking the 'glorious' empire as a predatory whore who seduces the local elites into collaboration and slaughters those who resist.</q></note> As we shall see in Sheet 25, this Marxian approach was subsequently challenged by intersectional gender-studies critiques in recent decades.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>12.2 The Prophetic Lineage and the <term xml:id="Second_Temple_Judaism">Second Temple</term> Predecessors</head>
+          <p>The prophetic language of Revelation does not stand isolated; as pointed out above, it takes its rightful place in a continuous, millennia-long lineage of <name ref="Kullaba">Kullaba</name>-side resistance against the <name ref="E-Anna">E-Anna</name>'s mythology. It belongs to the same structural tradition as <name ref="Gilgamesh">Gilgamesh</name> violently repudiating <name ref="Inanna-Ishtar">Ishtar</name>'s <term ref="Hieros_Gamos">hieros gamos</term>, <name ref="Zarathustra">Zarathustra</name> demoting the martial <name ref="Indo-Iranians">Indo-Iranian</name> deities to demonic <hi rend="italic" xml:lang="ae">daivas</hi>, and the <name type="deity" xml:id="Parashurama">Parashurama</name> <name ref="Brahmin">Brahmins</name> mythologically annihilating the volatile <term xml:id="Kshatriya" xml:lang="sa" rend="italic">Kshatriya</term> warlords (see Sheet 16, section 16.3).</p>
+
+          <p>In parallel to the mainstream <term ref="Second_Temple_Judaism">Second Temple</term> Jewish anti-<name ref="E-Anna">E-Anna</name> stream of the Old Testament, the anti-<term ref="Ishtarian">Ishtarian</term> language of monotheism was also being enriched in non-canonical traditions like the <name type="source" xml:id="Enochian_Literature">Enochic literature</name>. In particular, one leader of the fallen angels in <name ref="Enochian_Literature">1 Enoch</name>, <name type="deity" xml:id="Azazel">Azazel</name>, is described as bringing down to earth the exact attributes of <name ref="Inanna-Ishtar">Ishtar</name>: lethal weapons and erotic ornaments. The text explicitly links martial violence with sexual seduction:</p>
+
+          <cit>
+            <quote>And <name ref="Azazel">Azazel</name> taught men to make swords, and knives, and shields, and breastplates, and made known to them the metals of the earth and the art of working them, and bracelets, and ornaments, and the use of antimony, and the beautifying of the eyelids, and all kinds of costly stones, and all colouring tinctures.</quote>
+            <bibl>
+              <author xml:id="CHARLES-R_H">R. H. Charles</author>, 
+              <title level="m" rend="italic">The Book of Enoch</title> 
+              (<pubPlace>Oxford</pubPlace>: <publisher>Clarendon Press</publisher>, <date when="1912">1912</date>), p. <citedRange unit="page">14</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>Furthermore, the <q>giants</q> (<name type="people" xml:id="Nephilim">Nephilim</name>) fathered by the fallen <name type="deity" xml:id="Watchers">Watchers</name> upon human women are transparent mythological references to the <term ref="BDMB">BDMB</term> archetype, violent martial warlords explicitly prefiguring the biblical <name type="ruler" xml:id="Nimrod">Nimrod</name>. By connecting the origin of weapons, cosmetics, and the resulting charismatic warlords entirely to a rebellion of fallen angels, this tradition thoroughly demonized the <name ref="E-Anna">E-Anna</name> engine, cementing its complete repudiation in the apocalyptic imagination.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>12.3 The <name ref="Whore_of_Babylon">Whore</name> and the <name ref="E-Anna">E-Anna</name>-Free Utopia</head>
+          <p>The subsequent (first century AD) <name ref="Book_of_Revelation">Book of Revelation</name> pushes this <name ref="Kullaba">Kullaba</name> logic to its absolute eschatological extreme. Beyond merely critiquing <name ref="Rome">Rome</name> (or apostate Jerusalem as Fundamentalist Calvinist exegesis would have it<note place="foot">For the <term xml:id="preterist">preterist</term> interpretation common in certain Reformed and Fundamentalist Calvinist exegesis, which identifies the <name ref="Whore_of_Babylon">Whore of Babylon</name> as apostate first-century Jerusalem rather than <name ref="Rome">Rome</name>, see <bibl><author xml:id="CHILTON-David">David Chilton</author>, <title level="m" rend="italic">The Days of Vengeance: An Exposition of the Book of Revelation</title> (<pubPlace>Fort Worth</pubPlace>: <publisher>Dominion Press</publisher>, <date when="1987">1987</date>), pp. <citedRange unit="page">421-426</citedRange>.</bibl></note>), the text envisions a reality where the dual sovereignty synthesis is no longer necessary. The <name ref="Book_of_Revelation">Book of Revelation</name> achieves a critical ideological milestone by unambiguously tying the <name ref="Whore_of_Babylon">Whore</name> to both martial kingship and ritualized fornication (<term ref="Porneia">porneia</term>)—the defining attributes of the <term ref="Ishtarian">Ishtarian</term> paradigm. The apocalyptic text strips away the grandeur of the imperial state to expose the raw, intoxicating mimetic mechanism beneath. This nexus of royal power and erotic seduction is explicitly detailed in the seventeenth chapter:</p>
+
+          <cit>
+            <quote>Come, I will show you the judgment of the great harlot who sits on many waters, with whom the kings of the earth committed fornication, and the inhabitants of the earth were made drunk with the wine of her fornication. [...] And I saw a woman sitting on a scarlet beast which was full of names of blasphemy, having seven heads and ten horns. The woman was arrayed in purple and scarlet, and adorned with gold and precious stones and pearls, having in her hand a golden cup full of abominations and the filthiness of her fornication. And on her forehead a name was written: MYSTERY, <name ref="Babylon">BABYLON</name> THE GREAT, THE MOTHER OF HARLOTS AND OF THE ABOMINATIONS OF THE EARTH.</quote>
+            <bibl>
+              <author ref="John_of_Patmos">John of Patmos</author>, 
+              <title level="m" rend="italic">Revelation</title>, 
+              17:1-5.
+            </bibl>
+          </cit>
+
+          <p>In the <name type="place" xml:id="New_Jerusalem">New Jerusalem</name> (Rev 21), there is explicitly <hi rend="italic">no temple</hi>—and therefore no <name ref="E-Anna">E-Anna</name> precinct to generate martial-erotic power. It is a society governed entirely by the direct, unmediated presence of the Paternal Lawgiver (the Father) and the innocent son (the Lamb). This vision constitutes an explicit, uncompromising declaration of war on the <name ref="E-Anna">E-Anna</name> paradigm. In the minds of the original apocalyptic writers, this definitive metaphysical conflict was undoubtedly anticipated as a near-term eschatological event—a sudden, cosmic intervention that would literally obliterate the imperial martial-erotic machine. Instead, as the <term xml:id="Parousia">parousia</term> was delayed, this radical anti-<name ref="E-Anna">E-Anna</name> manifesto became increasingly obscure and yet remain securely encoded within the canonical scripture of the early Christian movement. As the church transitioned from a persecuted sect into the institutional bedrock of the empire, the immediate, revolutionary potency of this vision decayed. By the Early Middle Ages, its original structural diagnosis was no longer fully understood; its primary concrete effect was simply to drive the <name ref="E-Anna">E-Anna</name> engine underground, forcing it to operate covertly in <term ref="The_Black">the black</term> (see Middle Eastern parallel in the next two sections). While there were still sporadic, localized prophetic attacks against martial-erotic royal transgression—such as the fiery Irish monk <name ref="COLUMBANUS-Saint">Saint Columbanus</name> assailing the <q><term xml:lang="la" rend="italic" ref="Lupanarium">lupanarium</term></q> (brothel) of the <name ref="Merovingians">Merovingian</name> court<note place="foot"><bibl><author xml:id="WOOD-Ian">Ian Wood</author>, <title level="m" rend="italic">The Merovingian Kingdoms 450-751</title> (<pubPlace>London</pubPlace>: <publisher>Longman</publisher>, <date when="1994">1994</date>), p. <citedRange unit="page">133</citedRange>.</bibl></note>, or <name type="prophet" xml:id="CHRYSOSTOM-John">John Chrysostom</name> denouncing the Empress <name type="ruler" xml:id="Eudoxia">Eudoxia</name> as a new <q><name type="ruler" xml:id="Jezebel">Jezebel</name></q><note place="foot"><bibl><author xml:id="KELLY-J_N_D">J. N. D. Kelly</author>, <title level="m" rend="italic">Golden Mouth: The Story of John Chrysostom—Ascetic, Preacher, Bishop</title> (<pubPlace>Ithaca</pubPlace>: <publisher>Cornell University Press</publisher>, <date when="1995">1995</date>), p. <citedRange unit="page">225</citedRange>.</bibl></note>—the all-encompassing, anti-kingship structural critique embodied by the <name ref="Whore_of_Babylon">Whore of Babylon</name> was largely in the process of being lost to mainstream political theology.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>12.4 The <q>Sleepwalking</q> Resurrection of the Utopia</head>
+          <p>Yet this apocalyptic blueprint for an <name ref="E-Anna">E-Anna</name>-free society proved resilient enough to survive its 1,000-year eclipse, throughout the Middle Ages. In the 16th century, it provided the precise structural code for the radical Protestant republics of the early modern era. It was this specific vision that drove the architectural and legal engineering of <name xml:id="CALVIN-John" type="prophet">John Calvin</name>'s <name xml:id="Geneva" type="place">Geneva</name>, the mercantile republic of <name xml:id="Amsterdam" type="place">Amsterdam</name>, and the Puritan commonwealth of 17th-century <name type="place" xml:id="Boston">Boston</name>. By violently purging the altars, banning theatrical excess, and attempting to eradicate the <term ref="BDMB">BDMB</term> archetype, these Protestant experiments laid the foundational cultural groundwork for the <term xml:id="Liberal_State">liberal modern state</term>—a system that attempts (with varying degrees of success) to govern purely through constitutional law, rational commerce, and individual rights, representing the ultimate, secularized triumph of the <name ref="Kullaba">Kullaba</name>.</p>
+
+          <p>The strange paradox of early modern Protestantism is that it conducted a massive, systemic anti-<name ref="E-Anna">E-Anna</name> crusade across Europe in a state of ideological sleepwalking. It successfully dismantled the semi-covert <term ref="Ishtarian">Ishtarian</term> machinery of the feudal nobility and the sacramental majesty of the Catholic Church, yet it never explicitly resurrected the full, anti-kingship, anti-martial-erotic meaning of the <name ref="Whore_of_Babylon">Whore of Babylon</name> archetype. This conceptual blind spot was primarily due to the Reformers' polemical equation of the <name ref="Whore_of_Babylon">Whore</name> exclusively with the <name ref="Papacy">Papacy</name>. By locking the apocalyptic harlot into a narrow anti-clerical cipher, Protestant theologians structurally blinded themselves to the deeper, thermodynamic reality of the <name ref="E-Anna">E-Anna</name> engine. They waged a <name ref="Kullaba">Kullaba</name>-driven war on idolatry without fully comprehending the martial-erotic physics of the very idolatry they sought to destroy.</p>
+
+          <p>This sleepwalking dynamic is vividly illustrated in the tragedy of the <name type="event" xml:id="Salem_Witch_Trials">Salem witch trials</name>. In 1692, the agrarian, deeply puritanical residents of Salem Village (Salem-West) lashed out at the increasingly mercantile, cosmopolitan, and wealthy elite of Salem Town (Salem-East). At its core, the hysteria was a desperate, unarticulated reaction by a pure <name ref="Kullaba">Kullaba</name> community against what they dimly perceived as an emergent, <name ref="Assyrians">neo</name>-<name ref="E-Anna">E-Anna</name> commercial aristocracy operating in <term ref="The_Black">the black</term>.<note place="foot"><bibl><author xml:id="BOYER-Paul">Paul Boyer</author> and <author xml:id="NISSENBAUM-Stephen">Stephen Nissenbaum</author>, <title level="m" rend="italic">Salem Possessed: The Social Origins of Witchcraft</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="1974">1974</date>), pp. <citedRange unit="page">86-103</citedRange>.</bibl> Boyer and Nissenbaum conclusively map the socio-economic geography of the accusations, demonstrating that the agrarian traditionalists of Salem Village systematically accused the ascending, mercantile elites associated with Salem Town.</note> However, because the Calvinist theologians of <name ref="Boston">Boston</name>—such as <name type="prophet" xml:id="MATHER-Cotton">Cotton Mather</name>—lacked the structural vocabulary to identify this as a predictable <term ref="Mimetic_Desire">mimetic</term> crisis driven by the <term ref="Ishtarian">Ishtarian</term> allure of wealth, exclusivity and <q>ornaments</q> (such as those enumerated in the above mentioned <name ref="Enochian_Literature">1 Enoch</name>), they could only process the conflict through a literalist lens of diabolical pacts and spectral evidence. Unable to decipher the fundamental anti-<name ref="E-Anna">E-Anna</name> urges of the accusers, the <name ref="Boston">Boston</name> elite eventually had to forcibly shut down the movement to maintain order. In doing so, they squandered a profound opportunity: instead of leveraging the crisis to reinforce a sophisticated theological rejection of this new, covert idolatry, they effectively crushed the last organic spasm of the Protestant <name ref="Kullaba">Kullaba</name> utopia, paving the way for the secular <term ref="Liberal_State">liberal state</term> to ultimately succumb to the very mimetic forces it failed to name. Had this opportunity not been missed, <name ref="GIRARD-Rene">Girard</name> would have been anticipated by nearly three centuries and the subsequent history of Western Culture would have been radically altered.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,276 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna22-23">Sheet 22-23 — Joan of Arc and the Nullification Trial — The Desperate Epiphany, the Coronation, and the Return to Orthodoxy</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheets 22 and 23 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from late medieval historiography, analyses of the trial records, and the comparative mythology of kingship.</p>
+        <listEvent>
+          <event xml:id="Agincourt" when="1415-10-25">
+            <label>Battle of Agincourt</label>
+            <desc>Decisive English victory over French forces during the Hundred Years' War.</desc>
+          </event>
+          <event xml:id="Treaty_of_Troyes" when="1420-05-21">
+            <label>Treaty of Troyes</label>
+            <desc>Agreement recognizing Henry V of England as heir to the French throne and disinheriting Charles VII.</desc>
+          </event>
+          <event xml:id="Siege_of_Orleans" from="1428-10-12" to="1429-05-08">
+            <label>Siege of Orléans</label>
+            <desc>Turning point of the Hundred Years' War, lifted by French forces inspired by Joan of Arc.</desc>
+          </event>
+          <event xml:id="Hundred_Years_War" from="1337" to="1453">
+            <label>Hundred Years' War</label>
+            <desc>Protracted dynastic conflict between the kingdoms of England and France.</desc>
+          </event>
+          <event xml:id="Akitu">
+            <label>Akitu</label>
+            <desc>Ancient Mesopotamian New Year festival of royal renewal and sacred legitimation.</desc>
+          </event>
+          <event xml:id="Nullification_Trial" from="1455" to="1456">
+            <label>Nullification Trial</label>
+            <desc>Papal retrial authorized by Callixtus III that annulled the 1431 condemnation of Joan of Arc.</desc>
+          </event>
+        </listEvent>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="The_Black">the Black</term>
+          </item>
+          <item>
+            <term xml:id="Sargonitis">Sargonitis</term>
+          </item>
+          <item>
+            <term xml:id="The_Red">the red</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Banais_Righi" xml:lang="sga" rend="italic">Banais Ríghi</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Joan_of_Arc" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <forename>Joan</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Arc</placeName>
+              </addName>
+              <addName type="epithet" xml:lang="fr">La Pucelle</addName>
+              <addName type="birth" xml:lang="fr">Jeanne d'Arc</addName>
+            </persName>
+            <birth when="1412">c. 1412</birth>
+            <death when="1431-05-30"/>
+          </person>
+          <person xml:id="Charles_VII" type="ruler">
+            <persName>
+              <roleName type="royal">King of France</roleName>
+              <forename>Charles</forename>
+              <genName type="regnal">VII</genName>
+              <addName type="epithet">the Victorious</addName>
+              <addName type="sobriquet">the King of Bourges</addName>
+            </persName>
+            <birth when="1403-02-22"/>
+            <death when="1461-07-22"/>
+          </person>
+          <person xml:id="Herodotus" type="scholar">
+            <persName>
+              <forename>Herodotus</forename>
+              <addName type="patronymic">son of Lyxes</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Halicarnassus</placeName>
+              </addName>
+            </persName>
+            <birth when="-0484">c. 484 BCE</birth>
+            <death when="-0425">c. 425 BCE</death>
+          </person>
+          <person xml:id="Peisistratos" type="ruler">
+            <persName>
+              <roleName type="political">Tyrant of Athens</roleName>
+              <forename>Peisistratos</forename>
+              <addName type="patronymic">son of Hippocrates</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Athens">Athens</placeName>
+              </addName>
+            </persName>
+            <birth when="-0600">c. 600 BCE</birth>
+            <death when="-0527">527 BCE</death>
+          </person>
+          <person xml:id="Phye" type="ruler">
+            <persName>
+              <forename>Phye</forename>
+              <addName type="patronymic">daughter of Socrates</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Paeania</placeName>
+              </addName>
+            </persName>
+            <note>6th-century BCE Athenian woman who impersonated Athena during Peisistratos's return to Athens.</note>
+          </person>
+          <person xml:id="William_IX" type="ruler">
+            <persName>
+              <roleName type="nobility">Duke of Aquitaine</roleName>
+              <forename>William</forename>
+              <genName type="regnal">IX</genName>
+              <addName type="epithet">the Troubadour</addName>
+            </persName>
+            <birth when="1071-10-22"/>
+            <death when="1126-02-10"/>
+          </person>
+          <person xml:id="Frederick_II" type="ruler">
+            <persName>
+              <roleName type="imperial">Holy Roman Emperor</roleName>
+              <forename type="first">Frederick</forename>
+              <forename type="middle">Roger</forename>
+              <genName type="regnal">II</genName>
+              <surname>Hohenstaufen</surname>
+              <addName type="epithet" xml:lang="la">Stupor Mundi</addName>
+              <addName type="epithet" xml:lang="la">Preambulus Antichristi</addName>
+            </persName>
+            <birth when="1194-12-26"/>
+            <death when="1250-12-13"/>
+          </person>
+          <person xml:id="CAUCHON-Pierre" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Bishop of Beauvais</roleName>
+              <forename>Pierre</forename>
+              <surname>Cauchon</surname>
+            </persName>
+            <birth when="1371"/>
+            <death when="1442-12-18"/>
+          </person>
+          <person xml:id="Callixtus_III" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Pope</roleName>
+              <forename>Callixtus</forename>
+              <genName type="regnal">III</genName>
+              <addName type="birth" xml:lang="ca">Alfons de Borja</addName>
+            </persName>
+            <birth when="1378-12-31"/>
+            <death when="1458-08-06"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Burgundian_Faction" type="faction">
+            <orgName>Burgundian Faction</orgName>
+            <desc>Political faction led by the Dukes of Burgundy allied with England during the Hundred Years' War.</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Semitic-speaking inhabitants of Babylonia in southern Mesopotamia.</desc>
+          </org>
+          <org xml:id="Celts" type="people">
+            <orgName>Celts</orgName>
+            <desc>Indo-European ethnolinguistic peoples of Iron Age and medieval Europe.</desc>
+          </org>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+          <org xml:id="Papacy" type="institution">
+            <orgName>The Papacy</orgName>
+            <desc>Central ecclesiastical authority of the Roman Catholic Church under the Bishop of Rome.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Reims" type="city">
+            <placeName>Reims</placeName>
+            <desc>French cathedral city and traditional coronation site of the kings of France.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Sacred temple precinct of Anu in Uruk; used analytically for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Sacred temple precinct of Inanna-Ishtar in Uruk; used analytically for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Athens" type="city">
+            <placeName>Athens</placeName>
+            <desc>Classical Greek city-state in Attica.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity, later seat of the Papacy.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="22-23" xml:id="Sheet_22_23_Joan_of_Arc">
+        <head>22-23. <name ref="Joan_of_Arc">Joan of Arc</name>: The Desperate Epiphany and the Return to <term ref="The_Black">the Black</term></head>
+
+        <div type="section" n="1">
+          <head>22.1 A Desperate Move, Not a Calculated <term ref="Sargonitis">Sargonitis</term></head>
+          <p>By 1429, the Valois monarchy was in a state of terminal, thermodynamic collapse. <name ref="Charles_VII">Charles VII</name> was trapped in the Loire Valley, having lost control of both his capital and the traditional coronation site.<note place="foot">Following the devastating defeat at <name type="event" xml:id="Agincourt">Agincourt</name> (1415) and the <name type="event" xml:id="Treaty_of_Troyes">Treaty of Troyes</name> (1420), <name ref="Charles_VII">Charles VII</name> was effectively disinherited. Paris and <name type="place" xml:id="Reims">Reims</name> were under Anglo-<name xml:id="Burgundian_Faction" type="people">Burgundian</name> control, leaving the <q>King of Bourges</q> geographically and politically stranded south of the Loire. See <bibl><author xml:id="ALLMAND-Christopher">Christopher Allmand</author>, <title level="m" rend="italic">The Hundred Years War: England and France at War c.1300-c.1450</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Cambridge University Press</publisher>, <date when="1988">1988</date>), pp. <citedRange unit="page">28-32</citedRange></bibl>.</note> More devastatingly, the English and <name ref="Burgundian_Faction">Burgundian</name> alliance had effectively captured the institutional high ground of the Catholic <name ref="Kullaba">Kullaba</name> in the north, monopolizing the University of Paris and the regional ecclesiastical hierarchy to systematically delegitimize Charles's right to rule.<note place="foot">The University of Paris, acting as the supreme theological and intellectual authority in Northern Europe, actively backed the Anglo-<name ref="Burgundian_Faction">Burgundian</name> regime, providing the necessary ecclesiastical and intellectual <q>glove</q> to legitimize the English claim to the French throne. See <bibl><author xml:id="BEAUNE-Colette">Colette Beaune</author>, <title level="m" rend="italic">The Birth of an Ideology: Myths and Symbols of Nation in Late-Medieval France</title>, trans. Susan Ross Huston (<pubPlace>Berkeley</pubPlace>: <publisher>University of California Press</publisher>, <date when="1991">1991</date>), pp. <citedRange unit="page">15-25</citedRange></bibl>.</note> It was in this environment of absolute existential desperation that the <name ref="E-Anna">E-Anna</name> engine dramatically, and shockingly, flared back into <term ref="The_Red">the red</term>.</p>
+
+          <p>It is highly improbable that <name ref="Charles_VII">Charles VII</name> had read <name ref="Herodotus">Herodotus</name>, or that his courtiers deliberately sought to re-enact <name ref="Peisistratos">Peisistratos</name>'s chariot entry into <name ref="Athens">Athens</name> alongside the faux-goddess <name ref="Phye">Phye</name>. Charles was not exhibiting a megalomaniacal outbreak of <term ref="Sargonitis">Sargonitis</term>, as <name ref="William_IX">William IX</name> or <name ref="Frederick_II">Frederick II</name> had done; he was a weak, vacillating monarch grasping at straws. Yet, by arraying <name ref="Joan_of_Arc">Joan of Arc</name>—a teenage virgin claiming direct, unmediated divine instruction—in custom-made white armor and placing her at the vanguard of his army, the French court pulled off an almost identical, archaic structural maneuver. They bypassed the hostile, administrative <name ref="Kullaba">Kullaba</name> entirely by unleashing a direct, terrifying, and awe-inspiring manifestation of the martial-erotic goddess archetype onto the battlefield.<note place="foot">For the deliberate visual and ideological staging of Joan by the Armagnac court—including the provision of custom plate armor and a specialized battle standard to maximize her charismatic impact on the troops—see <bibl><author xml:id="TAYLOR-Craig">Craig Taylor</author>, <title level="m" rend="italic">Joan of Arc: La Pucelle</title> (<pubPlace>Manchester</pubPlace>: <publisher>Manchester University Press</publisher>, <date when="2006">2006</date>), pp. <citedRange unit="page">55-63</citedRange></bibl>.</note></p>
+        </div>
+
+        <div type="section" n="2">
+          <head>22.2 The Astonishing Robustness of the <name ref="E-Anna">E-Anna</name> Archetype</head>
+          <p>What is truly staggering about the <name ref="Joan_of_Arc">Joan of Arc</name> episode is the empirical proof it provides for the sheer sociopsychological robustness of the dual sovereignty engine. Nearly two millennia after <name ref="Peisistratos">Peisistratos</name>, and after a thousand years of rigorous, official Christianization and theological policing by the Church, the deep cultural programming of the masses remained intact. The <q>people</q>—and more importantly, the brutal, demoralized, and illiterate soldiers of the French army—instantly recognized the archetype.</p>
+
+          <p>They did not demand theological treatises or Papal bulls; the visual spectacle of the armed virgin riding under a banner was sufficient to trigger an overwhelming mimetic contagion. The crushing lethargy of the French troops vanished overnight, replaced by a fanatical, kinetic energy. The <name ref="E-Anna">E-Anna</name> engine immediately galvanized the warband, allowing them to break the <name type="event" xml:id="Siege_of_Orleans">Siege of Orléans</name> and reverse the entire momentum of the <name type="event" xml:id="Hundred_Years_War">Hundred Years' War</name>.<note place="foot">On the instantaneous transformation of French military morale and the subsequent string of unprecedented victories (the Loire campaign) triggered exclusively by Joan's charismatic presence, see <bibl><author xml:id="DEVRIES-Kelly">Kelly DeVries</author>, <title level="m" rend="italic">Joan of Arc: A Military Leader</title> (<pubPlace>Stroud</pubPlace>: <publisher>Sutton Publishing</publisher>, <date when="1999">1999</date>), pp. <citedRange unit="page">70-90</citedRange></bibl>. DeVries emphasizes that her impact was primarily psychological and mimetic, overriding the strategic caution of veteran commanders.</note> The phenomenon effortlessly proved that the primal, <term ref="BDMB">BDMB</term>-authorizing technology of the ancient Near East was merely dormant in the European psyche, not extinct.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>22.3 <name ref="Reims">Reims</name> as the New <name ref="Akitu">Akitu</name> and <term ref="Banais_Righi" xml:lang="sga" rend="italic">Banais Ríghi</term></head>
+          <p>The campaign culminated in the march to <name ref="Reims">Reims</name> for the anointing of the King. Within our framework, this event is not merely a Christian sacrament; it is the structural parallel of the <name ref="Babylonians">Babylonian</name> <name ref="Akitu">Akitu</name> festival or the ancient <name ref="Celts">Celtic</name> <term xml:lang="sga" rend="italic" ref="Banais_Righi">banais ríghi</term> (the <q>wedding of kingship</q> to the sovereignty goddess).<note place="foot">In archaic <name ref="Celts">Celtic</name> ideology, the legitimate king must ritually <q>mate</q> with the goddess of the land (the sovereignty goddess) to validate his martial and fertility mandate. See <bibl><author ref="MAC_CANA-Proinsias">Proinsias Mac Cana</author>, <title level="m" rend="italic">Celtic Mythology</title> (<pubPlace>London</pubPlace>: <publisher>Hamlyn</publisher>, <date when="1970">1970</date>), pp. <citedRange unit="page">117-121</citedRange></bibl>. The presence of the armed maiden at the anointing structurally fulfills this exact <name ref="Proto-Indo-European">Indo-European</name> requirement.</note> During the coronation, Joan stood prominently beside <name ref="Charles_VII">Charles VII</name>, holding her battle standard. By visually acting as his divine, charismatic sponsor, she performed the exact same function as <name ref="Inanna-Ishtar">Ishtar</name> confirming the martial-erotic fitness of the Mesopotamian monarch. <name ref="Charles_VII">Charles VII</name> was transformed from a discredited dauphin into a divinely mandated sovereign, completely circumventing the English-controlled <name ref="Kullaba">Kullaba</name> apparatus in Paris.<note place="foot">For the ideological necessity of the anointing at <name ref="Reims">Reims</name> and Joan's central visual role in confirming Charles's legitimacy against the rival Anglo-<name ref="Burgundian_Faction">Burgundian</name> narrative, see <bibl><author xml:id="FRAIOLI-Deborah_A">Deborah A. Fraioli</author>, <title level="m" rend="italic">Joan of Arc: The Early Debate</title> (<pubPlace>Woodbridge</pubPlace>: <publisher>Boydell Press</publisher>, <date when="2000">2000</date>), pp. <citedRange unit="page">45-58</citedRange></bibl>.</note></p>
+        </div>
+
+        <div type="section" n="4">
+          <head>22.4 Cauchon and the Confused <name ref="Kullaba">Kullaba</name></head>
+          <p>The reaction of the hostile Anglo-<name ref="Burgundian_Faction">Burgundian</name> establishment, embodied by Bishop <name type="prophet" xml:id="CAUCHON-Pierre">Pierre Cauchon</name>,<note place="foot"><name ref="CAUCHON-Pierre">Pierre Cauchon</name>, Bishop of Beauvais, orchestrated Joan's trial. As a leading cleric tied to the University of Paris and the Anglo-<name ref="Burgundian_Faction">Burgundian</name> alliance, he represents the quintessential hostile <name ref="Kullaba">Kullaba</name> operative attempting to neutralize a rogue charismatic threat. See <bibl><author xml:id="LIGHTBODY-Charles_Wayland">Charles Wayland Lightbody</author>, <title level="m" rend="italic">The Judgements of Joan: Joan of Arc, a Study in Cultural History</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="1961">1961</date>), pp. <citedRange unit="page">112-130</citedRange></bibl>.</note> perfectly illustrates the institutional limitations of the Christian <name ref="Kullaba">Kullaba</name> when confronted with a raw, <q>red</q> <name ref="E-Anna">E-Anna</name> manifestation. The ecclesiastical authorities recognized the terrifying thermodynamic threat Joan posed, but they lacked the correct diagnostic vocabulary. <name ref="CAUCHON-Pierre">Cauchon</name> and the inquisitors attempted to kill the myth by utilizing their standard legalistic tools—branding her a heretic, a cross-dresser, and a witch.<note place="foot">The trial transcripts meticulously document the Inquisition's attempt to force Joan's charismatic behavior (particularly her male military attire and direct divine revelations) into standard categories of heresy and witchcraft, demonstrating the Kullaba's desperate need to categorize and neutralize anomalous <name ref="E-Anna">E-Anna</name> energy. See <bibl><author xml:id="SCOTT-W_S">W. S. Scott</author>, trans., <title level="m" rend="italic">The Trial of Joan of Arc</title> (<pubPlace>London</pubPlace>: <publisher>Folio Society</publisher>, <date when="1956">1956</date>)</bibl>.</note></p>
+
+          <p>However, this juridical response proved incredibly clumsy and ultimately ineffective at killing the underlying archetype. The trial reveals a Church that was profoundly ill at ease dealing with such primal forces; the theologians had forgotten more about the ancient patterns of sovereignty justification than the illiterate peasantry had. By burning Joan at the stake, <name ref="CAUCHON-Pierre">Cauchon</name> succeeded in destroying the physical avatar, but he spectacularly failed to extinguish the mimetic contagion. Her martyrdom permanently cemented the <name ref="E-Anna">E-Anna</name>'s charismatic endorsement of the Valois dynasty.<note place="foot"><bibl><author xml:id="WARNER-Marina">Marina Warner</author>, <title level="m" rend="italic">Joan of Arc: The Image of Female Heroism</title> (<pubPlace>New York</pubPlace>: <publisher>Knopf</publisher>, <date when="1981">1981</date>), pp. <citedRange unit="page">160-180</citedRange></bibl>. Warner analyzes how the martyrdom instantly transformed Joan from a vulnerable political pawn into an untouchable, eternal mythic symbol.</note></p>
+        </div>
+
+        <div type="section" n="5">
+          <head>23.1 The <name ref="Nullification_Trial">Nullification Trial</name>: <name ref="E-Anna">E-Anna</name> and <name ref="Kullaba">Kullaba</name> Reconciled</head>
+          <p>By 1456, the thermodynamic crisis had passed. <name ref="Charles_VII">Charles VII</name> had decisively won the war and expelled the English. Unlike the megalomaniacal <name ref="Frederick_II">Frederick II</name>, Charles was a pragmatic politician who understood that to consolidate his dynasty and govern a stabilized realm, he needed to permanently heal the rift with the universal <name ref="Kullaba">Kullaba</name> (the <name ref="Papacy">Papacy</name>). He could not rule indefinitely on the volatile, chaotic fumes of Joan's martial ecstasy.</p>
+
+          <p>The <name ref="Nullification_Trial">Nullification Trial</name><note place="foot">The <name ref="Nullification_Trial">Nullification Trial</name> (1455-1456), authorized by <name type="ruler" xml:id="Callixtus_III">Pope Callixtus III</name>, systematically dismantled the verdict of 1431, effectively clearing Joan of heresy while carefully ensuring her actions were legally subordinated to orthodox Catholic interpretation. See <bibl><author xml:id="VALE-Malcolm_G_A">Malcolm G. A. Vale</author>, <title level="m" rend="italic">Charles VII</title> (<pubPlace>Berkeley</pubPlace>: <publisher>University of California Press</publisher>, <date when="1974">1974</date>), pp. <citedRange unit="page">55-60</citedRange></bibl>.</note> (the Rehabilitation) was the required structural synthesis. Orchestrated with the cooperation of <name ref="Rome">Rome</name>, the trial retroactively sanitized Joan's transgressive, boundary-breaking energy. The Church officially accepted her intervention as a divine miracle, but strictly circumscribed it as a unique, unrepeatable event of the past. By officially clearing her name, <name ref="Charles_VII">Charles VII</name> safely integrated the charismatic <name ref="E-Anna">E-Anna</name> capital into his official, legalistic legacy, while simultaneously vowing implicit submission to the Church's ultimate interpretive authority. The goddess was accepted, but firmly placed back into <term ref="The_Black">the black</term>. The classical <q><term ref="Ishtarian">Ishtarian</term> fist in the <name ref="Kullaba">Kullaba</name> glove</q> was successfully restored in France.<note place="foot">This institutional maneuver allowed the French Crown to claim divine martial endorsement without continually threatening the ecclesiastical hierarchy, achieving a perfect, <q>black</q> dual sovereignty synthesis characteristic of the late medieval nation-state.</note></p>
+        </div>
+
+        <div type="section" n="6">
+          <head>23.2 A Ridiculous Post-Scriptum: Canonization and Nationalism</head>
+          <p>The ultimate post-scriptum to the <name ref="Joan_of_Arc">Joan of Arc</name> episode occurred centuries later, culminating in her beatification (1909) and canonization (1920) by the <name ref="Rome">Roman</name> Catholic Church. By the late 19th and early 20th centuries, the traditional Catholic <name ref="Kullaba">Kullaba</name> had been stripped of its temporal power and faced the overwhelming, mass-mimetic engine of modern <hi>Nationalism</hi>. In a desperate, clumsy attempt to adapt to this new sociopolitical reality, the Church formally elevated the ultimate French nationalist icon to the altars.<note place="foot">For the political context of Joan's canonization—specifically the Vatican's attempt to reconcile with the deeply secular, anti-clerical Third French Republic by co-opting the premier symbol of French patriotism—see <bibl><author ref="BEAUNE-Colette">Colette Beaune</author>, <title level="m" rend="italic">Joan of Arc</title>, trans. Gregory Elliott (<pubPlace>Cambridge</pubPlace>: <publisher>Polity Press</publisher>, <date when="2001">2001</date>), pp. <citedRange unit="page">320-335</citedRange></bibl>.</note></p>
+
+          <p>This canonization represents a bizarre historical irony. The very institution that had originally burned the avatar of the <name ref="E-Anna">E-Anna</name> because it could not tolerate her unmediated, martial-charismatic threat, retroactively embraced her in a vain attempt to co-opt the secular religion of the modern nation-state. It is a revealing epilogue that highlights the enduring, combustible power of the archaic <term ref="BDMB">BDMB</term>/warrior-goddess archetype, and the perpetual, occasionally desperate efforts of administrative bureaucracies to capture its fire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

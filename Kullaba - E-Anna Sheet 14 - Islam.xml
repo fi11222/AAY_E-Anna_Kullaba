@@ -1,0 +1,175 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna14">Sheet 14 — Islamic Kingship — The Caliphate and the Walled-Off E-Anna</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 14 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary historical and theological scholarship concerning the structural evolution of the Islamic Caliphate and its sociopolitical mechanisms.</p>
+        <listBibl>
+          <bibl xml:id="Talmud">
+            <title level="m">Talmud</title>
+            <note>Central textual corpus of Rabbinic (Pharisaic) Judaism comprising the Mishnah and Gemara.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Anahita">Anahita</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Allah">Allah</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Islamic_Kingship">Islamic Kingship</term>
+          </item>
+          <item>
+            <term xml:id="Caliphate">Caliphate</term>
+          </item>
+          <item>
+            <term xml:id="Caliphal_Model">Caliphal Model</term>
+          </item>
+          <item>
+            <term xml:id="The_Black">the black</term>
+          </item>
+          <item>
+            <term xml:id="Islam">Islam</term>
+          </item>
+          <item>
+            <term xml:id="The_Red">the Red</term>
+          </item>
+          <item>
+            <term xml:id="Ulama">ulama</term>
+          </item>
+          <item>
+            <term xml:id="Sharia">shari'a</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Pharisaic_Judaism">Pharisaic Judaism</term>
+          </item>
+          <item>
+            <term xml:id="Hijab">hijab</term>
+          </item>
+          <item>
+            <term xml:id="Harem">harem</term>
+          </item>
+          <item>
+            <term xml:id="Haram" xml:lang="ar" rend="italic">ḥaram</term>
+          </item>
+          <item>
+            <term xml:id="Sacer" xml:lang="la" rend="italic">sacer</term>
+          </item>
+          <item>
+            <term xml:id="Sacrum_Cubiculum" xml:lang="la" rend="italic">sacrum cubiculum</term>
+          </item>
+          <item>
+            <term xml:id="Cubicularii" xml:lang="la" rend="italic">cubicularii</term>
+          </item>
+          <item>
+            <term xml:id="Shahanshah">Šāhānšāh</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Umayyad_Dynasty" type="ruler">
+            <persName>Umayyad Dynasty</persName>
+            <note>First hereditary Muslim caliphal dynasty (661–750 CE) centered at Damascus.</note>
+          </person>
+          <person xml:id="Abbasid_Dynasty" type="ruler">
+            <persName>Abbasid Dynasty</persName>
+            <note>Islamic caliphal dynasty (750–1258 CE) centered at Baghdad that adopted Sassanian court forms.</note>
+          </person>
+          <person xml:id="LAMPEDUSA-Giuseppe_Tomasi_di" type="scholar">
+            <persName>
+              <forename type="first">Giuseppe</forename>
+              <forename type="middle">Tomasi</forename>
+              <nameLink>di</nameLink>
+              <surname>Lampedusa</surname>
+            </persName>
+            <birth when="1896-12-23"/>
+            <death when="1957-07-23"/>
+          </person>
+        </listPerson>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Sassanid_Empire" type="empire">
+            <placeName>Sassanid Empire</placeName>
+            <desc>Last pre-Islamic Persian empire (224–651 CE).</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Baghdad" type="city">
+            <placeName>Baghdad</placeName>
+            <desc>Capital of the Abbasid Caliphate founded on the Tigris River in 762 CE.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="14" xml:id="Sheet_14_Islamic_Kingship">
+        <head>14. <term ref="Islamic_Kingship">Islamic Kingship</term>: The <term xml:id="Caliphate">Caliphate</term> and the Walled-Off <name ref="E-Anna">E-Anna</name></head>
+
+        <div type="section" n="1">
+          <head>14.1 The <term xml:id="Caliphal_Model">Caliphal Model</term> as the Sassanian Inheritance</head>
+          <p>The geopolitical collapse of the <name ref="Sassanid_Empire">Sassanid Empire</name> under the weight of the Arab conquests did not eradicate the underlying thermodynamics of Eurasian statecraft; rather, the emerging <term ref="Caliphal_Model">Caliphal model</term> of the <name type="ruler" xml:id="Umayyad_Dynasty">Umayyad</name> and <name xml:id="Abbasid_Dynasty" type="ruler">Abbasid</name> empires<note place="foot">For foundational analyses of the structural evolution of the early Islamic state and its transition from a nomadic conquest movement to a sedentary, bureaucratic empire, see <bibl><author xml:id="DONNER-Fred_M">Fred M. Donner</author>, <title level="m" rend="italic">The Early Islamic Conquests</title> (<pubPlace>Princeton</pubPlace>: <publisher>Princeton University Press</publisher>, <date when="1981">1981</date>)</bibl>, and <bibl><author xml:id="KENNEDY-Hugh">Hugh Kennedy</author>, <title level="m" rend="italic">The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century</title> (<pubPlace>London</pubPlace>: <publisher>Longman</publisher>, <date when="1986">1986</date>)</bibl>.</note> essentially absorbed and transferred the Sassanian model of kingship into the world of <term ref="The_Black">the black</term> (the covert, unacknowledged sphere). Because <term ref="Islam">Islam</term> is a strict Abrahamic faith, the official, state-sponsored worship of a martial-erotic female deity—<q><term ref="The_Red">the red</term></q> (overt) manifestation of the <name ref="E-Anna">E-Anna</name>, such as <name ref="Anahita">Anahita</name> or <name ref="Inanna-Ishtar">Ishtar</name>—was strictly forbidden and ideologically impossible. The public, religious face of the state (the <name ref="Kullaba">Kullaba</name>) was entirely monopolized by the abstract, paternal majesty of <name ref="Allah">Allah</name>, administered by the <term ref="Ulama">ulama</term> through the strict legalism of the <term ref="Sharia">shari'a</term>. However, to operate a massive, multi-ethnic territorial empire stretching from Spain to India, the <term ref="Caliphate">Caliphs</term> structurally required the immense, charismatic gravitational pull of the <term ref="BDMB">BDMB</term> archetype.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>14.2 The Minimalistic Solution and the Physical Barrier</head>
+          <p>Faced with the necessity of maintaining the <name ref="E-Anna">E-Anna</name>'s martial-erotic engine without officially acknowledging it, the Islamic solution proved to be much cruder and more minimalistic than the Christian approach. As discussed in relation to René Girard's insights (see Sheet 0), the Christian ideal attempts, however imperfectly, a profound internal dismantling of mimetic violence resulting (hopefully) in personal regeneration. <term ref="Islam">Islam</term>, in this specific structural regard, takes its cue much more from the <term xml:id="Pharisaic_Judaism">Pharisaic Judaism</term> of the <name type="source" xml:id="Talmud">Talmud</name>. Instead of seeking a radical, metaphysical deconstruction of human desire, it relies on erecting physical and legal barriers. The Islamic version of the <name ref="Kullaba">Kullaba</name> utilizes institutions such as the <term xml:id="Hijab">hijab</term> and the high, impenetrable walls of the royal household to simply <hi rend="italic">hide</hi> rather than dismantle the psychological footprint of the <name ref="E-Anna">E-Anna</name>. The charismatic, erotic energy necessary to elevate the sovereign is pushed out of the public square and sequestered entirely within the private palace.<note place="foot">For the historical emergence and political function of the Islamic <term ref="Harem">harem</term>—particularly its institutionalization during the <name ref="Abbasid_Dynasty">Abbasid</name> <term ref="Caliphate">caliphate</term> and its zenith under the Ottoman Empire as a secluded, highly structured locus of dynastic reproduction and sequestered charismatic power—see <bibl><author xml:id="PEIRCE-Leslie_P">Leslie P. Peirce</author>, <title level="m" rend="italic">The Imperial Harem: Women and Sovereignty in the Ottoman Empire</title> (<pubPlace>New York</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">3-17</citedRange></bibl>; and <bibl><author xml:id="EL_CHEIKH-Nadia_Maria">Nadia Maria El Cheikh</author>, <title level="a">Revisiting the Abbasid Harems</title>, <title level="j" rend="italic">Journal of Middle East Women's Studies</title> <biblScope unit="volume">1</biblScope>, no. 3 (<date when="2005">2005</date>): <citedRange unit="page">1-19</citedRange>.</bibl></note> Nonetheless, it remains present in everyone's mind.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>14.3 The Etymology of <q><term ref="Harem">Harem</term></q></head>
+          <p>This structural sequestration is perfectly encapsulated in the linguistic reality of the <term ref="Harem">harem</term>. It is noteworthy that the word <q><term ref="Harem">harem</term></q> shares its etymological root with <term xml:id="Haram" xml:lang="ar" rend="italic">ḥaram</term>, the Arabic term for what is strictly forbidden or illicit. However, the linguistic root traces back to an older, more archaic spatial concept meaning <q>separate</q> or <q>cut-off</q>—a concept virtually identical to the Latin <term xml:lang="la" rend="italic" xml:id="Sacer">sacer</term> (that which is set apart from the profane, hence sacred). Far from being <term ref="Haram">ḥaram</term> in the sense of a sinful abomination, the <term ref="Harem">harem</term> is in fact <q>walled off,</q> which is to say, it is <hi rend="italic">sacred</hi>, like the Byzantine <term xml:id="Sacrum_Cubiculum" xml:lang="la" rend="italic">sacrum cubiculum</term><note place="foot">In the Byzantine court, the <term ref="Sacrum_Cubiculum">sacrum cubiculum</term> (sacred bedchamber) functioned as the restricted, inviolable core of the emperor's private residence. While it was explicitly designated as <q>sacred</q> (<hi xml:lang="la" rend="italic">sacrum</hi>) to denote its absolute segregation from the profane public sphere and to generate sovereign awe, it did not constitute a <q><term ref="Harem">harem</term></q> in the Islamic sense of a sequestered, polygamous space exclusively for women. Instead, it was an exclusive center of political charisma and intimate access, heavily guarded and administered by eunuch officials (<term xml:id="Cubicularii" xml:lang="la" rend="italic">cubicularii</term>). For an analysis of the spatial and ideological sacredness of the Byzantine imperial chambers, see <bibl><author xml:id="TOUGHER-Shaun">Shaun Tougher</author>, <title level="m" rend="italic">The Eunuch in Byzantine History and Society</title> (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="2008">2008</date>), pp. <citedRange unit="page">44-46</citedRange>.</bibl></note>. It functions as the physically sequestered precinct of the <name ref="E-Anna">E-Anna</name>, covert yet known to all, generating the necessary mimetic awe and exclusivity that fuels the sovereign's power, completely out of sight of the puritanical (but complicit) <term ref="Ulama">ulama</term>.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>14.4 The Tiniest of Fig-Leaves</head>
+          <p>Consequently, it is no surprise to observe that this tiniest of architectural fig-leaves changes nothing thermodynamically. The <term ref="Caliphate">Caliph</term>, and virtually every successful Muslim warlord, Sultan, or Emir after him, remains a pure, unadulterated product of the Mesopotamian <term ref="BDMB">BDMB</term> tradition. The transition from the Sassanid <term ref="Shahanshah">Šāhānšāh</term> to the <name ref="Abbasid_Dynasty">Abbasid</name> <term ref="Caliphate">Caliph</term> in <name type="place" xml:id="Baghdad">Baghdad</name> is the ultimate historical manifestation of a famous literary axiom. As a character in <name type="scholar" xml:id="LAMPEDUSA-Giuseppe_Tomasi_di">Giuseppe Tomasi di Lampedusa</name>'s seminal novel <title key="Il_Gattopardo" type="source" rend="italic">Il Gattopardo</title> declares regarding political revolutions:</p>
+
+          <cit>
+            <quote>Everything has to change so that everything will be like before.</quote>
+            <bibl>
+              <author ref="LAMPEDUSA-Giuseppe_Tomasi_di">Giuseppe Tomasi di Lampedusa</author>, 
+              <title level="m" rend="italic">The Leopard</title>, trans. Archibald Colquhoun 
+              (<pubPlace>New York</pubPlace>: <publisher>Pantheon Books</publisher>, <date when="1960">1960</date>), p. <citedRange unit="page">40</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>The outward iconography was fundamentally altered to conform to strict Abrahamic monotheism, but the dual sovereignty engine of the Middle East continued to hum with frictionless efficiency, driving the great Islamic empires of the medieval and early modern world.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

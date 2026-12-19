@@ -1,0 +1,222 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna07">Sheet 7 — The Epic of Gilgamesh — Mythological Encoding of the Structural Tension and the Rejection of the E-Anna</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 7 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary literary, anthropological, and philological scholarship, with primary texts drawn from the Standard Babylonian Epic of Gilgamesh.</p>
+        <listBibl>
+          <bibl xml:id="Epic_of_Gilgamesh">
+            <author ref="SIN_LEQI_UNNINNI-Sin_leqi_unninni">Sîn-lēqi-unninni</author>
+            <title level="m" rend="italic">Epic of Gilgamesh</title>
+            <note>Ancient Mesopotamian epic poem recounting the deeds of King Gilgamesh of Uruk, standardized in Akkadian in the late second millennium BCE.</note>
+          </bibl>
+          <bibl xml:id="SIN_LEQI_UNNINNI-Sin_leqi_unninni">
+            <author>Sîn-lēqi-unninni</author>
+            <title level="m" rend="italic">Standard Babylonian Epic of Gilgamesh</title>
+            <note>Middle Babylonian scholar and exorcist credited with compiling the canonical eleven-tablet Akkadian version of the Epic of Gilgamesh.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Enkidu">Enkidu</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Humbaba">Humbaba</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Dumuzi">Dumuzi</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Anu">Anu</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Bull_of_Heaven">Bull of Heaven</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Ur-shanabi">Ur-shanabi</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Lugal" xml:lang="sux" rend="italic">lugal</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Hieros_Gamos" xml:lang="grc" rend="italic">Hieros Gamos</term>
+          </item>
+          <item>
+            <term xml:id="Deus_Otiosus" xml:lang="la" rend="italic">deus otiosus</term>
+          </item>
+          <item>
+            <term xml:id="Mimetic_Desire">mimetic desire</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Hammurabi" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Hammurabi</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Babylon</placeName>
+              </addName>
+            </persName>
+            <birth notBefore="-1820" notAfter="-1800">c. 1810 BCE</birth>
+            <death when="-1750">c. 1750 BCE</death>
+          </person>
+          <person xml:id="Gilgamesh" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Gilgamesh</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Uruk">Uruk</placeName>
+              </addName>
+            </persName>
+            <note>Legendary Early Dynastic Sumerian king of Uruk and protagonist of the Epic of Gilgamesh.</note>
+          </person>
+          <person xml:id="HARRIS-Rivkah" type="scholar">
+            <persName>
+              <forename>Rivkah</forename>
+              <surname>Harris</surname>
+            </persName>
+            <birth when="1928"/>
+            <death when="2005"/>
+            <note>Assyriologist, author of Gender and Aging in Mesopotamia (2000).</note>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Sumerians" type="people">
+            <orgName>Sumerians</orgName>
+            <desc>Earliest urban civilization of southern Mesopotamia.</desc>
+          </org>
+          <org xml:id="Akkadians" type="people">
+            <orgName>Akkadians</orgName>
+            <desc>East Semitic-speaking people of Mesopotamia centered on Akkad.</desc>
+          </org>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Semitic-speaking inhabitants of Babylonia.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Uruk" type="city">
+            <placeName>Uruk</placeName>
+            <desc>Ancient Sumerian city in southern Mesopotamia containing the Kullaba and E-Anna precincts.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="7" xml:id="Sheet_07_Gilgamesh_Cycle">
+        <head>7. The <name xml:id="Epic_of_Gilgamesh" type="source">Epic of Gilgamesh</name>: The Mythological Rejection of the <name ref="E-Anna">E-Anna</name></head>
+
+        <div type="section" n="1">
+          <head>7.1 From <name ref="Sumerians">Sumerian</name> Warlord to <name ref="Akkadians">Akkadian</name> Civic Hero</head>
+          <p>The <name ref="Epic_of_Gilgamesh">Epic of Gilgamesh</name> serves as the definitive mythological articulation of the structural friction between the <name ref="Kullaba">Kullaba</name> and the <name ref="E-Anna">E-Anna</name>. The diachronic evolution of the text—from disjointed <name ref="Sumerians">Sumerian</name> poems (where the historical king is depicted largely as an aggressive, unmitigated <name ref="Proto-Indo-European" type="blocker">proto</name>-<term ref="Lugal" xml:lang="sux" rend="italic">lugal</term>) to the integrated Standard <name ref="Babylonians">Babylonian</name> epic compiled by the scribe <name xml:id="SIN_LEQI_UNNINNI-Sin_leqi_unninni" type="source">Sîn-lēqi-unninni</name>—mirrors the sociopolitical evolution of Mesopotamian statecraft itself. By the time the Standard <name ref="Akkadians">Akkadian</name> version crystallized, the culture had thoroughly metabolized the catastrophic thermodynamic collapse of Sargon's pure <term ref="Ishtarian">Ishtarian</term> state and had embraced the stabilized <name ref="Babylonians">Babylonian</name> Synthesis pioneered by <name ref="Hammurabi">Hammurabi</name>. Consequently, the epic is structured as a profound sociopsychological critique of the unchecked martial-erotic engine.</p>
+
+          <p>At the outset of the narrative, <name ref="Gilgamesh">Gilgamesh</name> is presented as a tyrant in a state of mimetic overdrive, exhausting the young men of <name ref="Uruk">Uruk</name> in constant martial exercises and claiming the right of first night with the brides of the city. He embodies the pure, destructive <name ref="E-Anna">E-Anna</name> <term ref="BDMB">BDMB</term> archetype, entirely unrestrained by paternal or civic boundaries. It is only through his homosocial bonding with <name xml:id="Enkidu" type="deity">Enkidu</name>—a figure created by the gods specifically to act as a thermodynamic counterweight—that his volatile alpha-energy is temporarily channeled outward (against <name xml:id="Humbaba" type="deity">Humbaba</name>). However, the ultimate crisis of the sovereign's legitimacy occurs upon his triumphant return to the city, precipitating a direct, existential confrontation with the <name ref="E-Anna">E-Anna</name> itself.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>7.2 Tablet VI: The Rejection of the <term ref="Hieros_Gamos" xml:lang="grc" rend="italic">Hieros Gamos</term></head>
+          <p>Upon cleansing himself and donning his royal garments, <name ref="Gilgamesh">Gilgamesh</name> attracts the passionate, possessive gaze of <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>. She immediately offers him the <term ref="Hieros_Gamos" xml:lang="grc" rend="italic">hieros gamos</term>—the very mechanism that fueled the <name ref="Akkadians">Akkadian</name> Empire's charismatic expansion. Her proposal is an explicit promise of unmediated wealth, mimetic prestige, and martial supremacy:</p>
+
+          <cit>
+            <quote>Come, <name ref="Gilgamesh">Gilgamesh</name>, be you my bridegroom! Grant me your seed, give it to me! Be you my husband, and I will be your wife! I will have harnessed for you a chariot of lapis lazuli and gold... Kings, nobles, and princes shall bow down beneath you.</quote>
+            <bibl>
+              <author xml:id="GEORGE-Andrew">Andrew George</author>, 
+              <title level="m" rend="italic">The Epic of Gilgamesh: The Babylonian Epic Poem and Other Texts in Akkadian and Sumerian</title> 
+              (<pubPlace>London</pubPlace>: <publisher>Penguin Books</publisher>, <date when="1999">1999</date>), p. <citedRange unit="page">48</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>Gilgamesh’s response is the thematic fulcrum of the epic. In a stunning reversal of Sargon's boast that <q><name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> granted me her love,</q> <name ref="Gilgamesh">Gilgamesh</name> vehemently rejects the goddess. He recognizes that the <name ref="E-Anna">E-Anna</name> mimetic engine is inherently lethal to its operator. He launches into a scathing recitation of her past lovers—<name ref="Dumuzi">Dumuzi</name>, the lion, the stallion, the shepherd—each of whom was initially elevated by her charismatic favor only to be brutally destroyed when her fickle desire inevitably mutated into annihilating violence:</p>
+
+          <cit>
+            <quote>You are a brazier that goes out when it freezes, a flimsy door that keeps out neither wind nor draught... Which of your lovers lasted forever? Which of your heroes went up to heaven? ... If you love me, you will treat me like them!</quote>
+            <bibl>
+              <author ref="GEORGE-Andrew">Andrew George</author>, 
+              <title level="m" rend="italic">The Epic of Gilgamesh</title>, pp. <citedRange unit="page">49-51</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>As <name xml:id="HARRIS-Rivkah" type="scholar">Rivkah Harris</name> observes, this repudiation is not merely a personal slight; it is an ideological rejection of a specific model of kingship. By refusing the goddess, <name ref="Gilgamesh">Gilgamesh</name> consciously rejects the volatile, thermodynamic short-circuit of the pure martial-erotic state. He recognizes that the <term ref="Ishtarian">Ishtarian</term> engine invariably consumes the sovereign it empowers.<note place="foot">See <bibl><author ref="HARRIS-Rivkah">Rivkah Harris</author>, <title level="m" rend="italic">Gender and Aging in Mesopotamia: The Gilgamesh Epic and Other Ancient Literature</title> (<pubPlace>Norman</pubPlace>: <publisher>University of Oklahoma Press</publisher>, <date when="2000">2000</date>), pp. <citedRange unit="page">120-123</citedRange>.</bibl> <name ref="HARRIS-Rivkah">Harris</name> highlights the structural inversion where the mortal king explicitly critiques and humiliates the immortal goddess, effectively stripping her of her unchallenged sovereign authority.</note></p>
+        </div>
+
+        <div type="section" n="3">
+          <head>7.3 The Extortion of <name ref="Anu">Anu</name> and the Unleashing of Chaos</head>
+          <p>Infuriated by her public rejection, Ishtar’s reaction perfectly encapsulates the chaotic, boundary-breaking terror of the <name ref="E-Anna">E-Anna</name>. She ascends to the heavens to confront her father, <name ref="Anu">Anu</name>, the supreme patriarchal figure of the <name ref="Kullaba">Kullaba</name>. This scene mythologizes the historical institutional friction between the two precincts of <name ref="Uruk">Uruk</name>. <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> demands the <name ref="Bull_of_Heaven">Bull of Heaven</name> to strike down <name ref="Gilgamesh">Gilgamesh</name>. When the <term ref="Deus_Otiosus" xml:lang="la" rend="italic">deus otiosus</term> attempts to assert rational, paternal order by reminding her that she provoked the insult through her own treacherous behavior, she bypasses his legal arbitration with an apocalyptic threat of mimetic contagion and structural inversion:</p>
+
+          <cit>
+            <quote>Father, give me the <name ref="Bull_of_Heaven">Bull of Heaven</name>, so he can kill <name ref="Gilgamesh">Gilgamesh</name> in his dwelling. If you do not give me the <name ref="Bull_of_Heaven">Bull of Heaven</name>, I shall smash the gates of the Netherworld... I shall bring up the dead to eat the living! And the dead will outnumber the living!</quote>
+            <bibl>
+              <author ref="GEORGE-Andrew">Andrew George</author>, 
+              <title level="m" rend="italic">The Epic of Gilgamesh</title>, p. <citedRange unit="page">52</citedRange>.
+            </bibl>
+          </cit>
+
+          <p><name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>'s threat to resurrect the dead is the ultimate manifestation of mimetic fury: the total obliteration of civic and cosmic boundaries, allowing the chaotic, undifferentiated mass to consume the structured world of the living. Faced with this thermodynamic meltdown, <name ref="Anu">Anu</name> capitulates and hands over the weapon of mass destruction. The <name ref="Kullaba">Kullaba</name>, in its purely theoretical or heavenly form, is structurally impotent against the raw existential extortion of the <name ref="E-Anna">E-Anna</name>.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>7.4 The Triumph of Civic Order and the Walls of <name ref="Uruk">Uruk</name></head>
+          <p>The resolution of the <name ref="Bull_of_Heaven">Bull of Heaven</name> episode marks a definitive victory for the civic, homosocial order over the uncontrolled martial-erotic impulse. <name ref="Gilgamesh">Gilgamesh</name> and <name ref="Enkidu">Enkidu</name> successfully slay the beast, preventing the annihilation of the city. In an act of supreme contempt, <name ref="Enkidu">Enkidu</name> tears off the bull's thigh and flings it in Ishtar's face—a stark desecration of her charismatic aura and a physical repudiation of the <name ref="E-Anna">E-Anna</name>'s coercive power. The text clearly demonstrates that the unbridled <name ref="E-Anna">E-Anna</name> state has been successfully quarantined by the heroes of the city.</p>
+
+          <p>Yet, the narrative enforces a strict thermodynamic cost: <name ref="Enkidu">Enkidu</name> must die for this transgression against the divine apparatus, precipitating Gilgamesh's frantic, doomed quest for biological immortality. The epic’s profound conclusion, however, solidifies its ideological alignment with the <name ref="Kullaba">Kullaba</name> paradigm. Having failed to achieve eternal life through magical or divine intervention, <name ref="Gilgamesh">Gilgamesh</name> returns to <name ref="Uruk">Uruk</name>. The poem ends exactly as it began, with the king instructing the ferryman <name xml:id="Ur-shanabi" type="deity">Ur-shanabi</name> to examine the city’s massive fortifications:</p>
+
+          <cit>
+            <quote>Go up, <name ref="Ur-shanabi">Ur-shanabi</name>, onto the wall of <name ref="Uruk">Uruk</name> and walk around. Examine its foundation, inspect its brickwork thoroughly—is not even the core of the brick structure of kiln-fired brick, and did not the Seven Sages themselves lay out its plan?</quote>
+            <bibl>
+              <author ref="GEORGE-Andrew">Andrew George</author>, 
+              <title level="m" rend="italic">The Epic of Gilgamesh</title>, p. <citedRange unit="page">99</citedRange>.
+            </bibl>
+          </cit>
+
+          <p><name ref="Gilgamesh">Gilgamesh</name> achieves his ultimate legitimacy and structural immortality not through the ecstatic, blood-soaked favor of the goddess, but through the enduring, architectural reality of the <name ref="Kullaba">Kullaba</name>. The burnt-brick walls of <name ref="Uruk">Uruk</name> represent boundaries, predictability, protection, and the triumph of human institutional engineering over chaotic <term ref="Mimetic_Desire">mimetic desire</term>. The <name ref="Epic_of_Gilgamesh">Epic of Gilgamesh</name> stands as the foundational literary monument declaring that the <term ref="Ishtarian">Ishtarian</term> engine must be subordinated to the civic and architectural laws of the father.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

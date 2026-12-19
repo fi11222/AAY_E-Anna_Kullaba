@@ -1,0 +1,246 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna03">Sheet 3 — Hammurabi of Babylon — The First Great Synthesis: The Ishtar Fist in the Anu Glove</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 3 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary political, anthropological, and philological scholarship, focusing on the Old Babylonian period.</p>
+        <listEvent>
+          <event xml:id="Ur_III" from="-2112" to="-2004">
+            <label>Ur-III period</label>
+            <desc>Era of the Third Dynasty of Ur in southern Mesopotamia (c. 2112–2004 BCE), characterized by centralized Sumerian royal ritual including formal hieros gamos ceremonies.</desc>
+          </event>
+          <event xml:id="Akitu">
+            <label>Akitu Festival</label>
+            <desc>Ancient Mesopotamian New Year festival celebrated in spring and autumn, involving royal renewal and sacred ritual.</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Code_of_Hammurabi">
+            <title level="m">Code of Hammurabi</title>
+            <date when="-1750">c. 1750 BCE</date>
+            <note>Babylonian legal code inscribed on a diorite stele during the reign of Hammurabi.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name xml:id="Enlil" type="deity">Enlil</name>
+          </item>
+          <item>
+            <name xml:id="Dumuzi" type="deity">Dumuzi</name>
+          </item>
+          <item>
+            <name xml:id="Inanna-Ishtar" type="deity">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name xml:id="Marduk" type="deity">Marduk</name>
+          </item>
+          <item>
+            <name xml:id="Shamash" type="deity">Shamash</name>
+          </item>
+          <item>
+            <name xml:id="Anu" type="deity">Anu</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Hieros_Gamos">hieros gamos</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Hammurabi" type="ruler">
+            <persName>
+              <forename>Hammurabi</forename>
+              <roleName type="nobility">King of Babylon</roleName>
+            </persName>
+            <birth notBefore="-1810">c. 1810 BCE</birth>
+            <death when="-1750">c. 1750 BCE</death>
+          </person>
+          <person xml:id="Naram-Sin" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Akkad</roleName>
+              <forename>Naram-Sin</forename>
+            </persName>
+            <note>Grandson of Sargon of Akkad and fourth ruler of the Akkadian Empire (r. c. 2254–2218 BCE).</note>
+          </person>
+          <person xml:id="Sargon_of_Akkad" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Akkad</roleName>
+              <forename>Sargon</forename>
+            </persName>
+            <note>Founder of the Akkadian Empire (r. c. 2334–2279 BCE).</note>
+          </person>
+          <person xml:id="Augustus" type="ruler">
+            <persName>
+              <roleName type="nobility">Roman Emperor</roleName>
+              <forename>Augustus</forename>
+              <addName type="birth">Gaius Octavius</addName>
+              <addName type="full">Imperator Caesar Divi Filius Augustus</addName>
+            </persName>
+            <birth when="-0063-09-23"/>
+            <death when="0014-08-19"/>
+          </person>
+          <person xml:id="Zimri-Lim" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Mari</roleName>
+              <forename>Zimri-Lim</forename>
+            </persName>
+            <note>Amorite ruler of the city-state of Mari (r. c. 1775–1761 BCE), defeated by Hammurabi.</note>
+          </person>
+          <person xml:id="KRAMER-Samuel_Noah" type="scholar">
+            <persName>
+              <forename type="first">Samuel</forename>
+              <forename type="middle">Noah</forename>
+              <surname>Kramer</surname>
+            </persName>
+            <birth when="1897-09-28"/>
+            <death when="1990-11-26"/>
+            <note>American Assyriologist and Sumerologist at the University of Pennsylvania; co-author of Myths of Enki, The Crafty God (1989) and author of The Sacred Marriage Rite (1969).</note>
+          </person>
+          <person xml:id="Shulgi" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Ur</roleName>
+              <forename>Shulgi</forename>
+            </persName>
+            <note>Second king of the Third Dynasty of Ur (r. c. 2094–2047 BCE).</note>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Akkadians" type="people">
+            <orgName>Akkadians</orgName>
+            <desc>Ancient East Semitic-speaking people of Mesopotamia centered at Akkad.</desc>
+          </org>
+          <org xml:id="Amorites" type="people">
+            <orgName>Amorites</orgName>
+            <desc>Ancient Northwest Semitic-speaking peoples who established dynasties across Mesopotamia, including Babylon and Mari.</desc>
+          </org>
+          <org xml:id="Gutians" type="people">
+            <orgName>Gutians</orgName>
+            <desc>Nomadic mountain people of the Zagros who contributed to the fall of the Akkadian Empire.</desc>
+          </org>
+          <org xml:id="Assyrians" type="people">
+            <orgName>Assyrians</orgName>
+            <desc>Ancient Mesopotamian people and rulers of the Neo-Assyrian Empire.</desc>
+          </org>
+          <org xml:id="Sumerians" type="people">
+            <orgName>Sumerians</orgName>
+            <desc>Ancient inhabitants of Sumer in southern Mesopotamia.</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Akkadian-speaking inhabitants of Babylonia in central-southern Mesopotamia.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Babylon" type="city">
+            <placeName>Babylon</placeName>
+            <desc>Ancient Mesopotamian city on the Euphrates, capital of Hammurabi's Babylonian Empire.</desc>
+          </place>
+          <place xml:id="Akkad" type="region">
+            <placeName>Akkad</placeName>
+            <desc>Ancient Mesopotamian region and empire founded by Sargon of Akkad.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of ancient Uruk dedicated to the sky god Anu.</desc>
+          </place>
+          <place xml:id="Nippur" type="city">
+            <placeName>Nippur</placeName>
+            <desc>Ancient Sumerian religious center in southern Mesopotamia dedicated to Enlil.</desc>
+          </place>
+          <place xml:id="Mesopotamia" type="region">
+            <placeName>Mesopotamia</placeName>
+            <desc>Historical region of Western Asia situated within the Tigris–Euphrates river system.</desc>
+          </place>
+          <place xml:id="Larsa" type="city">
+            <placeName>Larsa</placeName>
+            <desc>Ancient city-state of southern Mesopotamia rivaling Babylon in the Old Babylonian period.</desc>
+          </place>
+          <place xml:id="Eshnunna" type="city">
+            <placeName>Eshnunna</placeName>
+            <desc>Ancient Mesopotamian city-state in the Diyala River valley.</desc>
+          </place>
+          <place xml:id="Mari" type="city">
+            <placeName>Mari</placeName>
+            <desc>Ancient Semitic city-state on the middle Euphrates in Syria, ruled by Zimri-Lim.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred and administrative precinct of ancient Uruk dedicated to the goddess Inanna-Ishtar.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital of the Roman Kingdom, Republic, and Empire.</desc>
+          </place>
+        </listPlace>
+        <listObject>
+          <object xml:id="Stele_of_Hammurabi" type="artifact">
+            <objectName>Stele of Hammurabi</objectName>
+            <desc>Diorite stele bearing the Code of Hammurabi and a relief of Hammurabi before Shamash.</desc>
+          </object>
+        </listObject>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="3" xml:id="Sheet_Hammurabi_Babylon">
+        <head>3. <name ref="Hammurabi">Hammurabi</name> of <name ref="Babylon">Babylon</name> (The First Great Synthesis)</head>
+
+        <div type="section" n="1">
+          <head>3.1 The Post-<name ref="Akkadians">Akkadian</name> Pendulum and the <name xml:id="Amorites" type="people">Amorite</name> Warlords</head>
+          <p>After <name ref="Akkad">Akkad</name>'s destruction by the <name xml:id="Gutians" type="people">Gutians</name> and a brief interregnum, the <name ref="Assyrians">neo</name>-<name ref="Sumerians">Sumerian</name> <name xml:id="Ur_III" type="event">Ur III</name> state emerged. The <name ref="Ur_III">Ur III</name> kings attempted an ambitious constitutional synthesis, seeking to reconcile the overt self-deification pioneered by <name ref="Naram-Sin">Naram-Sin</name> with the restored paternal authority of the <name ref="Kullaba">Kullaba</name>, represented most prominently by <name ref="Enlil">Enlil</name> at <name ref="Nippur">Nippur</name>. This structural compromise was vividly dramatized through the <term ref="Hieros_Gamos">hieros gamos</term> (sacred marriage) celebration, conducted during one of the two annual <name ref="Akitu">Akitu</name> festivals. In this highly charged ritual, the deified king, adopting the persona of the shepherd god <name xml:id="Dumuzi" type="deity">Dumuzi</name>, <q>physically</q> consummated his marriage to the goddess <name ref="Inanna-Ishtar">Inanna</name>. While the exact mechanics of this ritual consummation remain a subject of debate—it is unclear precisely how <q>physical</q> the act was or who functioned as the goddess's earthly surrogate—administrative receipts from the period incontrovertibly document the construction and provisioning of an elaborate ceremonial bed for this specific purpose<note place="foot">For detailed discussions on the administrative evidence of the sacred marriage bed and the ideological synthesis of the <name ref="Ur_III">Ur III</name> period, see <bibl><author xml:id="SALLABERGER-Walther">Walther Sallaberger</author> and <author ref="WESTENHOLZ-Aage">Aage Westenholz</author>, <title level="m" rend="italic">Mesopotamia: Akkade-Zeit und Ur III-Zeit</title> (<pubPlace>Fribourg</pubPlace>: <publisher>Academic Press</publisher>, <date when="1999">1999</date>), pp. <citedRange unit="page">152-156</citedRange></bibl>; and <bibl><author xml:id="KLEIN-Jacob">Jacob Klein</author>, <title level="m" rend="italic">Three Šulgi Hymns: Sumerian Royal Hymns Glorifying King Šulgi of Ur</title> (<pubPlace>Ramat-Gan</pubPlace>: <publisher>Bar-Ilan University Press</publisher>, <date when="1981">1981</date>), pp. <citedRange unit="page">32-38</citedRange>.</bibl></note>. Ultimately, however, this frontal and overt synthesis of two diametrically opposed paradigms—the pure paternal legalism of <name ref="Enlil">Enlil</name> fused directly with the ecstatic, <term ref="Ishtarian">Ishtarian</term> martial-eroticism of <name ref="Inanna-Ishtar">Inanna</name>—proved thermodynamically unstable. The ideological contradictions were too glaring to be viable in the long term, contributing significantly to the dynasty's collapse in under a century.</p>
+
+          <p>The geopolitical landscape of <name ref="Mesopotamia">Mesopotamia</name> following the collapse of <name ref="Ur_III">Ur III</name> was defined by intense fragmentation. By the early second millennium BCE, the alluvium was dominated by rival <name ref="Amorites">Amorite</name> warlords ruling over fractured city-states such as <name xml:id="Larsa" type="place">Larsa</name>, <name xml:id="Eshnunna" type="place">Eshnunna</name>, and <name xml:id="Mari" type="place">Mari</name>. These rulers operated essentially as localized <term ref="BDMB">BDMB</term> figures, heavily reliant on personal charismatic authority and martial prowess. <name ref="Hammurabi">Hammurabi</name> of <name ref="Babylon">Babylon</name> (c. 1792–1750 BCE) emerged from this volatile matrix. However, unlike <name ref="Sargon_of_Akkad">Sargon</name>, who allowed the <name ref="E-Anna">E-Anna</name> engine to overheat and consume his dynasty, or the <name ref="Ur_III">Ur III</name> kings, whose attempted synthesis was overtly blatant and contradictory, <name ref="Hammurabi">Hammurabi</name> succeeded in engineering the first durably stable constitutional synthesis of the two ruler-legitimation modalities. He mastered the thermodynamic regulation of sovereignty by achieving balance between the explosive mimetic contagion of the <term ref="Ishtarian">Ishtarian</term> warband and the paternal, linguistic elder-prestige of the <name ref="Kullaba">Kullaba</name> apparatus. This <q><name ref="Babylonians">Babylonian</name> Synthesis</q><note place="foot">For a detailed analysis of how <name ref="Hammurabi">Hammurabi</name> successfully unified his empire by merging <name ref="Amorites">Amorite</name> military traditions with traditional Mesopotamian royal ideologies of justice, see <bibl><author xml:id="CHARPIN-Dominique">Dominique Charpin</author>, <title level="m" rend="italic">Hammurabi of Babylon</title>, trans. M.B. DeBevoise (<pubPlace>London</pubPlace>: <publisher>I.B. Tauris</publisher>, <date when="2012">2012</date>), pp. <citedRange unit="page">70-85</citedRange>.</bibl></note> became the foundational template for Eurasian statecraft, anticipating the identical structural mechanisms deployed by <name ref="Augustus">Augustus</name> in <name ref="Rome">Rome</name> nearly two millennia later.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>3.2 The Righteous Glove: <name ref="Marduk">Marduk</name>, <name ref="Shamash">Shamash</name>, and the Code</head>
+          <p>The most visible and enduring mechanism of <name ref="Hammurabi">Hammurabi</name>’s rule is the famous <name xml:id="Stele_of_Hammurabi" type="artifact">Stele of Hammurabi</name>, the ultimate manifestation of the <name ref="Kullaba">Kullaba</name> paradigm. The <name ref="Stele_of_Hammurabi">Stele</name> is not a utilitarian legal code in the modern statutory sense, but rather a colossal piece of ideological propaganda designed to project the <q>righteous ruler</q> persona<note place="foot">For the interpretation of the <name ref="Code_of_Hammurabi">Code</name> as a monument of royal apologia and cosmic justice rather than applied statutory law, see <bibl><author xml:id="ROTH-Martha_T">Martha T. Roth</author>, <title level="m" rend="italic">Law Collections from Mesopotamia and Asia Minor</title> (<pubPlace>Atlanta</pubPlace>: <publisher>Scholars Press</publisher>, <date when="1995">1995</date>), pp. <citedRange unit="page">71-75</citedRange>.</bibl></note>. At the apex of the monument, <name ref="Hammurabi">Hammurabi</name> is depicted not as a weapon-wielding warlord receiving the erotic embrace of <name ref="Inanna-Ishtar">Ishtar</name>, but standing in reverent, pious submission before the seated sun god <name ref="Shamash">Shamash</name>, the ultimate arbiter of cosmic justice. The prologue of the text explicitly grounds his authority in the mandate of <name ref="Anu">Anu</name>, <name ref="Enlil">Enlil</name>, and <name ref="Marduk">Marduk</name>, declaring his divine mission: <q rend="italic">to make justice visible in the land, to destroy the wicked person and the evil-doer, that the strong might not injure the weak.</q><note place="foot"><bibl><author ref="ROTH-Martha_T">Martha T. Roth</author>, <title level="m" rend="italic">Law Collections from Mesopotamia and Asia Minor</title>, p. <citedRange unit="page">76</citedRange>.</bibl></note> By adopting this paternalistic, protective posture, <name ref="Hammurabi">Hammurabi</name> systematically cultivated a <q>coalition of the meek</q> among his subject populations. He offered them the ultimate <name ref="Kullaba">Kullaba</name>-esque promise: linguistic arbitration, predictability, and protection from arbitrary violence. This righteous facade served as an institutional fire extinguisher, absorbing the friction of his military expansion and generating a massive reserve of sociopolitical trust that effectively insulated his regime from the endemic rebellions that had plagued the <name ref="Akkadians">Akkadian</name> monarchs.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>3.3 The Hidden Fist: The <name ref="Akitu">Akitu</name> and the <name ref="E-Anna">E-Anna</name> Engine</head>
+          <p>The brilliance of the <name ref="Babylonians">Babylonian</name> Synthesis lies in the fact that the righteous glove did not replace the <term ref="Ishtarian">Ishtarian</term> fist; it merely concealed and regulated it. Despite his pious rhetoric, <name ref="Hammurabi">Hammurabi</name> was an exceedingly ruthless military tactician. Over the course of his reign, he systematically dismantled his former allies—including the powerful <name xml:id="Zimri-Lim" type="ruler">Zimri-Lim</name> of <name ref="Mari">Mari</name>—employing espionage, betrayal, and overwhelming martial force to unify <name ref="Mesopotamia">Mesopotamia</name><note place="foot"><bibl><author ref="CHARPIN-Dominique">Dominique Charpin</author>, <title level="m" rend="italic">Hammurabi of Babylon</title> (<pubPlace>London</pubPlace>: <publisher>I.B. Tauris</publisher>, <date when="2012">2012</date>), pp. <citedRange unit="page">45-62</citedRange>.</bibl> <author ref="CHARPIN-Dominique">Charpin</author> meticulously details the Machiavellian diplomacy and brutal military campaigns that contradicted the king's pacifying public ideology.</note>.</p>
+
+          <p>To sustain the morale and mimetic loyalty of the standing army required to execute these campaigns, the <name ref="E-Anna">E-Anna</name> engine remained indispensable. <name ref="Hammurabi">Hammurabi</name>'s participation in the annual <name ref="Akitu">Akitu</name> festival, and his structural integration into the ideology of the <term ref="Hieros_Gamos">hieros gamos</term> with <name ref="Inanna-Ishtar">Ishtar</name>, provided the necessary charismatic hyper-valorization to bind and motivate his troops. However, this ideological continuity was expressed publicly in ways that differed markedly from the <name ref="Ur_III">Ur III</name> version. A significant literary shift has been documented by Assyriologists, including <name ref="KRAMER-Samuel_Noah">Samuel Noah Kramer</name>, who famously noted that the passionate, explicitly sexual <term ref="Hieros_Gamos">hieros gamos</term> poetry, which was aggressively publicized under <name ref="Ur_III">Ur III</name> kings like <name xml:id="Shulgi" type="ruler">Shulgi</name>, fades from the public monumental record during the Old <name ref="Babylonians">Babylonian</name> period.<note place="foot">See <bibl><author ref="KRAMER-Samuel_Noah">Samuel Noah Kramer</author>, <title level="m" rend="italic">The Sacred Marriage Rite: Aspects of Faith, Myth, and Ritual in Ancient Sumer</title> (<pubPlace>Bloomington</pubPlace>: <publisher>Indiana University Press</publisher>, <date when="1969">1969</date>), pp. <citedRange unit="page">85-103</citedRange>.</bibl> <name ref="KRAMER-Samuel_Noah">Kramer</name> details the decline of the public <name ref="Dumuzi">Dumuzi</name>-<name ref="Inanna-Ishtar">Inanna</name> royal hymns, observing that the ritual became more institutionalized and less poetically overt.</note> The overt public worship of <name ref="Inanna-Ishtar">Inanna-Ishtar</name> was toned down as well, but her function as the bloody patroness of the military was absolutely retained. When the <q>glove</q> comes off in the epilogue of his <name ref="Code_of_Hammurabi">Code</name>, <name ref="Hammurabi">Hammurabi</name> does not invoke <name ref="Shamash">Shamash</name> to handle his military rivals; he explicitly unleashes the fury of <name ref="Inanna-Ishtar">Inanna-Ishtar</name>:</p>
+
+          <cit>
+            <quote>May <name ref="Inanna-Ishtar">Inanna</name>, the lady of battle and conflict, who bares my weapons, my gracious protecting spirit, who loves my reign, curse his kingdom in her angry heart, and in her great wrath, change his grace into evil! May she shatter his weapons on the field of battle and conflict, and create confusion and revolt for him!</quote>
+            <bibl>
+              <author ref="ROTH-Martha_T">Martha T. Roth</author>, 
+              <title level="m" rend="italic">Law Collections from Mesopotamia and Asia Minor</title> 
+              (<pubPlace>Atlanta</pubPlace>: <publisher>Scholars Press</publisher>, <date when="1995">1995</date>), p. <citedRange unit="page">138</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>The goddess still granted <name ref="Hammurabi">Hammurabi</name> martial-erotic fitness to rule. However, unlike <name ref="Sargon_of_Akkad">Sargon</name>, he did not broadcast this <term ref="Ishtarian">Ishtarian</term> relationship as his <hi rend="italic">sole</hi> or even primary justification for sovereignty. The fist remained functionally active on the battlefield and in the esoteric cultic sphere, but it was rigorously filtered through the public-facing administrative legitimacy of <name ref="Marduk">Marduk</name> and <name ref="Shamash">Shamash</name>. Consequently, the mimetic contagion of the warband was harnessed for conquest, while the newly subjugated populations were immediately pacified and reassured by the reliable imposition of <name ref="Kullaba">Kullaba</name>-style jurisprudence.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

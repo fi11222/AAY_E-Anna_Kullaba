@@ -1,0 +1,284 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna13">Sheet 13 — Sassanid Persia — Zoroastrianism and the Last Red Synthesis</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 13 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary historical and religious scholarship on the evolution of Zoroastrianism and the Sassanid state apparatus.</p>
+        <listEvent>
+          <event xml:id="Vedas" notBefore="-1500" notAfter="-0500">
+            <label>Composition of the Vedas</label>
+            <desc>Formative period of the sacred Sanskrit Vedic corpus in South Asia (c. 1500–500 BCE).</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Gathas">
+            <author ref="Zarathustra">Zarathustra</author>
+            <title level="m">Gathas</title>
+            <note>Old Avestan hymns attributed to Zarathustra, forming the oldest layer of the Avesta.</note>
+          </bibl>
+          <bibl xml:id="Avesta">
+            <title level="m">Avesta</title>
+            <note>Primary collection of sacred texts of Zoroastrianism, comprising the Gathas and the Younger Avesta.</note>
+          </bibl>
+          <bibl xml:id="Vendidad">
+            <title level="m">Vendidad (Videvdat)</title>
+            <note>Younger Avestan legal and purity code of Zoroastrianism in which Vedic Indra is demoted to the arch-demon Indar.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Indra">Indra</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Indar">Indar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Ahura_Mazda">Ahura Mazda</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Anahita">Anahita</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Ahriman">Ahriman</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Zoroastrianism">Zoroastrianism</term>
+          </item>
+          <item>
+            <term xml:id="Männerbund">Männerbund</term>
+          </item>
+          <item>
+            <term xml:id="Magi">Magi</term>
+          </item>
+          <item>
+            <term xml:id="Asha">asha</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Shahanshah">Šāhānšāh</term>
+          </item>
+          <item>
+            <term xml:id="Khvarenah">khvarenah</term>
+          </item>
+          <item>
+            <term xml:id="Kullaba_E-Anna_Model">Kullaba-E-Anna</term>
+          </item>
+          <item>
+            <term xml:id="Shah">Shah</term>
+          </item>
+          <item>
+            <term xml:id="Druj" xml:lang="ae" rend="italic">druj</term>
+          </item>
+          <item>
+            <term xml:id="Priest-King">priest-king</term>
+          </item>
+          <item>
+            <term xml:id="Mobed" xml:lang="pal" rend="italic">mobed</term>
+          </item>
+          <item>
+            <term xml:id="The_Red">the Red</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="The_Black">the black</term>
+          </item>
+          <item>
+            <term xml:id="Islam">Islam</term>
+          </item>
+          <item>
+            <term xml:id="Abrahamic_Faiths">Abrahamic</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Zarathustra" type="prophet">
+            <persName>
+              <forename>Zarathustra</forename>
+              <addName type="alias" xml:lang="grc">Zoroaster</addName>
+            </persName>
+            <note>Ancient Iranian prophet and religious reformer, founder of Zoroastrianism.</note>
+          </person>
+          <person xml:id="Hammurabi" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Hammurabi</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Babylon">Babylon</placeName>
+              </addName>
+            </persName>
+            <birth notBefore="-1820" notAfter="-1800">c. 1810 BCE</birth>
+            <death when="-1750">c. 1750 BCE</death>
+          </person>
+          <person xml:id="Darius_the_Great" type="ruler">
+            <persName>
+              <roleName type="royal">King of Kings</roleName>
+              <forename>Darius</forename>
+              <genName type="regnal">I</genName>
+              <addName type="epithet">the Great</addName>
+            </persName>
+            <birth when="-0550">c. 550 BCE</birth>
+            <death when="-0486">486 BCE</death>
+          </person>
+          <person xml:id="Smerdis" type="ruler">
+            <persName>
+              <forename>Smerdis</forename>
+              <addName type="alias">Gaumata</addName>
+            </persName>
+            <death when="-0522">522 BCE</death>
+            <note>Greek name for Bardiya / the Magian pretender overthrown by Darius I.</note>
+          </person>
+          <person xml:id="Bardiya" type="ruler">
+            <persName>
+              <forename>Bardiya</forename>
+            </persName>
+            <death when="-0522">522 BCE</death>
+            <note>Son of Cyrus the Great and brother of Cambyses II, denounced in the Behistun Inscription.</note>
+          </person>
+          <person xml:id="Kartir" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Mobed</roleName>
+              <forename>Kartir</forename>
+              <addName type="alias">Kerdīr</addName>
+            </persName>
+            <note>3rd-century CE Zoroastrian high priest of the early Sassanid Empire.</note>
+          </person>
+          <person xml:id="Augustus" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Augustus</forename>
+              <addName type="birth">Gaius Octavius</addName>
+              <addName type="alias">Gaius Julius Caesar Octavianus</addName>
+            </persName>
+            <birth when="-0063-09-23">63 BCE</birth>
+            <death when="0014-08-19"/>
+          </person>
+          <person xml:id="Constantine" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename type="first">Flavius</forename>
+              <forename type="middle">Valerius</forename>
+              <surname>Constantinus</surname>
+              <genName type="regnal">I</genName>
+              <addName type="epithet">the Great</addName>
+            </persName>
+            <birth when="0272-02-27">c. 272</birth>
+            <death when="0337-05-22"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Indo-Iranians" type="people">
+            <orgName>Indo-Iranians</orgName>
+            <desc>Eastern branch of Indo-European peoples comprising Indo-Aryans and Iranians.</desc>
+          </org>
+          <org xml:id="Zoroastrians" type="religion">
+            <orgName>Zoroastrians</orgName>
+            <desc>Adherents and priesthood of Zoroastrianism.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Sassanid_Empire" type="empire">
+            <placeName>Sassanid Empire</placeName>
+            <desc>Last pre-Islamic Persian empire (224–651 CE).</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Achaemenid_Empire" type="empire">
+            <placeName>Achaemenid Empire</placeName>
+            <desc>First Persian Empire (550–330 BCE).</desc>
+          </place>
+          <place xml:id="Parthian_Empire" type="empire">
+            <placeName>Parthian Empire</placeName>
+            <desc>Arsacid Iranian empire (247 BCE–224 CE) preceding the Sassanids.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity.</desc>
+          </place>
+        </listPlace>
+        <listObject>
+          <object xml:id="Naqsh-e_Rustam" type="monument">
+            <objectName>Naqsh-e Rustam</objectName>
+            <desc>Ancient necropolis and rock-relief site near Persepolis featuring Achaemenid tombs and Sassanid royal investiture reliefs.</desc>
+          </object>
+          <object xml:id="Taq-e_Bostan" type="monument">
+            <objectName>Taq-e Bostan</objectName>
+            <desc>Sassanid rock-cut relief complex near Kermanshah depicting royal investiture by Ahura Mazda and Anahita.</desc>
+          </object>
+          <object xml:id="Behistun_Inscription" type="inscription">
+            <objectName>Behistun Inscription</objectName>
+            <desc>Monumental multilingual Achaemenid rock relief and inscription commissioned by Darius the Great.</desc>
+          </object>
+          <object xml:id="Ka_ba-ye_Zartosht" type="monument">
+            <objectName>Ka'ba-ye Zartosht</objectName>
+            <desc>Achaemenid tower at Naqsh-e Rustam bearing Middle Persian inscriptions of Shapur I and the high priest Kartir.</desc>
+          </object>
+        </listObject>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="13" xml:id="Sheet_13_Sassanid_Persia">
+        <head>13. <name ref="Sassanid_Empire">Sassanid Persia</name>: <term ref="Zoroastrianism">Zoroastrianism</term> and the Last Red Synthesis</head>
+
+        <div type="section" n="1">
+          <head>13.1 The Return of the Repressed: From the <name ref="Gathas">Gathas</name> to the Younger <name type="source" xml:id="Avesta">Avesta</name></head>
+          <p>In our examination of early <name ref="Indo-Iranians">Indo-Iranian</name> dynamics (Sheet 4), we observed that the prophet <name ref="Zarathustra">Zarathustra</name> engineered a radical, puritanical theological revolution. In the <name ref="Gathas">Gathas</name>, the oldest layers of the <name ref="Avesta">Avesta</name>, <name ref="Zarathustra">Zarathustra</name> violently purged the overt martial-erotic deities of the <name ref="Indo-Iranians">Indo-Iranian</name> warband, demoting them to malignant <hi rend="italic">daivas</hi><note place="foot">For the demonization of ancient martial deities, see <bibl><author ref="BOYCE-Mary">Mary Boyce</author>, <title level="m" rend="italic">A History of Zoroastrianism, Volume I: The Early Period</title> (<pubPlace>Leiden</pubPlace>: <publisher>Brill</publisher>, <date when="1975">1975</date>), p. <citedRange unit="page">85</citedRange>.</bibl> Boyce observes that <name ref="Indra">Indra</name>, the paramount warrior god of the <name ref="Vedas">Vedic</name> pantheon, was explicitly demoted to the arch-demon <name type="deity" xml:id="Indar">Indar</name> in the <name ref="Zoroastrians">Zoroastrian</name> <name type="source" xml:id="Vendidad">Vendidad</name>, reflecting a total theological repudiation of the martial <term ref="Männerbund">Männerbund</term>.</note> and elevating the supreme, paternal singularity of <name ref="Ahura_Mazda">Ahura Mazda</name>. However, as the <name ref="Hammurabi">Hammurabi</name> synthesis conclusively demonstrated (Sheet 3), a purely <name ref="Kullaba">Kullaba</name>-centric theology could not be expected to sustainably govern a massive territorial empire on its own (at least in the first and second millennia BCE); it inevitably lacked the contagious charismatic gravitational pull required to bind a martial apparatus and extract compliance. Consequently, the repressed <name ref="E-Anna">E-Anna</name> engine inevitably returned. In the so-called <q>Younger <name ref="Avesta">Avesta</name>,</q> the martial-erotic dynamic unmistakably reasserts itself, most notably through the figure of <name ref="Anahita">Anahita</name> (Aredvi Sura <name ref="Anahita">Anahita</name>), the <q>Strong, Immaculate Waters.</q> Despite Zarathustra's original vision, the ancient Near Eastern engine of the martial-erotic goddess proved sociopolitically indispensable.<note place="foot">For the diachronic evolution of the Avestan texts and the gradual reintegration of pre-<name ref="Zoroastrians">Zoroastrian</name> deities into the Younger <name ref="Avesta">Avesta</name>, see <bibl><author ref="SKJAERVO-Prods_Oktor">Prods Oktor Skjærvø</author>, <title level="a">The Avesta as Source for the Early History of the Iranians</title>, in <title level="m" rend="italic">The Indo-Aryans of Ancient South Asia</title>, ed. George Erdosy (<pubPlace>Berlin</pubPlace>: <publisher>De Gruyter</publisher>, <date when="1995">1995</date>), pp. <citedRange unit="page">155-176</citedRange>.</bibl> and <bibl><author xml:id="HINTZE-Almut">Almut Hintze</author>, <title level="a">The Avesta in the Parthian Period</title>, in <title level="m" rend="italic">Das Partherreich und seine Zeugnisse</title>, ed. Josef Wiesehöfer (<pubPlace>Stuttgart</pubPlace>: <publisher>Franz Steiner</publisher>, <date when="1998">1998</date>), pp. <citedRange unit="page">147-161</citedRange>.</bibl></note></p>
+        </div>
+
+        <div type="section" n="2">
+          <head>13.2 The First Integrated Monotheizing Synthesis</head>
+          <p>This reintegration makes <term ref="Zoroastrianism">Zoroastrianism</term> an extraordinarily pivotal case study: it is the first fully integrated, monotheizing religion—complete with formal dogma, standardized rituals, sacred scriptures, and a rigorous, hierarchical priesthood—to explicitly adopt the dual sovereignty synthesis. While the <name ref="Achaemenid_Empire">Achaemenid Empire</name> and the subsequent <name xml:id="Parthian_Empire" type="place">Parthian Empire</name> undoubtedly utilized this paradigm, the scarcity of their internal textual and theological records limits our granular reconstruction. It is in the <name ref="Sassanid_Empire">Sassanid Empire</name> (224–651 CE) that this structural synthesis is spectacularly and unambiguously attested. The Sassanid state engineered an orthodox, institutionalized balance between the strict purity laws of the cosmos and the visceral, kinetic power of the battlefield.<note place="foot">For comprehensive historical overviews of the <name ref="Sassanid_Empire">Sassanid Empire</name> and its institutional synthesis of <name ref="Zoroastrians">Zoroastrian</name> orthodoxy with imperial administration, see <bibl><author xml:id="DARYAEE-Touraj">Touraj Daryaee</author>, <title level="m" rend="italic">Sasanian Persia: The Rise and Fall of an Empire</title> (<pubPlace>London</pubPlace>: <publisher>I.B. Tauris</publisher>, <date when="2009">2009</date>)</bibl>; and <bibl><author xml:id="WIESEHOFER-Josef">Josef Wiesehöfer</author>, <title level="m" rend="italic">Ancient Persia</title>, trans. Azizeh Azodi (<pubPlace>London</pubPlace>: <publisher>I.B. Tauris</publisher>, <date when="2001">2001</date>), pp. <citedRange unit="page">153-221</citedRange>.</bibl></note></p>
+        </div>
+
+        <div type="section" n="3">
+          <head>13.3 The Sassanid Culmination: <name ref="Ahura_Mazda">Ahura Mazda</name> and <name ref="Anahita">Anahita</name></head>
+          <p>In the Sassanid formulation, the <name ref="Kullaba">Kullaba</name> was managed by the <term ref="Magi">Magi</term> (the <name ref="Zoroastrians">Zoroastrian</name> clergy), who administered the rigid purity laws, the fire temples, and the universalizing theology of <term ref="Asha">asha</term> (cosmic truth and order) under the supreme father-god <name ref="Ahura_Mazda">Ahura Mazda</name>. This provided the <q>glove</q> of predictable, righteous administration. Conversely, the kinetic <q>fist</q> of the state—the <term ref="BDMB">BDMB</term> energy of the <term xml:id="Shahanshah">Šāhānšāh</term> (King of Kings)—was sustained by the <name ref="E-Anna">E-Anna</name> mechanism. In monumental rock reliefs, such as those at <name type="artifact" xml:id="Naqsh-e_Rustam">Naqsh-e Rustam</name> and <name type="artifact" xml:id="Taq-e_Bostan">Taq-e Bostan</name>, the king is repeatedly depicted receiving the <term ref="Khvarenah">khvarenah</term> (the divine royal glory or martial mandate<note place="foot">For an analysis of the visual representation of the <term ref="Khvarenah">khvarenah</term> in Sassanid investiture reliefs, see <bibl><author xml:id="CANEPA-Matthew_P">Matthew P. Canepa</author>, <title level="m" rend="italic">The Two Eyes of the Earth: Art and Ritual of Kingship Between Rome and Sasanian Iran</title> (<pubPlace>Berkeley</pubPlace>: <publisher>University of California Press</publisher>, <date when="2009">2009</date>), pp. <citedRange unit="page">57-61</citedRange>.</bibl></note>) not only from <name ref="Ahura_Mazda">Ahura Mazda</name> but prominently from <name ref="Anahita">Anahita</name>.</p>
+
+          <p>The goddess, heavily syncretized over centuries with the Mesopotamian <name ref="Inanna-Ishtar">Ishtar</name>, effectively operates as the divine consort and martial sponsor of the warlord. She validates his right to exercise lethal force and conquer. The Sassanid state explicitly required both: the <term ref="Magi">Magi</term> to declare the king's rule lawful and cosmically ordered, and <name ref="Anahita">Anahita</name> to grant him the terrifying, mimetic invincibility required to crush <name ref="Rome">Rome</name> and the steppe nomads.<note place="foot">For the geopolitical necessity of martial prestige during the protracted conflicts with <name ref="Rome">Rome</name> and nomadic frontier confederations, see <bibl><author xml:id="HOWARD_JOHNSTON-James">James Howard-Johnston</author>, <title level="m" rend="italic">East Rome, Sasanian Persia and the End of Antiquity</title> (<pubPlace>Aldershot</pubPlace>: <publisher>Ashgate</publisher>, <date when="2006">2006</date>)</bibl>.</note></p>
+
+          <p>The cosmic dualism of <term ref="Zoroastrianism">Zoroastrianism</term> (Good vs. Evil) is often considered one of its defining features, but it should not be confused with the <term ref="Kullaba_E-Anna_Model">Kullaba-E-Anna</term> dichotomy outlined here. Within Sassanian royal ideology, <name ref="Zoroastrians">Zoroastrian</name> dualism is entirely within the realm of theological justification. It is simply a starker formulation of the notion of <q>righteousness</q> that was already present in the <name ref="Hammurabi">Hammurabi</name> synthesis. Both <name ref="Ahura_Mazda">Ahura Mazda</name> (<name ref="Kullaba">Kullaba</name>) and <name ref="Anahita">Anahita</name> (<name ref="E-Anna">E-Anna</name>) are on the side of <q>Good</q> fighting against the cosmic evil of <name type="deity" xml:id="Ahriman">Ahriman</name>. The <term ref="Magi">Magi</term> fight <name ref="Ahriman">Ahriman</name> through ritual purity, law, and truth (<term ref="Asha">asha</term>), while the <term ref="Shahanshah">Šāhānšāh</term> and <name ref="Anahita">Anahita</name> fight <name ref="Ahriman">Ahriman</name> through the kinetic, mimetic violence of the cavalry charge. The Sassanid state harnessed both functions under the banner of the <q>Good Religion</q>. However, <name ref="Ahriman">Ahriman</name> also remained an implicit threat that the <term ref="Magi">Magi</term> could wield against a rogue <term ref="Shah">Shah</term> by rejecting him on the side of the <term xml:lang="ae" rend="italic" ref="Druj">druj</term>, thus creating a devastating <q>coalition of the meek</q> against him. For the <term ref="Magi">Magi</term>, this is the nuclear option, but it is always useful as an implicit threat. This tool appears to have been used already in the <name ref="Achaemenid_Empire">Achaemenid period</name> during the reign of <name type="ruler" xml:id="Darius_the_Great">Darius the Great</name>, as the <name type="artifact" xml:id="Behistun_Inscription">Behistun Inscription</name> (no doubt largely written by the <term ref="Magi">Magi</term> faction which supported Darius) attests. By calling the deposed ruler <name type="ruler" xml:id="Smerdis">Smerdis</name>/<name type="ruler" xml:id="Bardiya">Bardiya</name> a <q>man of the lie</q> the writers of the inscription firmly reject him into the realm of absolute condemnation.<note place="foot">In the <name ref="Behistun_Inscription">Behistun Inscription</name>, <name ref="Darius_the_Great">Darius the Great</name> systematically employs the theological concept of the Lie (<term ref="Druj">druj</term> / Old Persian <hi rend="italic">drauga</hi>) to delegitimize his rivals, declaring: <q>The Lie made them rebellious, so that these men deceived the people.</q> See <bibl><author xml:id="KENT-Roland_G">Roland G. Kent</author>, <title level="m" rend="italic">Old Persian: Grammar, Texts, Lexicon</title> (<pubPlace>New Haven</pubPlace>: <publisher>American Oriental Society</publisher>, <date when="1953">1953</date>), DB IV.34, p. <citedRange unit="page">131</citedRange>.</bibl> Darius portrays the usurper <name ref="Smerdis">Smerdis</name> (<name ref="Bardiya">Bardiya</name>) fundamentally as a practitioner of the Lie.</note> Did some among the <term ref="Magi">Magi</term>, like the famous <name type="prophet" xml:id="Kartir">Kartir</name>,<note place="foot"><name ref="Kartir">Kartir</name> (or <name ref="Kartir">Kerdīr</name>) was an exceptionally powerful high <term ref="Priest-King">priest</term> (<term xml:id="Mobed" xml:lang="pal" rend="italic">mobed</term>) of the early <name ref="Sassanid_Empire">Sassanid Empire</name> who served under multiple successive Shahs in the third century CE. He consolidated <name ref="Zoroastrians">Zoroastrian</name> orthodoxy, centralized the religious administration, and systematically persecuted rival faiths like Manichaeism, Christianity, and Buddhism, wielding unprecedented political influence for a non-royal figure. See <bibl><author ref="DARYAEE-Touraj">Touraj Daryaee</author>, <title level="m" rend="italic">Sasanian Persia: The Rise and Fall of an Empire</title> (<pubPlace>London</pubPlace>: <publisher>I.B. Tauris</publisher>, <date when="2009">2009</date>), pp. <citedRange unit="page">74-77</citedRange>.</bibl></note> once entertain the idea of a <q><name ref="Zoroastrians">Zoroastrian</name> Republic of Iran</q> entirely free of the need for a potentially troublesome <term ref="Shah">Shah</term>? We may imagine it, based on the tone of certain inscriptions,<note place="foot">In his monumental rock inscription at the <name type="artifact" xml:id="Ka_ba-ye_Zartosht">Ka'ba-ye Zartosht</name>, <name ref="Kartir">Kartir</name> breaks with precedent by leaving propaganda of his own—a privilege normally reserved strictly for the King of Kings. His boastful tone, detailing his consolidation of the priesthood, execution of state policy, and establishment of sacred fires, projects an authority that directly rivals royal prerogatives, hinting at the theoretical possibility of a purely <term ref="Magi">magian</term> administration. See <bibl><author ref="SKJAERVO-Prods_Oktor">Prods Oktor Skjærvø</author>, <title level="a">Kerdīr</title>, in <title level="m" rend="italic">Encyclopædia Iranica</title>, Vol. XV, Fasc. 6 (<date when="2011">2011</date>), pp. <citedRange unit="page">608-628</citedRange>.</bibl></note> but no source attests that any such idea was ever seriously considered.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>13.4 The Last Bastion of <term ref="The_Red">the Red</term></head>
+          <p>Crucially, <name ref="Sassanid_Empire">Sassanid Persia</name> represents the absolute terminus of <term ref="The_Red">the red</term> <name ref="E-Anna">E-Anna</name> in the ancient Near Eastern and Western world. It was the final major imperial power to operate a state religion that officially and overtly worshipped a female deity of martial-erotic power alongside the paternal god of order. While <name ref="Rome">Rome</name> had transitioned its <term ref="Ishtarian">Ishtarian</term> engine into <term ref="The_Black">the black</term> under <name ref="Augustus">Augustus</name> (and even more so under <name ref="Constantine">Constantine</name>), the Sassanid state openly celebrated the <term ref="Ishtarian">Ishtarian</term> dynamic of sovereignty justification right up until its catastrophic geopolitical collapse in the 7th century CE. Its conquerors, the armies of <term ref="Islam">Islam</term>, brought with them the ultimate, uncompromising formulation of the <term ref="Abrahamic_Faiths">Abrahamic Faiths</term>. As will be explored in Sheet 14, <term ref="Islam">Islam</term> forced the <name ref="E-Anna">E-Anna</name> engine permanently into the covert sphere, irrevocably altering the architectural visibility of the dual sovereignty engine across Eurasia.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

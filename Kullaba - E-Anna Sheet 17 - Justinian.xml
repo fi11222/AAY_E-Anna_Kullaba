@@ -1,0 +1,187 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna17">Sheet 17 — The Reign of Justinian — The Covert E-Anna and the Empress from the Hippodrome</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 17 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from late antique historiography, Procopius's Secret History, and Byzantine political theology.</p>
+        <listEvent>
+          <event xml:id="Corpus_Juris_Civilis" from="0529" to="0534">
+            <label>Codification of the Corpus Juris Civilis</label>
+            <desc>Comprehensive codification of Roman jurisprudence commissioned by Emperor Justinian I (529–534 CE).</desc>
+          </event>
+        </listEvent>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Venus_Victrix">Venus Victrix</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Apollonian">Apollonian</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="The_Black">the black</term>
+          </item>
+          <item>
+            <term xml:id="Porneia">porneia</term>
+          </item>
+          <item>
+            <term xml:id="Renovatio_Imperii">Renovatio Imperii</term>
+          </item>
+          <item>
+            <term xml:id="Bucellarii" xml:lang="la" rend="italic">bucellarii</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Justinian" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Justinian</forename>
+              <genName type="regnal">I</genName>
+              <addName type="epithet">the Great</addName>
+              <addName type="birth">Flavius Petrus Sabbatius</addName>
+            </persName>
+            <birth when="0482"/>
+            <death when="0565-11-14"/>
+          </person>
+          <person xml:id="Theodora" type="ruler">
+            <persName>
+              <roleName type="imperial">Byzantine Empress</roleName>
+              <forename>Theodora</forename>
+            </persName>
+            <birth notBefore="0497" notAfter="0500">c. 497–500</birth>
+            <death when="0548-06-28"/>
+          </person>
+          <person xml:id="Belisarius" type="ruler">
+            <persName>
+              <roleName type="military">Magister Militum</roleName>
+              <forename>Flavius</forename>
+              <surname>Belisarius</surname>
+            </persName>
+            <birth when="0505">c. 505</birth>
+            <death when="0565-03"/>
+          </person>
+          <person xml:id="Antonina" type="ruler">
+            <persName>
+              <roleName type="nobility">Patrikia</roleName>
+              <forename>Antonina</forename>
+            </persName>
+            <birth when="0495">c. 495</birth>
+            <death notBefore="0565">after 565</death>
+            <note>Wife of the Byzantine general Belisarius.</note>
+          </person>
+          <person xml:id="PROCOPIUS-Procopius" type="scholar">
+            <persName>
+              <forename>Procopius</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Caesarea</placeName>
+              </addName>
+            </persName>
+            <birth when="0500">c. 500</birth>
+            <death when="0565">c. 565</death>
+          </person>
+          <person xml:id="Justin_I" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Justin</forename>
+              <genName type="regnal">I</genName>
+            </persName>
+            <birth when="0450">c. 450</birth>
+            <death when="0527-08-01"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Excubitors" type="military">
+            <orgName>Excubitors</orgName>
+            <desc>Elite Byzantine imperial palace guard founded under Leo I and commanded by Justin I.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Byzantium" type="empire">
+            <placeName>Byzantium</placeName>
+            <desc>Eastern Roman (Byzantine) Empire centered on Constantinople.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity.</desc>
+          </place>
+          <place xml:id="Illyrian" type="region">
+            <placeName>Illyria</placeName>
+            <desc>Western Balkan region of the Roman Empire, homeland of Justin I and Justinian.</desc>
+          </place>
+        </listPlace>
+        <listObject>
+          <object xml:id="Hagia_Sophia" type="monument">
+            <objectName>Hagia Sophia</objectName>
+            <desc>Monumental patriarchal cathedral in Constantinople rebuilt by Emperor Justinian I (532–537 CE).</desc>
+          </object>
+        </listObject>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="17" xml:id="Sheet_17_Byzantium_Justinian">
+        <head>17. <name ref="Byzantium">Byzantium</name> under <name ref="Justinian">Justinian</name>: The Covert <name ref="E-Anna">E-Anna</name> and the Empress from the Hippodrome</head>
+
+        <div type="section" n="1">
+          <head>17.1 The Historiographical Anomaly of the <q>Circus Empresses</q></head>
+          <p>The reign of <name ref="Justinian">Justinian</name> I (527–565 CE) represents the apogee of the Early Byzantine Empire. <name ref="Justinian">Justinian</name> is universally celebrated as the ultimate architect of the Christian <name ref="Kullaba">Kullaba</name>. Through the monumental compilation of the <name ref="Corpus_Juris_Civilis">Corpus Juris Civilis</name> and the construction of the <name xml:id="Hagia_Sophia" type="artifact">Hagia Sophia</name>, he projected an awe-inspiring, <term ref="Apollonian">Apollonian</term> aura of absolute legal, bureaucratic, and theological order. Yet, embedded at the very apex of this hyper-orthodox, rigidly hierarchical state lay a profound sociological anomaly that has baffled historians for centuries.</p>
+
+          <p><name ref="Justinian">Justinian</name>, the most powerful man in the world, shattered centuries of <name ref="Rome">Roman</name> legal precedent to marry <name ref="Theodora">Theodora</name>—a woman of the lowest possible social stratum, a former actress, dancer, and erotic performer from the Hippodrome. Compounding this anomaly, his supreme military commander, <name type="ruler" xml:id="Belisarius">Belisarius</name>, married <name ref="Antonina">Antonina</name>, a woman with an almost identical, scandalous background in the theatrical demi-monde. Traditional historiography has struggled to articulate a compelling structural rationale for this phenomenon. Scholars often attribute these marriages to Justinian’s supposedly romantic, infatuated nature, his desire to bridge the gap with the turbulent circus factions (the Blues and Greens), or simply dismiss it as a bizarre historical quirk documented by a hostile and paranoid <name ref="PROCOPIUS-Procopius">Procopius</name>.<note place="foot">For standard historiographical attempts to rationalize this marriage, ranging from genuine romantic devotion to calculated political outreach toward the demes (circus factions) and Monophysites, see <bibl><author xml:id="EVANS-J_A_S">J. A. S. Evans</author>, <title level="m" rend="italic">The Empress Theodora: Partner of Justinian</title> (<pubPlace>Austin</pubPlace>: <publisher>University of Texas Press</publisher>, <date when="2002">2002</date>), pp. <citedRange unit="page">13-27</citedRange>.</bibl> Evans navigates the tension between Procopius's scandalous assertions and the pragmatic necessities of Justinian's early reign.</note></p>
+        </div>
+
+        <div type="section" n="2">
+          <head>17.2 The Re-emergence of the <name ref="E-Anna">E-Anna</name> Engine</head>
+          <p>Analyzed through the dual sovereignty framework, however, the <q>anomaly</q> vanishes. The marriages to <name ref="Theodora">Theodora</name> and <name ref="Antonina">Antonina</name> were not romantic eccentricities; they were the precise, structural re-activation of the <name ref="E-Anna">E-Anna</name> mimetic engine within the Byzantine state. <name ref="Justinian">Justinian</name> belonged to an upstart dynasty of lowly peasant origins (via his uncle <name type="ruler" xml:id="Justin_I">Justin I</name>)<note place="foot">For the humble, provincial origins of the Justinianic dynasty—beginning with <name ref="Justin_I">Justin I</name>, an <name type="place" xml:id="Illyrian">Illyrian</name> peasant who rose through the ranks of the imperial guard (the <name type="people" xml:id="Excubitors">Excubitors</name>)—and the resulting lack of traditional aristocratic capital, see <bibl><author xml:id="MOORHEAD-John">John Moorhead</author>, <title level="m" rend="italic">Justinian</title> (<pubPlace>London</pubPlace>: <publisher>Longman</publisher>, <date when="1994">1994</date>), pp. <citedRange unit="page">1-5</citedRange>.</bibl></note>; he lacked the established, multi-generational dynastic capital required to command the unquestioned loyalty of the old aristocratic elites. To execute his staggeringly ambitious military reconquest of the Western Mediterranean, he desperately required the kinetic, charismatic surplus of the <term ref="BDMB">BDMB</term> archetype.</p>
+
+          <p>Because the Byzantine state operated officially in <term ref="The_Black">the black</term>—where overt worship of a martial-erotic goddess like <name ref="Inanna-Ishtar">Ishtar</name> or <name ref="Venus_Victrix">Venus Victrix</name> was theologically impossible—the <name ref="E-Anna">E-Anna</name> dynamic had to be generated covertly. <name ref="Theodora">Theodora</name> and <name ref="Antonina">Antonina</name>, emerging from the deeply theatrical, physically transgressive world of the Hippodrome<note place="foot">On the late antique theatrical milieu, where actresses and dancers were legally marginalized and inextricably linked with prostitution and moral subversion in the public and ecclesiastical imagination, see <bibl><author xml:id="WEBB-Ruth">Ruth Webb</author>, <title level="m" rend="italic">Demons and Dancers: Performance in Late Antiquity</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="2008">2008</date>), pp. <citedRange unit="page">50-80</citedRange>.</bibl></note>, perfectly embodied the raw, scandalous, boundary-breaking energy of the <term ref="Porneia">porneia</term>. By elevating these <q>prostitutes</q> to the pinnacle of power, <name ref="Justinian">Justinian</name> and <name ref="Belisarius">Belisarius</name> forcefully injected the terrifying, charismatic allure of the <name ref="E-Anna">E-Anna</name> directly into the imperial core.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>17.3 The Thermodynamic Engine of the Reconquest</head>
+          <p>This covert synthesis—the impeccable <name ref="Kullaba">Kullaba</name> legalism of <name ref="Justinian">Justinian</name> operating in tandem with the terrifying, mimetic gravitational pull of <name ref="Theodora">Theodora</name>—fueled the only period in Byzantine history characterized by aggressive, expansionist, and ultimately unsustainable military reconquest.<note place="foot">For the ideological imperative and military dimensions of Justinian's <term xml:id="Renovatio_Imperii">Renovatio Imperii</term> (the recovery of the lost Western provinces), and the staggering material and demographic toll it exacted upon the Byzantine state, see <bibl><author xml:id="MAAS-Michael">Michael Maas</author>, ed., <title level="m" rend="italic">The Cambridge Companion to the Age of Justinian</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Cambridge University Press</publisher>, <date when="2005">2005</date>), pp. <citedRange unit="page">17-25</citedRange>.</bibl></note> <name ref="Theodora">Theodora</name> did not merely sit in the palace; as Procopius's <title level="m" rend="italic">Secret History</title> inadvertently reveals (despite its vitriolic hostility), she operated an immense, covert intelligence and patronage network that bypassed the official bureaucracy, terrorizing the elite and demanding absolute, mimetic submission.</p>
+
+          <p>Similarly, <name ref="Antonina">Antonina</name> accompanied <name ref="Belisarius">Belisarius</name> on his military campaigns, providing the necessary charismatic aura to bind the loyalty of his diverse, multi-ethnic mercenary armies (<term xml:id="Bucellarii" xml:lang="la" rend="italic">bucellarii</term>). The <name ref="E-Anna">E-Anna</name> engine, running covertly through these powerful women, generated the necessary thermodynamic thrust to conquer North Africa and Italy. However, exactly like the overt <term ref="Ishtarian">Ishtarian</term> empires before it, this engine ran dangerously hot. The attempt to simultaneously maintain the massive <name ref="Kullaba">Kullaba</name> bureaucracy in the East and fuel the <name ref="E-Anna">E-Anna</name> warbands in the West proved thermodynamically impossible, exhausting the empire's resources and leaving it critically vulnerable to the subsequent Islamic expansion.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

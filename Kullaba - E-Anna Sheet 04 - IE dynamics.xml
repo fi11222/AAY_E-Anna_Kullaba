@@ -1,0 +1,571 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna04">Sheet 4 — Proto-Indo-European Dynamics — The Thermodynamic Evolution of the Trifunctional Hypothesis</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 4 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary political, anthropological, and philological scholarship, expanding on Item 4 of the overarching framework.</p>
+        <listEvent>
+          <event xml:id="Battle_of_the_Ten_Kings">
+            <label>Battle of the Ten Kings</label>
+            <desc>Major Rigvedic conflict in which King Sudas of the Bharatas defeated a confederation of ten kings near the Parushni (Ravi) River.</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Gathas">
+            <title level="m">Gathas</title>
+            <note>Seventeen Avestan hymns traditionally attributed to Zarathustra, forming the oldest core of the Zoroastrian Yasna liturgy.</note>
+          </bibl>
+          <bibl xml:id="Rigveda">
+            <title level="m">Rigveda</title>
+            <note>Oldest of the four Vedic Samhitas, an ancient Indian collection of 1,028 Vedic Sanskrit hymns.</note>
+          </bibl>
+          <bibl xml:id="Risala">
+            <title level="m" rend="italic">Risāla</title>
+            <date when="0922">c. 922 CE</date>
+            <note>Travelogue of the 10th-century Abbasid envoy Ahmad ibn Fadlan, detailing his journey to the Volga Bulgars and observations of the Rus.</note>
+          </bibl>
+          <bibl xml:id="Weishu">
+            <title level="m" rend="italic">Weishu (Book of Wei)</title>
+            <date when="0554">554 CE</date>
+            <note>Official Chinese dynastic history of the Northern Wei dynasty compiled by Wei Shou.</note>
+          </bibl>
+          <bibl xml:id="Sima_Qian">
+            <author>Sima Qian</author>
+            <title level="m" rend="italic">Shiji (Records of the Grand Historian)</title>
+            <date when="-0094">c. 94 BCE</date>
+            <note>Monumental history of ancient China and neighboring steppe peoples compiled by Han dynasty historian Sima Qian.</note>
+          </bibl>
+          <bibl xml:id="Herodotus">
+            <author>Herodotus</author>
+            <title level="m" rend="italic">Histories</title>
+            <date when="-0430">c. 430 BCE</date>
+            <note>Greek historical work by Herodotus of Halicarnassus detailing the Greco-Persian Wars and the customs of Mediterranean and steppe peoples.</note>
+          </bibl>
+          <bibl xml:id="Mahabharata">
+            <title level="m" rend="italic">Mahābhārata</title>
+            <note>Major Sanskrit epic of ancient India recounting the Kurukshetra War and the fate of the Pandava brothers and Draupadi.</note>
+          </bibl>
+          <bibl xml:id="Inanna_and_Enki">
+            <title level="a">Inanna and Enki</title>
+            <note>Sumerian mythological narrative recounting Inanna's acquisition of the me (divine decrees of civilization) from Enki at Eridu and their transfer to Uruk.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name xml:id="Dyaus_Pita" type="deity">Dyā́wš pitā́</name>
+          </item>
+          <item>
+            <name xml:id="Perkwunas" type="deity">Parkūnya</name>
+          </item>
+          <item>
+            <name xml:id="Nasatya" type="deity">Nasatya</name>
+          </item>
+          <item>
+            <name xml:id="Parjanya" type="deity">Parjanya</name>
+          </item>
+          <item>
+            <name xml:id="Varuna" type="deity">Wárunas</name>
+          </item>
+          <item>
+            <name xml:id="Indra" type="deity">Índras</name>
+          </item>
+          <item>
+            <name xml:id="Mitra" type="deity">Mitrás</name>
+          </item>
+          <item>
+            <name xml:id="Ahura_Mazda" type="deity">Ahura Mazda</name>
+          </item>
+          <item>
+            <name xml:id="Agni" type="deity">Agni</name>
+          </item>
+          <item>
+            <name xml:id="Rudra" type="deity">Rudra</name>
+          </item>
+          <item>
+            <name xml:id="Prajapati" type="deity">Prajapatis</name>
+          </item>
+          <item>
+            <name xml:id="Vishnu" type="deity">Vishnu</name>
+          </item>
+          <item>
+            <name xml:id="Vayu" type="deity">Vayu</name>
+          </item>
+          <item>
+            <name xml:id="Shiva" type="deity">Shiva</name>
+          </item>
+          <item>
+            <name xml:id="Durga" type="deity">Durga</name>
+          </item>
+          <item>
+            <name xml:id="Kali" type="deity">Kali</name>
+          </item>
+          <item>
+            <name xml:id="Draupadi" type="deity">Draupadi</name>
+          </item>
+          <item>
+            <name xml:id="Yudhishthira" type="deity">Yudhishthira</name>
+          </item>
+          <item>
+            <name xml:id="Maruts" type="deity">Maruts</name>
+          </item>
+          <item>
+            <name xml:id="Rodasi" type="deity">Rodasī</name>
+          </item>
+          <item>
+            <name xml:id="Inanna-Ishtar" type="deity">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name xml:id="Enki" type="deity">Enki</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Flamen">flamines</term>
+          </item>
+          <item>
+            <term xml:id="First_Function">First Function</term>
+          </item>
+          <item>
+            <term xml:id="Second_Function">Second Function</term>
+          </item>
+          <item>
+            <term xml:id="Männerbund">Männerbund</term>
+          </item>
+          <item>
+            <term xml:id="Koryos" xml:lang="pie" rend="italic">kóryos</term>
+          </item>
+          <item>
+            <term xml:id="Third_Function">Third Function</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Kavi" xml:lang="sa" rend="italic">kavi</term>
+          </item>
+          <item>
+            <term xml:id="Priest-King">priest-king</term>
+          </item>
+          <item>
+            <term xml:id="Ahura" xml:lang="ae" rend="italic">ahura</term>
+          </item>
+          <item>
+            <term xml:id="Asura" xml:lang="sa" rend="italic">asura</term>
+          </item>
+          <item>
+            <term xml:id="Daiva" xml:lang="ae" rend="italic">daiva</term>
+          </item>
+          <item>
+            <term xml:id="Druj" xml:lang="ae" rend="italic">druj</term>
+          </item>
+          <item>
+            <term xml:id="Zoroastrianism">Zoroastrianism</term>
+          </item>
+          <item>
+            <term xml:id="Vratya" xml:lang="sa" rend="italic">Vrātya</term>
+          </item>
+          <item>
+            <term xml:id="Brahmin">Brahmin</term>
+          </item>
+          <item>
+            <term xml:id="Ver_Sacrum">ver sacrum</term>
+          </item>
+          <item>
+            <term xml:id="Vaja" xml:lang="sa" rend="italic">vāja</term>
+          </item>
+          <item>
+            <term xml:id="Linga" xml:lang="sa" rend="italic">linga</term>
+          </item>
+          <item>
+            <term xml:id="Shakti">shakti</term>
+          </item>
+          <item>
+            <term xml:id="Mimetic_Desire">mimetic</term>
+          </item>
+          <item>
+            <term xml:id="Marya" xml:lang="sa" rend="italic">marya</term>
+          </item>
+          <item>
+            <term xml:id="Hieros_Gamos">hieros gamos</term>
+          </item>
+          <item>
+            <term xml:id="Mesh_-_Sumerian_term" xml:lang="sux" rend="italic">me</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="DUMEZIL-Georges" type="scholar">
+            <persName>
+              <forename type="first">Georges</forename>
+              <forename type="middle">Edmond Raoul</forename>
+              <surname>Dumézil</surname>
+            </persName>
+            <birth when="1898-03-04"/>
+            <death when="1986-10-11"/>
+            <note>French comparative philologist and scholar of Indo-European mythology; formulator of the trifunctional hypothesis.</note>
+          </person>
+          <person xml:id="Zarathustra" type="prophet">
+            <persName>
+              <forename>Zarathustra</forename>
+              <addName type="alias">Zoroaster</addName>
+            </persName>
+            <note>Ancient Iranian prophet and religious reformer, founder of Zoroastrianism and traditional author of the Gathas.</note>
+          </person>
+          <person xml:id="Biryawaza" type="ruler">
+            <persName>
+              <forename>Biryawaza</forename>
+            </persName>
+            <note>14th-century BCE ruler in the Amarna Letters (Kumidi/Damascus region) bearing an Indo-Aryan dynastic name.</note>
+          </person>
+          <person xml:id="Shattiwaza" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Mitanni</roleName>
+              <forename>Shattiwaza</forename>
+            </persName>
+            <note>14th-century BCE Hurrian king of Mitanni and signatory to the treaty with Hittite King Suppiluliuma I.</note>
+          </person>
+          <person xml:id="Suppiluliuma_I" type="ruler">
+            <persName>
+              <roleName type="nobility">King of the Hittites</roleName>
+              <forename>Suppiluliuma</forename>
+              <genName type="generational">I</genName>
+            </persName>
+            <note>Ruler of the Hittite New Kingdom (r. c. 1344–1322 BCE).</note>
+          </person>
+          <person xml:id="Ibn_Fadlan" type="source">
+            <persName>
+              <forename>Aḥmad</forename>
+              <addName type="patronymic">ibn Faḍlān ibn al-ʿAbbās ibn Rāšid ibn Ḥammād</addName>
+            </persName>
+            <note>10th-century Abbasid jurist and envoy (fl. 921–922 CE; exact birth and death dates unknown), author of the Risāla.</note>
+          </person>
+          <person xml:id="Julius_Caesar" type="ruler">
+            <persName>
+              <roleName type="legal">Dictator of Rome</roleName>
+              <forename>Gaius</forename>
+              <nameLink>Julius</nameLink>
+              <surname>Caesar</surname>
+            </persName>
+            <birth when="-0100-07-12"/>
+            <death when="-0044-03-15"/>
+          </person>
+          <person xml:id="WIKANDER-Stig" type="scholar">
+            <persName>
+              <forename>Stig</forename>
+              <surname>Wikander</surname>
+            </persName>
+            <note>Swedish Orientalist and comparative Indo-Europeanist; author of Der arische Männerbund (1938).</note>
+          </person>
+          <person xml:id="Romulus" type="ruler">
+            <persName>
+              <roleName type="nobility">Founder and First King of Rome</roleName>
+              <forename>Romulus</forename>
+            </persName>
+            <note>Legendary co-founder and first monarch of Rome.</note>
+          </person>
+          <person xml:id="Remus" type="ruler">
+            <persName>
+              <forename>Remus</forename>
+            </persName>
+            <note>Legendary twin brother of Romulus in the Roman foundation myth.</note>
+          </person>
+          <person xml:id="Cain_and_Abel" type="prophet">
+            <persName>
+              <forename>Cain and Abel</forename>
+            </persName>
+            <note>Biblical first sons of Adam and Eve in the Book of Genesis.</note>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Indo-Iranians" type="people">
+            <orgName>Indo-Iranians</orgName>
+            <desc>Eastern branch of the Indo-European peoples comprising the Indo-Aryan and Iranian linguistic groups.</desc>
+          </org>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Indo-Europeans</orgName>
+            <desc>Prehistoric and early historic speakers of Proto-Indo-European and its descendant language branches.</desc>
+          </org>
+          <org xml:id="Celts" type="people">
+            <orgName>Celts</orgName>
+            <desc>Indo-European ethno-linguistic peoples of Iron Age and early medieval Europe.</desc>
+          </org>
+          <org xml:id="Balto-Slavs" type="people">
+            <orgName>Balto-Slavs</orgName>
+            <desc>Indo-European peoples belonging to the Baltic and Slavic linguistic branches.</desc>
+          </org>
+          <org xml:id="Germanic_Peoples" type="people">
+            <orgName>Germanic Peoples</orgName>
+            <desc>Indo-European ethno-linguistic group originating in Northern Europe.</desc>
+          </org>
+          <org xml:id="Kuru-Panchala" type="people">
+            <orgName>Kuru-Panchala</orgName>
+            <desc>Vedic Indo-Aryan tribal confederation and state system in northern India.</desc>
+          </org>
+          <org xml:id="Indo-Aryans" type="people">
+            <orgName>Indo-Aryans</orgName>
+            <desc>Indo-Iranian peoples speaking Indo-Aryan languages who migrated into the Indian subcontinent and parts of the ancient Near East.</desc>
+          </org>
+          <org xml:id="Proto-Iranian" type="people">
+            <orgName>Proto-Iranians</orgName>
+            <desc>Early Iranian-speaking branch of the Indo-Iranian peoples.</desc>
+          </org>
+          <org xml:id="Zoroastrians" type="people">
+            <orgName>Zoroastrians</orgName>
+            <desc>Adherents of Zoroastrianism.</desc>
+          </org>
+          <org xml:id="Hittites" type="people">
+            <orgName>Hittites</orgName>
+            <desc>Anatolian Indo-European people who established a major Bronze Age empire centered at Hattusa.</desc>
+          </org>
+          <org xml:id="Maryannu" type="people">
+            <orgName>Maryannu</orgName>
+            <desc>Hereditary caste of chariot-driving warrior nobility in Bronze Age Mitanni and the Levant.</desc>
+          </org>
+          <org xml:id="Rus" type="people">
+            <orgName>Rus</orgName>
+            <desc>Early medieval Norse/Varangian merchant-warriors encountered by Ibn Fadlan along the Volga River.</desc>
+          </org>
+          <org xml:id="Yuezhi" type="people">
+            <orgName>Yuezhi</orgName>
+            <desc>Ancient nomadic confederation of Inner and Central Asia documented in Chinese chronicles.</desc>
+          </org>
+          <org xml:id="Agathyrsi" type="people">
+            <orgName>Agathyrsi</orgName>
+            <desc>Ancient nomadic people of the Pontic steppe/Transylvania described by Herodotus.</desc>
+          </org>
+          <org xml:id="Pandavas" type="people">
+            <orgName>Pandavas</orgName>
+            <desc>Five royal brothers—Yudhishthira, Bhima, Arjuna, Nakula, and Sahadeva—featured as central heroes of the Mahābhārata.</desc>
+          </org>
+          <org xml:id="Sumerians" type="people">
+            <orgName>Sumerians</orgName>
+            <desc>Ancient inhabitants of Sumer in southern Mesopotamia.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital of the Roman Kingdom, Republic, and Empire.</desc>
+          </place>
+          <place xml:id="Levant" type="region">
+            <placeName>Levant</placeName>
+            <desc>Historical geographical region along the eastern Mediterranean coast.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of ancient Uruk dedicated to the sky god Anu.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred and administrative precinct of ancient Uruk dedicated to the goddess Inanna-Ishtar.</desc>
+          </place>
+          <place xml:id="BMAC" type="region">
+            <placeName>Bactria-Margiana Archaeological Complex (BMAC)</placeName>
+            <desc>Bronze Age Oxus civilization centered in present-day Turkmenistan, northern Afghanistan, southern Uzbekistan, and western Tajikistan.</desc>
+          </place>
+          <place xml:id="Indus_Valley" type="region">
+            <placeName>Indus Valley</placeName>
+            <desc>Bronze Age urban civilization zone along the Indus River basin in South Asia.</desc>
+          </place>
+          <place xml:id="Hindu_Kush" type="mountain">
+            <placeName>Hindu Kush</placeName>
+            <desc>Mountain system spanning Afghanistan and northern Pakistan.</desc>
+          </place>
+          <place xml:id="Gangetic_Plain" type="region">
+            <placeName>Gangetic Plain</placeName>
+            <desc>Fertile alluvial plain of the Ganges River system in northern India.</desc>
+          </place>
+          <place xml:id="Iranian_Plateau" type="region">
+            <placeName>Iranian Plateau</placeName>
+            <desc>Geological and cultural plateau region across Iran, Afghanistan, and western Pakistan.</desc>
+          </place>
+          <place xml:id="Mitanni" type="empire">
+            <placeName>Mitanni Empire</placeName>
+            <desc>Bronze Age Hurrian-speaking kingdom in northern Syria and southeastern Anatolia ruled by an Indo-Aryan-named aristocracy.</desc>
+          </place>
+          <place xml:id="Volga_River" type="river">
+            <placeName>Volga River</placeName>
+            <desc>Major river of European Russia along which Ibn Fadlan observed a Rus funeral.</desc>
+          </place>
+          <place xml:id="Uruk" type="city">
+            <placeName>Uruk</placeName>
+            <desc>Ancient city of Sumer in southern Mesopotamia, encompassing the Kullaba and E-Anna sacred precincts.</desc>
+          </place>
+        </listPlace>
+        <listObject>
+          <object xml:id="Bogazkoy_Treaty" type="artifact">
+            <objectName>Boğazköy Treaty</objectName>
+            <desc>14th-century BCE cuneiform treaty tablet between Suppiluliuma I and Shattiwaza invoking Vedic/Indo-Aryan deities as witnesses.</desc>
+          </object>
+        </listObject>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="4" xml:id="Sheet_PIE_Indo_Iranian_Dynamics">
+        <head>4. The <name xml:id="Indo-Iranians" type="people">Indo-Iranian</name> Dynamic (Trifunctionality as Thermodynamic Tension)</head>
+
+        <div type="section" n="1">
+          <head>4.1 Reinterpreting the Trifunctional Hypothesis</head>
+          <p>The temporal dynamics of the trifunctional <name xml:id="Proto-Indo-European" type="people">Indo-European</name> structure have been infrequently investigated. When <name xml:id="DUMEZIL-Georges" type="scholar">Georges Dumézil</name> introduced the notion in <title level="m" rend="italic">Jupiter, Mars, Quirinus</title><note place="foot">
+              <bibl>
+                <author ref="DUMEZIL-Georges">Georges Dumézil</author>, 
+                <title level="m" rend="italic">Jupiter, Mars, Quirinus: Essai sur la conception indo-européenne de la société et sur les origines de Rome</title> 
+                (<pubPlace>Paris</pubPlace>: 
+                <publisher>Gallimard</publisher>, 
+                <date when="1941">1941</date>).
+              </bibl>
+            </note>, he focused on one frozen snapshot: the vestigial functions of the three <name ref="Rome">Roman</name> <term ref="Flamen">flamines</term>. Thereafter, in <name ref="DUMEZIL-Georges">Dumézil</name>'s own works and those of his followers, the approach remained mostly the same: a series of equally static, generally also somewhat frozen and vestigial, snapshots. This is inherent in the tools used by the Dumézilian school: philology. We believe that the model introduced in Sheet 0 enables us to adopt a more dynamic approach. Given the state of our sources, this is not possible everywhere. In Northern European <name xml:id="Celts" type="people">Celtic</name>, <name xml:id="Balto-Slavs" type="people">Balto-Slavic</name>, and <name xml:id="Germanic_Peoples" type="people">Germanic</name> contexts, the evolution of mythology is mostly lost, while in Southern Europe (Greece and <name ref="Rome">Rome</name>), the Middle-Eastern cultural influence is too pronounced to enable us to perceive much of the <name ref="Proto-Indo-European">IE</name> heritage of these cultures, apart from some of the few vestigial snapshots pointed out by <name ref="DUMEZIL-Georges">Dumézil</name> (the three <term ref="Flamen">flamines</term>, the first three legendary kings of <name ref="Rome">Rome</name>, and so on). In only one area, the eastern <name ref="Indo-Iranians">Indo-Iranian</name> domain, do we possess enough diachronic elements to investigate the dynamic dimension of the <name ref="Proto-Indo-European">PIE</name> religious-cultural structure. This is what we are going to focus on here, with a few limited excursuses into the Bronze Age <name xml:id="Levant" type="place">Levant</name>.</p>
+
+          <p>When applying the dual sovereignty model, specifically to its <name ref="Indo-Iranians">Indo-Iranian</name> <name ref="Proto-Indo-European">IE</name> branch—before it stabilized into major territorial kingdoms such as the <name ref="Kuru-Panchala">Kuru-Panchala</name> state—the static structuralism of the Dumézilian triad must be reinterpreted as a state of dynamic, thermodynamic tension. In this schema, the <name ref="Proto-Indo-European">PIE</name> trifunctional structure mirrors the early Urukian model: the <term xml:id="First_Function">First Function</term> (the juridical and cosmic sovereignty of the priests) maps directly to the <name ref="Kullaba">Kullaba</name> paradigm, acting as a regulating and stabilizing force fundamentally reliant on paternal linguistic prestige. The <term xml:id="Second_Function">Second Function</term> (the martial force of the <term ref="Männerbund">Männerbund</term> or ✶<term xml:lang="pie" rend="italic" xml:id="Koryos">kóryos</term>) maps identically to the <name ref="E-Anna">E-Anna</name> paradigm, operating as a transgressive engine fueled by a localized mimetic contagion of martial-erotic violence. Crucially, the <term xml:id="Third_Function">Third Function</term> (the agricultural and pastoral base) is not merely a passive provider of wealth; it constitutes the vast demographic reservoir from which the <term ref="First_Function">First Function</term> periodically extracts a <q>coalition of the meek</q> to isolate, dilute, and ultimately sedate the explosive energy of the <term ref="Second_Function">Second Function</term>.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>4.2 Phase 1: The Central Asian Expansion and the <name xml:id="BMAC" type="place">BMAC</name> Encounter</head>
+          <p>During their initial expansion into the steppes of Central Asia, the yet undifferentiated <name ref="Indo-Iranians">proto-Indo-Iranian</name> groups operated under a relatively balanced, albeit primitive, formulation of this tripartition. Their theological apparatus centered on an inherited divine triad: the paternal sky god ✶<name xml:id="Dyaus_Pita" type="deity">Dyā́wš pitā́</name> (embodying the <name ref="Kullaba">Kullaba</name>/<term ref="First_Function">First Function</term>), the martial thunder deity ✶<name xml:id="Perkwunas" type="deity">Parkūnya</name> (embodying the <name ref="E-Anna">E-Anna</name>/<term ref="Second_Function">Second Function</term>), and a formulation of the divine horse twins, the ✶<name xml:id="Nasatya" type="deity">Nasatya</name> (representing the <term ref="Third_Function">Third Function</term>)<note place="foot">The asterisk (✶) preceding these theonyms denotes that they are reconstructed linguistic forms rather than directly attested historical names. For comprehensive backgrounds on these <name ref="Proto-Indo-European">Proto-Indo-European</name> reconstructions and their later reflexes (such as the Rigvedic <name xml:id="Parjanya" type="deity">Parjanya</name> for ✶<name ref="Perkwunas">Parkūnya</name>), see <bibl><author xml:id="MALLORY-J_P">J. P. Mallory</author> and <author xml:id="ADAMS-Douglas_Q">Douglas Q. Adams</author>, <title level="m" rend="italic">The Oxford Introduction to Proto-Indo-European and the Proto-Indo-European World</title> (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="2006">2006</date>)</bibl>; <bibl><author xml:id="WEST-Martin_L">Martin L. West</author>, <title level="m" rend="italic">Indo-European Poetry and Myth</title> (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="2007">2007</date>)</bibl>; and <bibl><author xml:id="WATKINS-Calvert">Calvert Watkins</author>, <title level="m" rend="italic">How to Kill a Dragon: Aspects of Indo-European Poetics</title> (<pubPlace>New York</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="1995">1995</date>).</bibl></note>. As these highly mobile pastoralists migrated southward, they encountered the sedentary, urbanized <name ref="BMAC">Bactria-Margiana Archaeological Complex</name> (<name ref="BMAC">BMAC</name>)<note place="foot">For an overview of the <name ref="BMAC">Bactria-Margiana Archaeological Complex</name> and its socio-economic interactions with nomadic pastoralists, see <bibl><author xml:id="ANTHONY-David_W">David W. Anthony</author>, <title level="m" rend="italic">The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World</title> (<pubPlace>Princeton</pubPlace>: <publisher>Princeton University Press</publisher>, <date when="2007">2007</date>), pp. <citedRange unit="page">421-435</citedRange>.</bibl></note>. An initial phase of symbiotic interaction ensued, characterized by the trading of pastoral resources—specifically milk products and horses—in exchange for <name ref="BMAC">BMAC</name> grain. This trade effectively enriched the <term ref="Third_Function">Third Function</term>, providing the demographic and material stability necessary for the pastoralists' <name ref="Kullaba">Kullaba</name>-aligned elders to maintain internal social cohesion and enforce diplomatic trust.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>4.3 Phase 2: The <name ref="BMAC">BMAC</name> Borrowing and the ✶<name ref="Varuna">Wárunas</name> Reform</head>
+          <p>However, the influx of wealth and the proximity to affluent urban settlements inevitably disrupted the tribal equilibrium. A new generation of highly aggressive warbands began to coalesce around a newly elevated, volatile martial deity heavily influenced by, or directly borrowed from, <name ref="BMAC">BMAC</name> religious constructs: ✶<name ref="Indra">Índras</name><note place="foot">
+              For the linguistic argument that the theonym <name ref="Indra">Índras</name> represents a non-<name ref="Proto-Indo-European">Indo-European</name> loanword derived from the <name ref="BMAC">BMAC</name> cultural sphere, see 
+              <bibl>
+                <author xml:id="WITZEL-Michael">Michael Witzel</author>, 
+                <title level="a">Linguistic Evidence for Cultural Exchange in Prehistoric Western Central Asia</title>, 
+                <title level="m" rend="italic">Sino-Platonic Papers</title> 
+                <biblScope unit="volume">129</biblScope> 
+                (<date when="2003">2003</date>): 
+                <citedRange unit="page">1-70</citedRange>.
+              </bibl>
+            </note>. ✶<name ref="Indra">Índras</name> was not a completely new god. He largely recycled ✶<name ref="Perkwunas">Parkūnya</name>'s old lore, with some syncretistic local elements, under a new name. Driven by the contagious, testosterone-fueled mimetic engine of this new <term ref="BDMB">BDMB</term> archetype, these disruptive warbands engaged in extensive depredations. The traditional invocation of the ancient ✶<name ref="Dyaus_Pita">Dyā́wš pitā́</name> proved sociopsychologically ineffective at containing this localized martial fever, as the archaic sky father lacked the immediate, terrifying gravity required to sedate the <term ref="Männerbund">Männerbund</term>.</p>
+
+          <p>In response to this existential thermodynamic crisis, a group of charismatic poet-priests—the ✶<term xml:lang="sa" rend="italic" xml:id="Kavi">kavi</term><note place="foot">
+              On the evolution and socio-religious function of the visionary poet-<term ref="Priest-King">priest</term> (✶<term ref="Kavi">kavi</term>) in <name ref="Indo-Iranians">Indo-Iranian</name> tradition, see 
+              <bibl>
+                <author xml:id="SKJAERVO-Prods_Oktor">Prods Oktor Skjærvø</author>, 
+                <title level="a">Zarathustra: First Poet-Sacrificer</title>, 
+                in <title level="m" rend="italic">Paitimāna: Essays in Iranian, Indo-European, and Indian Studies in Honor of Hanns-Peter Schmidt</title>, ed. Siamak Adhami 
+                (<pubPlace>Costa Mesa</pubPlace>: <publisher>Mazda Publishers</publisher>, <date when="2003">2003</date>), 
+                pp. <citedRange unit="page">157-194</citedRange>.
+              </bibl>
+            </note>—engineered a profound theological reform. To counteract the terrifying charisma of ✶<name ref="Indra">Índras</name>, they reformulated the ancient ✶<name ref="Dyaus_Pita">Dyā́wš pitā́</name> lore, crystallizing a far more severe, omniscient paternal deity of cosmic order: ✶<name ref="Varuna">Wárunas</name>. To reinforce this new <name ref="Kullaba">Kullaba</name> apparatus, ✶<name ref="Varuna">Wárunas</name> was explicitly paired with ✶<name xml:id="Mitra" type="deity">Mitrás</name>, an existing god of oaths and contracts. By federating the terrified agriculturalists and traders under this reinforced, terrifyingly righteous paternal umbrella, the ✶<term ref="Kavi">kavi</term> successfully generated a coalition of the meek large enough to temporarily quarantine the ✶<name ref="Indra">Índras</name>-worshiping warbands, stabilizing the region for several centuries. In our view, it is this religious reform which synthesized the specifically <name xml:id="Indo-Aryans" type="people">Indo-Aryan</name> branch out of the broader <name ref="Indo-Iranians">Indo-Iranian</name> ethnicity.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>4.4 Phase 3: The Collapse in Central Asia and the <name xml:id="Indus_Valley" type="place">Indus Valley</name></head>
+          <p>This stability proved transitory. By the early second millennium BCE, a massive recrudescence of unruly, ✶<name ref="Indra">Índras</name>-centric warbands overwhelmed the mitigating capacities of the ✶<name ref="Varuna">Wárunas</name>-aligned priesthood. The resulting epidemic of arbitrary martial violence completely eroded the security of the inter-regional trade routes upon which the <name ref="BMAC">BMAC</name> and <name ref="Indus_Valley">Indus Valley</name> urbanized civilizations depended.</p>
+
+          <cit>
+            <quote>The <name ref="Indo-Aryans">Aryan</name> warbands, glorifying the destruction of enclosures and the theft of cattle under the aegis of <name ref="Indra">Indra</name>, effectively rendered the ancient trade routes of Central Asia economically unviable, precipitating a cascading structural collapse across the broader region.</quote>
+            <bibl>
+              <author xml:id="SERGENT-Bernard">Bernard Sergent</author>, 
+              <title level="m" rend="italic">Genèse de l'Inde</title> 
+              (<pubPlace>Paris</pubPlace>: 
+              <publisher>Payot</publisher>, 
+              <date when="1997">1997</date>), 
+              p. <citedRange unit="page">164</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>Deprived of the vital flow of luxury goods, tin, and other commodities required to sustain their complex redistributive economies, both the <name ref="BMAC">BMAC</name> and the <name ref="Indus_Valley">Indus Valley</name> civilizations, similarly dependent on the uninterrupted flow of commerce, underwent systemic and irreversible collapse. The pure <name ref="E-Anna">E-Anna</name> contagion had effectively annihilated the structural trust requisite for complex urbanism.</p>
+        </div>
+
+        <div type="section" n="5">
+          <head>4.5 Phase 4: The <name xml:id="Gathas" type="source">Gathic</name> Revolution in the <name xml:id="Hindu_Kush" type="place">Hindu Kush</name></head>
+          <p>Fleeing this apocalyptic outbreak of unalloyed <name ref="E-Anna">E-Anna</name> violence, a faction of visionary ✶<term ref="Kavi">kavi</term>, accompanied by urban survivors and cattle herders from the collapsed <name ref="BMAC">BMAC</name> network, sought refuge in the isolated, steep valleys of the <name ref="Hindu_Kush">Hindu Kush</name>. It was within this traumatized crucible that the prophet <name xml:id="Zarathustra" type="prophet">Zarathustra</name><note place="foot">
+              The historical existence and precise dating of <name ref="Zarathustra">Zarathustra</name> remain subjects of intense scholarly debate. We operate under the assumption that <name ref="Zarathustra">Zarathustra</name>, akin to other foundational religious figures, is largely a composite construction synthesizing genuine historical elements from disparate periods. For discussions of this historiographical controversy, see 
+              <bibl>
+                <author xml:id="KELLENS-Jean">Jean Kellens</author>, 
+                <title level="m" rend="italic">Essays on Zarathustra and Zoroastrianism</title> 
+                (<pubPlace>Costa Mesa</pubPlace>: <publisher>Mazda Publishers</publisher>, <date when="2000">2000</date>)
+              </bibl>; and 
+              <bibl>
+                <author xml:id="BOYCE-Mary">Mary Boyce</author>, 
+                <title level="m" rend="italic">A History of Zoroastrianism, Vol. 1: The Early Period</title> 
+                (<pubPlace>Leiden</pubPlace>: <publisher>Brill</publisher>, <date when="1975">1975</date>).
+              </bibl>
+            </note> initiated a radical theological revolution. His very name, possessing a strong <name ref="BMAC">BMAC</name> linguistic flavor that explicitly incorporates the word for <q>camel</q> (<hi rend="italic" xml:lang="ae">uštra</hi>)—a regional beast of burden utterly antithetical to the warband's horse—signals his deep alignment with the sedentary and pastoral <term ref="Third_Function">Third Function</term>. <name ref="Zarathustra">Zarathustra</name> birthed the <name ref="Gathas">Gathic</name> theology by elevating a super-✶<name ref="Varuna">Wárunas</name>, <name ref="Ahura_Mazda">Ahura Mazda</name> (an <term xml:id="Ahura" rend="italic" xml:lang="ae">ahura</term>/<term xml:id="Asura" rend="italic" xml:lang="sa">asura</term> like ✶<name ref="Varuna">Wárunas</name>), to a position of supreme, unchallengeable singularity.</p>
+
+          <p>Crucially, this revolution involved the absolute and permanent rejection of the martial <name ref="E-Anna">E-Anna</name> gods—including ✶<name ref="Indra">Índras</name> and the ✶<name ref="Nasatya">Nasatya</name>—classifying them collectively as <term xml:lang="ae" rend="italic" xml:id="Daiva">daiva</term>, malignant demonic entities of the Lie (<term xml:lang="ae" rend="italic" xml:id="Druj">druj</term>). By utterly demonizing the charismatic engine of the warband, <name ref="Zarathustra">Zarathustra</name> engineered a <q>super-coalition of the meek</q> governed exclusively by the absolute righteousness of cosmic truth. This pure <name ref="Kullaba">Kullaba</name> system successfully banished the <term ref="Second_Function">Second Function</term> from the realm of the sacred, evolving into history's first recorded monotheizing religion, <term xml:id="Zoroastrianism">Zoroastrianism</term>. Ethnically, this initially <name ref="Indo-Aryans">Indo-Aryan</name> religious group dissolved into subsequent <name xml:id="Proto-Iranian" type="people">Proto-Iranian</name> waves moving into the <name ref="Hindu_Kush">Hindu Kush</name> and beyond. The version of the <name ref="Gathas">Gathas</name> we possess today is composed in the language of these later waves, in a dialect still remarkably close to Rigvedic <name ref="Indo-Aryans">Indo-Aryan</name> <q>Sanskrit.</q></p>
+        </div>
+
+        <div type="section" n="6">
+          <head>4.6 Phase 5: The <name ref="Indo-Aryans">Indo-Aryan</name> Expansion and the <term xml:lang="sa" rend="italic" xml:id="Vratya">Vrātya</term></head>
+          <p>In parallel with the <name ref="Zoroastrians">Zoroastrian</name> divergence, other descendant groups from the former <name ref="BMAC">BMAC</name> sphere trickled south-eastward into India. These factions maintained the older, trifunctional theology comprising <name ref="Varuna">Varuna</name>-<name ref="Mitra">Mitra</name>, <name ref="Indra">Indra</name>, and the <name ref="Nasatya">Nasatya</name> (which we now mention with their Rigvedic names). However, the internal thermodynamic balance had shifted decisively: <name ref="Varuna">Varuna</name>'s influence was rapidly shrinking, effectively eclipsed by the hypertrophied martial prestige of <name ref="Indra">Indra</name>. Concurrently, the <term ref="First_Function">First Function</term> priesthood compensated for <name ref="Varuna">Varuna</name>'s decline by elevating <name xml:id="Agni" type="deity">Agni</name>, the god of the sacrificial fire, as their primary cultic and logistical anchor.</p>
+
+          <p>Within this context, the <name ref="E-Anna">E-Anna</name> warband remained terrifyingly central to the political structure, a reality vividly attested by the <name xml:id="Battle_of_the_Ten_Kings" type="event">Battle of the Ten Kings</name> documented in the <name xml:id="Rigveda" type="source">Rigveda</name>. As these groups established sedentary village life in the fertile <name xml:id="Gangetic_Plain" type="place">Gangetic plain</name>, the <term ref="Kavi">Kavi</term>-<term ref="Brahmin">Brahmin</term> priesthood managed the endemic violence of the martial youth through a highly ritualized mechanism closely resembling the <term ref="Ver_Sacrum">ver sacrum</term>. They orchestrated the periodic, structural expulsion of the <term ref="Vratya">vrātya</term>—the feral bands of young, unmarried warriors devoted to <name ref="Indra">Indra</name> and the nascent storm-god <name xml:id="Rudra" type="deity">Rudra</name>. A livable, village-centric sedentary life was maintained by instructing these <term ref="Vratya">vrātya</term> bands to seek their cattle-raiding fortunes outside the established boundaries of their native village. Incidentally, this served as the primary kinetic instrument driving the aggressive expansion of the <name ref="Indo-Aryans">Indo-Aryans</name> to the East.</p>
+
+          <p>Simultaneously, other detached warbands from this cultural matrix had previously moved westward across the <name xml:id="Iranian_Plateau" type="place">Iranian Plateau</name>, eventually forging the chariot-riding aristocracy of the <name xml:id="Mitanni" type="place">Mitanni Empire</name> and various smaller <name ref="Levant">Levantine</name> states in the Late Bronze Age. The deep-seated, systemic centrality of their raiding ethos is explicitly preserved in the dynastic names of some of their rulers—such as <name xml:id="Biryawaza" type="ruler">Biryawaza</name> and <name xml:id="Shattiwaza" type="ruler">Shattiwaza</name>—which incorporate the lexeme <term xml:id="Vaja" xml:lang="sa" rend="italic">vāja</term> (meaning <q>booty</q> or <q>martial prize</q>). The triad <name ref="Varuna">Varuna</name>-<name ref="Mitra">Mitra</name>, <name ref="Indra">Indra</name>, <name ref="Nasatya">Nasatya</name> famously appears in the <name xml:id="Bogazkoy_Treaty" type="artifact">Boğazköy treaty</name><note place="foot">
+              The names of the <name ref="Indo-Aryans">Indo-Aryan</name> deities <name ref="Mitra">Mitra</name>, <name ref="Varuna">Varuna</name>, <name ref="Indra">Indra</name>, and the <name ref="Nasatya">Nasatya</name> appear as divine witnesses in the treaty between the <name xml:id="Hittites" type="people">Hittite</name> king <name xml:id="Suppiluliuma_I" type="ruler">Suppiluliuma I</name> and the <name ref="Mitanni">Mitanni</name> king <name ref="Shattiwaza">Shattiwaza</name>. See 
+              <bibl>
+                <author xml:id="THIEME-Paul">Paul Thieme</author>, 
+                <title level="a">The <q>Aryan</q> Gods of the Mitanni Treaties</title>, 
+                <title level="m" rend="italic">Journal of the American Oriental Society</title> 
+                <biblScope unit="volume">80</biblScope>, no. 4 
+                (<date when="1960">1960</date>): 
+                <citedRange unit="page">301-317</citedRange>.
+              </bibl>
+            </note>, establishing unambiguously that its Mitannian <name xml:id="Maryannu" type="people">maryannu</name> signatories were <name ref="Indo-Aryans">Indo-Aryans</name>. Interestingly, the god <name ref="Agni">Agni</name> is not mentioned in this source nor in <name ref="Maryannu">Maryannu</name> personal names, probably indicating that the <name ref="Levant">Levantine</name> <name ref="Indo-Aryans">Indo-Aryans</name> split away from the bulk of their relatives relatively early.</p>
+        </div>
+
+        <div type="section" n="7">
+          <head>4.7 Conclusion: The Perpetual Erosion and the Eventual Hindu Synthesis</head>
+          <p>In conclusion, the socio-religious evolution of the <name ref="Indo-Iranians">Proto-Indo-Iranians</name> represents a continuous, evolving tussle between the <term ref="Second_Function">Second Function</term> (the martial-erotic warband) and the <term ref="First_Function">First Function</term> (the juridical, paternal priesthood), constantly catalyzed by the fluctuating capacity of the <term ref="Third_Function">Third Function</term> to serve as a thermodynamic coolant <q>coalition of the meek.</q> This relentless structural friction resulted in the perpetual obsolescence and replacement of the <term ref="First_Function">First Function</term> gods as their <q>fire extinguisher</q> capabilities were exhausted: the sky father ✶<name ref="Dyaus_Pita">Dyā́wš pitā́</name> was superseded by the terrifying ✶<name ref="Varuna">Wárunas</name>, who was in turn marginalized by the ritualistic <name ref="Agni">Agni</name>. This evolution continued through the esoteric abstractions of the <name xml:id="Prajapati" type="deity">Prajapatis</name>, ultimately culminating in the historical Hindu synthesis under the stabilizing, world-preserving avatars of <name xml:id="Vishnu" type="deity">Vishnu</name>.</p>
+
+          <p>In parallel, the violent <name ref="E-Anna">E-Anna</name> engine of the <term ref="Second_Function">Second Function</term> experienced a similar evolutionary drift: originating with ✶<name ref="Perkwunas">Parkūnya</name> (remembered as <name ref="Parjanya">Parjanya</name> in the <name ref="Rigveda">Rigveda</name>), it violently morphed into the all-consuming ✶<name ref="Indra">Índras</name>. As <name ref="Indra">Indra</name> was gradually domesticated into an institutionalized royal figure, the raw martial contagion migrated to the terrifying <name ref="Rudra">Rudra</name>, then to the destructive wind god <name xml:id="Vayu" type="deity">Vayu</name>, before finally achieving its mature, paradoxical synthesis as the world-destroying and world-generating ascetic, <name xml:id="Shiva" type="deity">Shiva</name><note place="foot">
+              For a comprehensive analysis of the explicit sexual symbolism of the <term xml:id="Linga" xml:lang="sa" rend="italic">linga</term> and yoni, and the theological pairing of <name ref="Shiva">Shiva</name> with the dynamic, martial-erotic energy of the Ishtaric goddess (<term ref="Shakti">shakti</term>) and her fierce avatars (such as <name ref="Durga">Durga</name> and <name xml:id="Kali" type="deity">Kali</name>), see 
+              <bibl>
+                <author xml:id="DONIGER-Wendy">Wendy Doniger O'Flaherty</author>, 
+                <title level="m" rend="italic">Śiva: The Erotic Ascetic</title> 
+                (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="1981">1981</date>), 
+                pp. <citedRange unit="page">20-45</citedRange>.
+              </bibl>
+            </note>. The enduring architecture of historical Hinduism, therefore, represents the ultimate Indic stabilization of the <name ref="Kullaba">Kullaba</name> and the <name ref="E-Anna">E-Anna</name>—a cosmological equilibrium ensuring that neither the paternal ledger nor the martial-erotic sword could permanently obliterate the other.</p>
+        </div>
+
+        <div type="section" n="8">
+          <head>4.8 Addendum: ✶<term ref="Koryos">kóryos</term> ritual group sex</head>
+          <p>A striking and gruesome manifestation of this dynamic is famously preserved in the 10th-century Arabic travelogue of <name xml:id="Ibn_Fadlan" type="prophet">Ahmad ibn Fadlan</name>. Documenting the funeral of a <name xml:id="Rus" type="people">Rus</name> (Viking) chieftain on the <name xml:id="Volga_River" type="place">Volga River</name>, <name ref="Ibn_Fadlan">Ibn Fadlan</name> describes a horrific, highly ritualized sequence wherein a doomed slave girl volunteers to accompany her master in death. Before her execution, she is subjected to a communal sexual rite with the men of the camp. As <name ref="Ibn_Fadlan">Ibn Fadlan</name> vividly recounts in his <title level="m" rend="italic"><name xml:id="Risala" type="source">Risala</name></title>:</p>
+
+          <cit>
+            <quote>They made a tent over the ship... Then the men came with their shields and sticks. She was given a cup of nabidh [beer?]; she sang over it and drank it... Then men entered the tent and each one had sexual intercourse with the girl. Then they laid her at the side of her master; two held her feet and two her hands; the old woman known as the Angel of Death placed a rope around her neck... and she stabbed her with a broad-bladed dagger.</quote>
+            <bibl>
+              <author ref="Ibn_Fadlan">Ahmad ibn Fadlan</author>,
+              <title level="m" rend="italic">Ibn Fadlan and the Land of Darkness: Arab Travellers in the Far North</title>, trans. Paul Lunde and Caroline Stone
+              (<pubPlace>London</pubPlace>: <publisher>Penguin Books</publisher>, <date when="2012">2012</date>), pp. <citedRange unit="page">50-51</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>Throughout the <name ref="Proto-Indo-European">Indo-European</name> expansion area, from the <name ref="Celts">Celtic</name> fringes of Ireland to the eastern steppes bordering northern China, there are persistent accounts of <q>brothers marrying a single wife</q> or engaging in some kind of structured, communal sexual rites. These practices are either documented by neighboring, <q>civilized</q> observers or preserved as fossilized mythical forms in later religious texts. For example, <name ref="Julius_Caesar">Julius Caesar</name> recorded that British <name ref="Celts">Celtic</name> bands of ten to twelve men—precisely the size of an archaic raiding party—shared wives among themselves. Similarly, Chinese chronicles such as the <title level="m" rend="italic"><name type="source" xml:id="Weishu">Weishu</name></title> and the records of <name type="source" xml:id="Sima_Qian">Sima Qian</name> documented fraternal polyandry among the <name xml:id="Yuezhi" type="people">Yuezhi</name> and their descendants, noting that a single wife would add horns to her headdress to signify the number of brothers she served. Furthermore, there are numerous accounts of <q>barbarians having public sex</q> in various forms, such as <name xml:id="Herodotus" type="source">Herodotus</name>'s records of the <name xml:id="Agathyrsi" type="people">Agathyrsi</name> openly sharing women. In the realm of mythology, the most glaring literary fossil is <name xml:id="Draupadi" type="deity">Draupadi</name>, the shared wife of the five <name xml:id="Pandavas" type="people">Pandava</name> brothers in the Indian <title level="m" rend="italic"><name xml:id="Mahabharata" type="source">Mahabharata</name></title>, an epic survival that later orthodox <term ref="Brahmin">Brahmin</term> commentators desperately attempted to sanitize.</p>
+
+          <p>Nowadays, modern historiography tends to dismiss these widespread accounts as recycled <q>anti-barbarian tropes,</q> but this dismissal is more a reflection of institutional hyper-specialization than of any genuine historiographic concern. As is often the case, the <q>big picture</q> remains entirely out of reach for contemporary academia, which prefers to sanitize the past by treating these accounts as mere literary inventions designed to exoticize the <q>other.</q> However, when analyzed comparatively, these diverse pieces of evidence indicate quite convincingly the broad existence of ritual collective sex among the various iterations of the ancient ✶<term ref="Koryos">kóryos</term> warband. Scholars who have recognized the structural reality of this archaic <name ref="Proto-Indo-European">Indo-European</name> youth brotherhood—such as <name type="scholar" xml:id="WIKANDER-Stig">Stig Wikander</name>, <name ref="DUMEZIL-Georges">Georges Dumézil</name>, <author xml:id="HILTEBEITEL-Alf">Alf Hiltebeitel</author>, <author xml:id="KERSHAW-Kris">Kris Kershaw</author>, and <author ref="ANTHONY-David_W">David W. Anthony</author><note place="foot">For foundational scholarship recognizing the ✶<term ref="Koryos">kóryos</term> as a transgressive warrior brotherhood, see <bibl><author ref="WIKANDER-Stig">Stig Wikander</author>, <title level="m" rend="italic" xml:lang="de">Der arische Männerbund</title> (<pubPlace>Lund</pubPlace>: <publisher>Ohlsson</publisher>, <date when="1938">1938</date>)</bibl>; <bibl><author ref="DUMEZIL-Georges">Georges Dumézil</author>, <title level="m" rend="italic" xml:lang="fr">Mythe et Épopée I. L'Idéologie des trois fonctions dans les épopées des peuples indo-européens</title> (<pubPlace>Paris</pubPlace>: <publisher>Gallimard</publisher>, <date when="1968">1968</date>)</bibl>; <bibl><author ref="HILTEBEITEL-Alf">Alf Hiltebeitel</author>, <title level="m" rend="italic">The Ritual of Battle: Krishna in the Mahābhārata</title> (<pubPlace>Ithaca</pubPlace>: <publisher>Cornell University Press</publisher>, <date when="1976">1976</date>)</bibl>; <bibl><author ref="KERSHAW-Kris">Kris Kershaw</author>, <title level="m" rend="italic">The One-eyed God: Odin and the (Indo-)Germanic Männerbünde</title> (<pubPlace>Washington, D.C.</pubPlace>: <publisher>Journal of Indo-European Studies</publisher>, <date when="2000">2000</date>)</bibl>; and <bibl><author ref="ANTHONY-David_W">David W. Anthony</author>, <title level="m" rend="italic">The Horse, the Wheel, and Language: How Bronze-Age Riders from the Eurasian Steppes Shaped the Modern World</title> (<pubPlace>Princeton</pubPlace>: <publisher>Princeton University Press</publisher>, <date when="2007">2007</date>)</bibl>.</note>—argue that these liminal fraternities lived outside of normal societal laws, engaging in ecstatic and transgressive rites to build absolute, unbreakable cohesion. It is this dreadful cohesion that is the main engine of the evolution described above.</p>
+
+          <p>The persistence of <q>avoiding jealousy</q> between brothers, cited as a motivation in many of these ancient sources, is particularly telling. By sharing sexual access, the warband actively averted a <term ref="Mimetic_Desire">mimetic</term> crisis that could tear the group apart. <name ref="Herodotus">Herodotus</name> explicitly provides this sociological logic when describing the <name ref="Agathyrsi">Agathyrsi</name> nomads, noting they shared women <hi rend="italic"><q>so that they may all be brothers... and not feel envy or hatred toward one another.</q></hi> Similarly, the <hi rend="italic"><name ref="Mahabharata">Mahabharata</name></hi> acknowledges that the eldest <name ref="Pandavas">Pandava</name> mandated the sharing of <name ref="Draupadi">Draupadi</name> specifically to prevent the brothers from turning on each other out of lust.<note place="foot">The narrative rationale for sharing <name ref="Draupadi">Draupadi</name> to prevent fraternal strife is explicitly detailed in the <hi rend="italic"><name ref="Mahabharata">Adi Parva</name></hi> of the <hi rend="italic"><name ref="Mahabharata">Mahabharata</name></hi>, where <name type="deity" xml:id="Yudhishthira">Yudhishthira</name> observes his brothers lusting after her and mandates polyandry to avoid jealousy. Furthermore, this epic configuration operates as a humanized reflex of a much older mythic template found in the <name ref="Rigveda">Rigveda</name>. There, the <name type="deity" xml:id="Maruts">Maruts</name>—a roving, violent troop of young storm-warriors (<term xml:lang="sa" rend="italic" xml:id="Marya">marya</term>) acting as a unified brotherhood—are invariably accompanied on their chariot by a single, shared female companion named <name type="deity" xml:id="Rodasi">Rodasī</name>, acting as the unifying feminine axis and shared spouse for the entire divine fraternity.</note> In a highly lethal, exiled brotherhood, exclusive sexual attachment is fatal; it breeds the exact mimetic rivalry that destroys fraternal bonds, as seen in the foundational conflicts between <name xml:id="Romulus" type="ruler">Romulus</name> and <name type="ruler" xml:id="Remus">Remus</name> or <name type="prophet" xml:id="Cain_and_Abel">Cain</name> and <name ref="Cain_and_Abel">Abel</name>.</p>
+
+          <p>Crucially, we do not consider this institution as particularly or uniquely <q>archaic</q> in its <name ref="Proto-Indo-European">Indo-European</name> form. In all probability, the ✶<term ref="Koryos">kóryos</term> sexual rite is a nomadic, highly mobile adaptation of the older Urukian <name ref="Proto-Indo-European" type="blocker">proto</name>-<term ref="Hieros_Gamos">hieros gamos</term> rites. These dynamics likely emerged in the early military subculture that coalesced in the course of the early fourth millennium BCE around the earliest tavern-brothels on Earth in <name ref="Uruk">Uruk</name>. The deep antiquity and structural necessity of this transgressive energy is perfectly encoded in <name ref="Sumerians">Sumerian</name> mythology: when the goddess <name ref="Inanna-Ishtar">Inanna</name> steals the <term ref="Mesh_-_Sumerian_term">me</term> (the divine decrees of civilization) from the patriarchal god <name ref="Enki">Enki</name><note place="foot">For the myth of <name ref="Inanna_and_Enki">Inanna and Enki</name>, detailing her transfer of the <term ref="Mesh_-_Sumerian_term">me</term> to <name ref="Uruk">Uruk</name>, including the decrees of sexual intercourse and prostitution, see <bibl><author ref="KRAMER-Samuel_Noah">Samuel Noah Kramer</author> and <author ref="MAIER-John">John Maier</author>, <title level="m" rend="italic">Myths of Enki, The Crafty God</title> (<pubPlace>New York</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="1989">1989</date>), pp. <citedRange unit="page">57-68</citedRange>.</bibl></note> and brings them to <name ref="Uruk">Uruk</name>, <q>prostitution</q> is explicitly included in the sacred list of civilization-building powers.</p>
+
+          <p>In all these instances, the <name ref="E-Anna">E-Anna</name> engine relies on the transgressive dismantling of sexual exclusivity to forge the lethal, uncompromising solidarity of the warband—a dynamic that the <name ref="Kullaba">Kullaba</name> priesthoods would spend subsequent millennia attempting to domesticate or suppress.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

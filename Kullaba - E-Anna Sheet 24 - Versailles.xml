@@ -1,0 +1,268 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna24">Sheet 24 — Louis XIV and Versailles — The Zenith of the Secular E-Anna and the Last Great BDMB</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 24 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from early modern European historiography, the sociology of the court, and the architectural history of the palace.</p>
+        <listEvent>
+          <event xml:id="Fronde" from="1648" to="1653">
+            <label>The Fronde</label>
+            <desc>Series of aristocratic and judicial civil wars in France during the minority of Louis XIV.</desc>
+          </event>
+          <event xml:id="Enlightenment" notBefore="1685" notAfter="1815">
+            <label>The Enlightenment</label>
+            <desc>18th-century European intellectual movement emphasizing reason, empiricism, and political reform.</desc>
+          </event>
+          <event xml:id="Glorious_Revolution" when="1688">
+            <label>Glorious Revolution</label>
+            <desc>Deposition of James II and establishment of parliamentary constitutional monarchy in England.</desc>
+          </event>
+          <event xml:id="French_Revolution" from="1789" to="1799">
+            <label>French Revolution</label>
+            <desc>Revolutionary upheaval that abolished the French monarchy and Old Regime.</desc>
+          </event>
+        </listEvent>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Apollo">Apollo</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Bellator" rend="italic" xml:lang="la">bellatores</term>
+          </item>
+          <item>
+            <term xml:id="Lugal" rend="italic" xml:lang="sux">lugal</term>
+          </item>
+          <item>
+            <term xml:id="En" xml:lang="sux" rend="italic">en</term>
+          </item>
+          <item>
+            <term xml:id="Ensi" rend="italic" xml:lang="sux">ensi</term>
+          </item>
+          <item>
+            <term xml:id="Pharaoh" xml:lang="egy" rend="italic">Pharaoh</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Maitresse-en-titre" xml:lang="fr" rend="italic">Maîtresse-en-titre</term>
+          </item>
+          <item>
+            <term xml:id="Stealth_Religion">stealth religion</term>
+          </item>
+          <item>
+            <term xml:id="Secular_Entertainment">Secular Entertainment</term>
+          </item>
+          <item>
+            <term xml:id="Apollonian">Apollonian</term>
+          </item>
+          <item>
+            <term xml:id="Tryphe" rend="italic" xml:lang="grc">tryphe</term>
+          </item>
+          <item>
+            <term xml:id="Laboratores" xml:lang="la" rend="italic">laboratores</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Louis_XIV" type="ruler">
+            <persName>
+              <roleName type="royal">King of France</roleName>
+              <forename type="first">Louis</forename>
+              <forename type="middle">Dieudonné</forename>
+              <genName type="regnal">XIV</genName>
+              <addName type="epithet">the Great</addName>
+              <addName type="sobriquet">the Sun King</addName>
+            </persName>
+            <birth when="1638-09-05"/>
+            <death when="1715-09-01"/>
+          </person>
+          <person xml:id="Charles_VII" type="ruler">
+            <persName>
+              <roleName type="royal">King of France</roleName>
+              <forename>Charles</forename>
+              <genName type="regnal">VII</genName>
+              <addName type="epithet">the Victorious</addName>
+              <addName type="sobriquet">the King of Bourges</addName>
+            </persName>
+            <birth when="1403-02-22"/>
+            <death when="1461-07-22"/>
+          </person>
+          <person xml:id="SOREL-Agnes" type="ruler">
+            <persName>
+              <roleName type="nobility">Dame de Beauté</roleName>
+              <forename>Agnès</forename>
+              <surname>Sorel</surname>
+            </persName>
+            <birth when="1422"/>
+            <death when="1450-02-09"/>
+          </person>
+          <person xml:id="MOLIERE-Jean_Baptiste_Poquelin" type="scholar">
+            <persName>
+              <forename>Jean-Baptiste</forename>
+              <surname>Poquelin</surname>
+              <addName type="alias">Molière</addName>
+            </persName>
+            <birth when="1622-01-15"/>
+            <death when="1673-02-17"/>
+          </person>
+          <person xml:id="LULLY-Jean_Baptiste" type="scholar">
+            <persName>
+              <forename>Jean-Baptiste</forename>
+              <surname>Lully</surname>
+              <addName type="birth" xml:lang="it">Giovanni Battista Lulli</addName>
+            </persName>
+            <birth when="1632-11-28"/>
+            <death when="1687-03-22"/>
+          </person>
+          <person xml:id="BOSSUET-Jacques_Benigne" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Bishop of Meaux</roleName>
+              <forename>Jacques-Bénigne</forename>
+              <surname>Bossuet</surname>
+              <addName type="epithet" xml:lang="fr">l'Aigle de Meaux</addName>
+            </persName>
+            <birth when="1627-09-27"/>
+            <death when="1704-04-12"/>
+          </person>
+          <person xml:id="MONTESPAN-Madame_de" type="ruler">
+            <persName>
+              <roleName type="honorific">Madame</roleName>
+              <roleName type="nobility">Marquise de Montespan</roleName>
+              <addName type="toponymic">
+                <nameLink>de</nameLink>
+                <placeName>Montespan</placeName>
+              </addName>
+              <addName type="birth">Françoise-Athénaïs de Rochechouart de Mortemart</addName>
+            </persName>
+            <birth when="1640-10-05"/>
+            <death when="1707-05-27"/>
+          </person>
+          <person xml:id="MAINTENON-Madame_de" type="ruler">
+            <persName>
+              <roleName type="honorific">Madame</roleName>
+              <roleName type="nobility">Marquise de Maintenon</roleName>
+              <addName type="toponymic">
+                <nameLink>de</nameLink>
+                <placeName>Maintenon</placeName>
+              </addName>
+              <addName type="birth">Françoise d'Aubigné</addName>
+            </persName>
+            <birth when="1635-11-27"/>
+            <death when="1719-04-15"/>
+          </person>
+          <person xml:id="Napoleon_Bonaparte" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor of the French</roleName>
+              <forename>Napoléon</forename>
+              <genName type="regnal">I</genName>
+              <surname>Bonaparte</surname>
+              <addName type="birth" xml:lang="it">Napoleone di Buonaparte</addName>
+            </persName>
+            <birth when="1769-08-15"/>
+            <death when="1821-05-05"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Parlement_of_Paris" type="institution">
+            <orgName>Parlement of Paris</orgName>
+            <desc>Sovereign appellate court and judicial body of the French kingdom in Paris.</desc>
+          </org>
+          <org xml:id="Sumerians" type="people">
+            <orgName>Sumerians</orgName>
+            <desc>Earliest urban civilization of southern Mesopotamia (Sumer).</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Versailles" type="palace">
+            <placeName>Versailles</placeName>
+            <desc>Royal château and seat of the French court under Louis XIV.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Sacred temple precinct of Inanna-Ishtar in Uruk; used analytically for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Sacred temple precinct of Anu in Uruk; used analytically for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Mesopotamia" type="region">
+            <placeName>Mesopotamia</placeName>
+            <desc>Historical region of the Tigris–Euphrates river system.</desc>
+          </place>
+          <place xml:id="Palatine_Hill" type="site">
+            <placeName>Palatine Hill</placeName>
+            <desc>Central hill of Rome, site of the imperial palaces from Augustus onward.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity, later seat of the Papacy.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="24" xml:id="Sheet_24_Louis_XIV_Versailles">
+        <head>24. <name ref="Louis_XIV">Louis XIV</name> and <name ref="Versailles">Versailles</name>: The Zenith of the Secular <name ref="E-Anna">E-Anna</name></head>
+
+        <div type="section" n="1">
+          <head>24.1 The Trauma of the <name xml:id="Fronde" type="event">Fronde</name> and the rise of the Palace</head>
+          <p>When the young <name ref="Louis_XIV">Louis XIV</name> assumed personal control of the French state, he was deeply scarred by the trauma of the <name ref="Fronde">Fronde</name> (1648–1653)—a chaotic, highly destructive civil war initiated by the high nobility and the <name type="artifact" xml:id="Parlement_of_Paris">Parlement of Paris</name>.<note place="foot">For a comprehensive history of the <name ref="Fronde">Fronde</name> and its devastating psychological impact on the young <name ref="Louis_XIV">Louis XIV</name>, cementing his lifelong determination to break the independent political power of the nobility and the judiciary, see <bibl><author xml:id="MOOTE-A_Lloyd">A. Lloyd Moote</author>, <title level="m" rend="italic">The Revolt of the Judges: The Parlement of Paris and the Fronde, 1643-1652</title> (<pubPlace>Princeton</pubPlace>: <publisher>Princeton University Press</publisher>, <date when="1971">1971</date>), pp. <citedRange unit="page">350-375</citedRange></bibl>.</note> The <name ref="Fronde">Fronde</name> empirically demonstrated that the Medieval Compromise had ceased to operate; the <term rend="italic" ref="Bellator">bellatores</term> could no longer be contained by the traditional Catholic <name ref="Kullaba">Kullaba</name> alone. To completely break the independent martial power of the aristocracy, <name ref="Louis_XIV">Louis XIV</name> required a solution that did not rely on endless, localized military suppression. Like <name ref="Charles_VII">Charles VII</name> before him, Louis leaned decisively into the <name ref="E-Anna">E-Anna</name> engine to consolidate his sovereignty, although he executed this maneuver in a far more calculated, enduring, and less chaotic manner.</p>
+
+          <p>His solution was <name ref="Versailles">Versailles</name>. To understand <name ref="Versailles">Versailles</name>, one must recognize the deep history of its architectural form. The dedicated royal palace first emerged in Early Dynastic <name ref="Sumerians">Sumer</name> as the <hi rend="italic" xml:lang="sux">e-gal</hi><note place="foot">On the architectural emergence of the <hi rend="italic" xml:lang="sux">e-gal</hi> in Early Dynastic <name ref="Mesopotamia">Mesopotamia</name> as a distinct physical and institutional separation of the martial king (<term rend="italic" xml:lang="sux" ref="Lugal">lugal</term>) from the temple priesthood (<hi rend="italic" xml:lang="sux"><term ref="En" xml:lang="sux" rend="italic">en</term>/<term ref="Ensi" xml:lang="sux" rend="italic">ensi</term></hi>), establishing the foundational spatial dichotomy of dual sovereignty, see <bibl><author xml:id="ROAF-Michael">Michael Roaf</author>, <title level="m" rend="italic">Cultural Atlas of Mesopotamia and the Ancient Near East</title> (<pubPlace>New York</pubPlace>: <publisher>Facts on File</publisher>, <date when="1990">1990</date>), p. <citedRange unit="page">78</citedRange></bibl>.</note> (<q>Great House</q>), separating the martial warlord from the temple priesthood. This concept migrated almost immediately to Egypt, where the word <term xml:lang="egy" rend="italic" xml:id="Pharaoh">Pharaoh</term><note place="foot">The Egyptian term <hi rend="italic">pr-ˤ3</hi> (<term ref="Pharaoh" xml:lang="egy" rend="italic">Pharaoh</term>) literally translates to <q>Great House</q> or <q>palace.</q> Originally referring solely to the royal estate, by the New Kingdom, the term had become the primary metonymy for the living god-king himself. See <bibl><author xml:id="SHAW-Ian">Ian Shaw</author>, ed., <title level="m" rend="italic">The Oxford History of Ancient Egypt</title> (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="2000">2000</date>), p. <citedRange unit="page">227</citedRange></bibl>.</note> (literally also <q>Great House</q>) became the ultimate metonymy for the sovereign himself. The very word <q>palace</q> is a direct etymological descendant of the <name ref="Palatine_Hill">Palatine Hill</name> in <name ref="Rome">Rome</name>, the site of Augustus's imperial residence.<note place="foot">See <bibl><author xml:id="SEAR-Frank">Frank Sear</author>, <title level="m" rend="italic">Roman Architecture</title> (<pubPlace>Ithaca</pubPlace>: <publisher>Cornell University Press</publisher>, <date when="1983">1983</date>), p. <citedRange unit="page">134</citedRange></bibl>. The transition of the <name ref="Palatine_Hill">Palatine Hill</name> from a residential neighborhood to a singular, monumental manifestation of the Emperor's physical and political body permanently inextricably linked the concept of the <q>palace</q> with <term ref="BDMB">BDMB</term> autocratic rule.</note> Palaces have functioned ever since as the essential, physical symbol of <term ref="BDMB">BDMB</term> rule—a heavily symbolic <name ref="E-Anna">E-Anna</name> precinct completely dominated by the person of the monarch.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>24.2 The <term ref="Maitresse-en-titre" xml:lang="fr" rend="italic">Maîtresse-en-Titre</term> and the Secular Spectacle</head>
+          <p><name ref="Louis_XIV">Louis XIV</name> populated his new <name ref="E-Anna">E-Anna</name> by institutionalizing and expanding preexisting technologies of charismatic control. Foremost among these was the <term rend="italic" ref="Maitresse-en-titre">maîtresse-en-titre</term> (official royal mistress), an institution formally pioneered by <name ref="Charles_VII">Charles VII</name> with <name type="ruler" xml:id="SOREL-Agnes">Agnès Sorel</name>.<note place="foot"><name ref="SOREL-Agnes">Agnès Sorel</name> was the first woman to be officially recognized as the <term rend="italic" xml:lang="fr" ref="Maitresse-en-titre">maîtresse-en-titre</term>, explicitly formalizing the <name ref="E-Anna">E-Anna</name> dynamic at the French court by transforming the King's adultery into a public, quasi-institutionalized office of state. See <bibl><author xml:id="ADAMS-Tracy">Tracy Adams</author>, <title level="m" rend="italic">The Life and Afterlife of Isabeau of Bavaria</title> (<pubPlace>Baltimore</pubPlace>: <publisher>Johns Hopkins University Press</publisher>, <date when="2010">2010</date>), pp. <citedRange unit="page">225-228</citedRange></bibl>.</note> Louis bound this overt display of sexual, transgressive dominance together with the <term ref="Stealth_Religion">stealth religion</term> of <term ref="Secular_Entertainment">secular entertainment</term>. By patronizing the theatrical genius of <name type="prophet" xml:id="MOLIERE-Jean_Baptiste_Poquelin">Molière</name>, the musical grandiosity of <name type="prophet" xml:id="LULLY-Jean_Baptiste">Jean-Baptiste Lully</name>, and orchestrating relentless court feasting and ballet, Louis constructed a largely virtual, but extraordinarily visible, version of the ancient <name ref="E-Anna">E-Anna</name>.</p>
+
+          <p>In this environment, the king himself literally danced on stage as <name ref="Apollo">Apollo</name>, the Sun King. While the iconography was nominally <term ref="Apollonian">Apollonian</term> (<name ref="Kullaba">Kullaba</name>), the structural reality was pure <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>. The monarch's physical body became the supreme object of aesthetic and erotic veneration, successfully mesmerizing the entire court.<note place="foot">For the definitive analysis of Louis XIV's deliberate, political deployment of court spectacle, ballet, and the royal body to domesticate the nobility and centralize charismatic authority, see <bibl><author xml:id="APOSTOLIDES-Jean_Marie">Jean-Marie Apostolidès</author>, <title level="m" rend="italic">Le Roi-machine: Spectacle et politique au temps de Louis XIV</title> (<pubPlace>Paris</pubPlace>: <publisher>Minuit</publisher>, <date when="1981">1981</date>), pp. <citedRange unit="page">45-68</citedRange></bibl>.</note></p>
+        </div>
+
+        <div type="section" n="3">
+          <head>24.3 The Mimetic Magnet of <name ref="Versailles">Versailles</name></head>
+          <p>The mimetic gravitational pull of <name ref="Versailles">Versailles</name> was staggering. It acted as an irresistible magnet, attracting and permanently fixing the rebellious <q>grands</q> of the <name ref="Fronde">Fronde</name> era like iron filings. <name ref="Louis_XIV">Louis XIV</name> did not need to besiege their castles; he simply made absence from the <name ref="E-Anna">E-Anna</name> social suicide. A typical day at <name ref="Versailles">Versailles</name> was a masterclass in mimetic spectacle. From the <hi rend="italic" xml:lang="fr">levé</hi> (the ceremonial waking of the king) to the <hi rend="italic" xml:lang="fr">coucher</hi>, every physical movement of the <term ref="BDMB">BDMB</term> was sacralized. Aristocrats who had previously waged war against the crown now engaged in vicious, petty mimetic rivalry over the right to hold the king's candlestick or hand him his shirt.<note place="foot">The foundational sociological analysis of this mechanism is <bibl><author xml:id="ELIAS-Norbert">Norbert Elias</author>, <title level="m" rend="italic">The Court Society</title>, trans. Edmund Jephcott (<pubPlace>New York</pubPlace>: <publisher>Pantheon Books</publisher>, <date when="1983">1983</date>), pp. <citedRange unit="page">78-104</citedRange></bibl>. Elias details how the king weaponized etiquette to monopolize the distribution of prestige, permanently domesticating the warrior nobility.</note> The raw, kinetic violence of the warband had been entirely transmuted into psychological, courtly anxiety, fueled by the King's gaze and his distribution of <term rend="italic" xml:lang="grc" ref="Tryphe">tryphe</term> (luxury and pensions).</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>24.4 <name ref="Kullaba">Kullaba</name> Tension and the Pious <name ref="E-Anna">E-Anna</name></head>
+          <p>The tension with the Catholic <name ref="Kullaba">Kullaba</name> was real, though highly manageable in the early decades of the reign. Leading clerics, such as the formidable Archbishop <name type="prophet" xml:id="BOSSUET-Jacques_Benigne">Jacques-Bénigne Bossuet</name>, frequently protested the overt immorality of the <term xml:lang="fr" ref="Maitresse-en-titre">maîtresses-en-titre</term>, particularly the reigning favorite, <name type="ruler" xml:id="MONTESPAN-Madame_de">Madame de Montespan</name>.<note place="foot"><name ref="BOSSUET-Jacques_Benigne">Bossuet</name> famously refused to grant absolution to Montespan, insisting on the primacy of the Catholic sacrament of marriage over the King's charismatic, extra-legal arrangements. See <bibl><author xml:id="MEYER-Jean">Jean Meyer</author>, <title level="m" rend="italic">Bossuet</title> (<pubPlace>Paris</pubPlace>: <publisher>Plon</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">150-165</citedRange></bibl>.</note> In the latter part of his reign, suffering military setbacks and personal aging, Louis signaled a definitive step in the direction of Catholic piety and <name ref="Kullaba">Kullaba</name> orthodoxy.</p>
+
+          <p>Yet, his <name ref="E-Anna">E-Anna</name> reflexes were by now so deeply ingrained that the medium through which this <q>pious</q> message was transmitted was yet another mistress: <name type="ruler" xml:id="MAINTENON-Madame_de">Madame de Maintenon</name>. Even when submitting to the Church, the French <term ref="BDMB">BDMB</term> could only bring himself to do so through the mediation of an extra-legal, charismatic female avatar, physically elevating her to unassailable power within the <q>Great House.</q></p>
+        </div>
+
+        <div type="section" n="5">
+          <head>24.5 The End of the Line: The Fall of the <term ref="BDMB">BDMB</term> in Europe</head>
+          <p><name ref="Louis_XIV">Louis XIV</name> would prove to be the last truly successful <term ref="BDMB">BDMB</term> in Europe to operate the dual sovereignty engine in its classical configuration. By the 18th century, the model was rapidly buckling under the relentless pressure of Reformed Christianity, the <name ref="Enlightenment">Enlightenment</name>, and the rising merchant classes (the <term ref="Laboratores" xml:lang="la" rend="italic">laboratores</term> asserting political dominance). In <hi>England</hi>, this transition was managed relatively peacefully through the <name type="event" xml:id="Glorious_Revolution">Glorious Revolution</name> (1688), which permanently subordinated the charismatic monarch to the constitutional <name ref="Kullaba">Kullaba</name> of Parliament.</p>
+
+          <p>In France, because the <name ref="E-Anna">E-Anna</name> had been so thoroughly concentrated at <name ref="Versailles">Versailles</name>, the system could not reform itself. The thermodynamic pressure eventually triggered a catastrophic explosion: the <name type="event" xml:id="French_Revolution">French Revolution</name> (1789). By violently decapitating the <term ref="BDMB">BDMB</term> and his queen, the revolutionaries attempted to establish a pure, rationalist <name ref="Kullaba">Kullaba</name> state. However, as the subsequent rise of <name type="ruler" xml:id="Napoleon_Bonaparte">Napoleon</name> would instantly prove, eradicating the <name ref="E-Anna">E-Anna</name> by force without establishing a deeply internalized constitutional <q>glove</q> merely guarantees its immediate, terrifying resurrection.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,442 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna21">Sheet 21 — Frederick II Hohenstaufen — The Preambulus Antichristi and the E-Anna's Neoplatonic Rebellion</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 21 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from medieval historiography, specifically the works of Ernst Kantorowicz and David Abulafia, and papal encyclicals of the 13th century.</p>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Sofia" xml:lang="grc">Sofia</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Anu">Anu</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Preambulus_Antichristi" xml:lang="la" rend="italic">Preambulus Antichristi</term>
+          </item>
+          <item>
+            <term xml:id="Sargonitis">Sargonitis</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Harem">harem</term>
+          </item>
+          <item>
+            <term xml:id="Excommunication">excommunication</term>
+          </item>
+          <item>
+            <term xml:id="Troubadour">Troubadours</term>
+          </item>
+          <item>
+            <term xml:id="Stealth_Religion">stealth religion</term>
+          </item>
+          <item>
+            <term xml:id="Fin_amor" xml:lang="pro" rend="italic">fin'amor</term>
+          </item>
+          <item>
+            <term xml:id="Neoplatonism">Neoplatonism</term>
+          </item>
+          <item>
+            <term xml:id="First_Function">First Function</term>
+          </item>
+          <item>
+            <term xml:id="Catharism">Catharism</term>
+          </item>
+          <item>
+            <term xml:id="Dualistic_Gnosticism">Dualistic Gnosticism</term>
+          </item>
+          <item>
+            <term xml:id="Active_Intellect">Active Intellect</term>
+          </item>
+          <item>
+            <term xml:id="Augustalis" xml:lang="la" rend="italic">augustalis</term>
+          </item>
+          <item>
+            <term xml:id="Chalcolithic">Chalcolithic</term>
+          </item>
+          <item>
+            <term xml:id="Ensi" rend="italic" xml:lang="sux">ensi</term>
+          </item>
+          <item>
+            <term xml:id="Lugal" rend="italic" xml:lang="sux">lugal</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Frederick_II" type="ruler">
+            <persName>
+              <roleName type="imperial">Holy Roman Emperor</roleName>
+              <forename type="first">Frederick</forename>
+              <forename type="middle">Roger</forename>
+              <genName type="regnal">II</genName>
+              <surname>Hohenstaufen</surname>
+              <addName type="epithet" xml:lang="la">Stupor Mundi</addName>
+              <addName type="epithet" xml:lang="la">Preambulus Antichristi</addName>
+            </persName>
+            <birth when="1194-12-26"/>
+            <death when="1250-12-13"/>
+          </person>
+          <person xml:id="William_IX" type="ruler">
+            <persName>
+              <roleName type="nobility">Duke of Aquitaine</roleName>
+              <forename>William</forename>
+              <genName type="regnal">IX</genName>
+              <addName type="epithet">the Troubadour</addName>
+            </persName>
+            <birth when="1071-10-22"/>
+            <death when="1126-02-10"/>
+          </person>
+          <person xml:id="Constance_of_Aragon" type="ruler">
+            <persName>
+              <roleName type="imperial">Holy Roman Empress</roleName>
+              <forename>Constance</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Aragon</placeName>
+              </addName>
+            </persName>
+            <birth when="1179"/>
+            <death when="1222-06-23"/>
+          </person>
+          <person xml:id="Alfonso_II_of_Provence" type="ruler">
+            <persName>
+              <roleName type="nobility">Count of Provence</roleName>
+              <forename>Alfonso</forename>
+              <genName type="regnal">II</genName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Provence</placeName>
+              </addName>
+            </persName>
+            <birth when="1180"/>
+            <death when="1209-02"/>
+          </person>
+          <person xml:id="Garsenda_of_Forcalquier" type="ruler">
+            <persName>
+              <roleName type="nobility">Countess of Forcalquier</roleName>
+              <forename>Garsenda</forename>
+              <nameLink>de</nameLink>
+              <surname>Sabran</surname>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Forcalquier</placeName>
+              </addName>
+            </persName>
+            <birth when="1180">c. 1180</birth>
+            <death when="1242">c. 1242</death>
+          </person>
+          <person xml:id="ANATOLI-Jacob" type="scholar">
+            <persName>
+              <forename>Jacob</forename>
+              <surname type="patronymic">ben Abba Mari</surname>
+              <surname>Anatoli</surname>
+            </persName>
+            <birth when="1194">c. 1194</birth>
+            <death when="1256">c. 1256</death>
+          </person>
+          <person xml:id="SCOT-Michael" type="scholar">
+            <persName>
+              <forename>Michael</forename>
+              <surname>Scot</surname>
+              <addName type="toponymic" xml:lang="la">Scotus</addName>
+            </persName>
+            <birth when="1175">c. 1175</birth>
+            <death when="1235">c. 1232–1235</death>
+          </person>
+          <person xml:id="Aristotle" type="scholar">
+            <persName>
+              <forename>Aristotle</forename>
+              <addName type="patronymic">son of Nicomachus</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Stagira</placeName>
+              </addName>
+            </persName>
+            <birth when="-0384">384 BCE</birth>
+            <death when="-0322">322 BCE</death>
+          </person>
+          <person xml:id="ROUGEMONT-Denis_de" type="scholar">
+            <persName>
+              <forename>Denis</forename>
+              <nameLink>de</nameLink>
+              <surname>Rougemont</surname>
+            </persName>
+            <birth when="1906-09-08"/>
+            <death when="1985-12-06"/>
+          </person>
+          <person xml:id="Epstein_Jeffrey" type="ruler">
+            <persName>
+              <forename type="first">Jeffrey</forename>
+              <forename type="middle">Edward</forename>
+              <surname>Epstein</surname>
+            </persName>
+            <birth when="1953-01-20"/>
+            <death when="2019-08-10"/>
+          </person>
+          <person xml:id="Malatesta_Sigismondo" type="ruler">
+            <persName>
+              <roleName type="nobility">Lord of Rimini</roleName>
+              <forename type="first">Sigismondo</forename>
+              <forename type="middle">Pandolfo</forename>
+              <surname>Malatesta</surname>
+            </persName>
+            <birth when="1417-06-19"/>
+            <death when="1468-10-09"/>
+          </person>
+          <person xml:id="Rudolf_II" type="ruler">
+            <persName>
+              <roleName type="imperial">Holy Roman Emperor</roleName>
+              <forename>Rudolf</forename>
+              <genName type="regnal">II</genName>
+              <nameLink>of</nameLink>
+              <surname>Habsburg</surname>
+            </persName>
+            <birth when="1552-07-18"/>
+            <death when="1612-01-20"/>
+          </person>
+          <person xml:id="Sangro_Raimondo" type="ruler">
+            <persName>
+              <roleName type="nobility">Prince of Sansevero</roleName>
+              <forename>Raimondo</forename>
+              <nameLink>di</nameLink>
+              <surname>Sangro</surname>
+            </persName>
+            <birth when="1710-01-30"/>
+            <death when="1771-03-22"/>
+          </person>
+          <person xml:id="Cagliostro" type="prophet">
+            <persName>
+              <roleName type="nobility">Count</roleName>
+              <forename>Alessandro</forename>
+              <addName type="toponymic">
+                <nameLink>di</nameLink>
+                <placeName>Cagliostro</placeName>
+              </addName>
+              <addName type="birth">Giuseppe Balsamo</addName>
+              <addName type="nickname">Beppo</addName>
+            </persName>
+            <birth when="1743-06-02"/>
+            <death when="1795-08-26"/>
+          </person>
+          <person xml:id="Saint-Germain" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Bishop</roleName>
+              <forename>Germain</forename>
+              <addName type="toponymic">
+                <nameLink>d'</nameLink>
+                <placeName ref="Auxerre">Auxerre</placeName>
+              </addName>
+              <addName type="birth" xml:lang="la">Germanus</addName>
+            </persName>
+            <birth when="0378">c. 378</birth>
+            <death when="0448-07-31"/>
+          </person>
+          <person xml:id="Marquis_de_Sade" type="scholar">
+            <persName>
+              <roleName type="nobility">Marquis</roleName>
+              <forename type="first">Donatien</forename>
+              <forename type="middle">Alphonse</forename>
+              <forename type="middle">François</forename>
+              <nameLink>de</nameLink>
+              <surname>Sade</surname>
+            </persName>
+            <birth when="1740-06-02"/>
+            <death when="1814-12-02"/>
+          </person>
+          <person xml:id="CROWLEY-Aleister" type="prophet">
+            <persName>
+              <forename>Aleister</forename>
+              <surname>Crowley</surname>
+              <addName type="epithet">The Great Beast 666</addName>
+              <addName type="birth">Edward Alexander Crowley</addName>
+            </persName>
+            <birth when="1875-10-12"/>
+            <death when="1947-12-01"/>
+          </person>
+          <person xml:id="Lou_Reed" type="scholar">
+            <persName>
+              <forename>Lou</forename>
+              <surname>Reed</surname>
+              <addName type="birth">Lewis Allan Reed</addName>
+            </persName>
+            <birth when="1942-03-02"/>
+            <death when="2013-10-27"/>
+          </person>
+          <person xml:id="Augustus" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Augustus</forename>
+              <addName type="birth">Gaius Octavius</addName>
+              <addName type="alias">Gaius Julius Caesar Octavianus</addName>
+            </persName>
+            <birth when="-0063-09-23">63 BCE</birth>
+            <death when="0014-08-19"/>
+          </person>
+          <person xml:id="Gregory_IX" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Pope</roleName>
+              <forename>Gregory</forename>
+              <genName type="regnal">IX</genName>
+              <addName type="birth">Ugolino di Conti di Segni</addName>
+            </persName>
+            <birth notBefore="1145" notAfter="1170">c. 1145–1170</birth>
+            <death when="1241-08-22"/>
+          </person>
+          <person xml:id="Innocent_IV" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Pope</roleName>
+              <forename>Innocent</forename>
+              <genName type="regnal">IV</genName>
+              <addName type="birth">Sinibaldo Fieschi</addName>
+            </persName>
+            <birth when="1195">c. 1195</birth>
+            <death when="1254-12-07"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Hohenstaufen" type="dynasty">
+            <orgName>House of Hohenstaufen</orgName>
+            <desc>German imperial dynasty (1138–1254) of Swabian origin.</desc>
+          </org>
+          <org xml:id="Saracens" type="people">
+            <orgName>Saracens</orgName>
+            <desc>Medieval European term for Muslims, here specifically the Muslim military colony settled at Lucera.</desc>
+          </org>
+          <org xml:id="Occitan" type="people">
+            <orgName>Occitan</orgName>
+            <desc>Ethnolinguistic community and Romance language of southern France (the Languedoc/Midi).</desc>
+          </org>
+          <org xml:id="Sicilian_School" type="movement">
+            <orgName>Sicilian School</orgName>
+            <desc>Poetic school active at the court of Frederick II in Palermo, pioneer of the Italian sonnet.</desc>
+          </org>
+          <org xml:id="Papacy" type="institution">
+            <orgName>The Papacy</orgName>
+            <desc>Central ecclesiastical authority of the Roman Catholic Church under the Bishop of Rome.</desc>
+          </org>
+          <org xml:id="University_of_Naples" type="institution">
+            <orgName>University of Naples</orgName>
+            <desc>First state-founded university in Europe, established by Frederick II in 1224.</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Semitic-speaking inhabitants of Babylonia in southern Mesopotamia.</desc>
+          </org>
+          <org xml:id="Lombard_League" type="alliance">
+            <orgName>Lombard League</orgName>
+            <desc>Medieval alliance of northern Italian communes allied with the Papacy against the Hohenstaufen emperors.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Sacred temple precinct of Inanna-Ishtar in Uruk; used analytically for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Palermo" type="city">
+            <placeName>Palermo</placeName>
+            <desc>Capital city of the Kingdom of Sicily and imperial court of Frederick II.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Sacred temple precinct of Anu in Uruk; used analytically for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Lucera" type="city">
+            <placeName>Lucera</placeName>
+            <desc>City in Apulia, southern Italy, where Frederick II settled his loyal Muslim troops.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity, later seat of the Papacy.</desc>
+          </place>
+          <place xml:id="Holy_Roman_Empire" type="empire">
+            <placeName>Holy Roman Empire</placeName>
+            <desc>Central European imperial polity from 800/962 to 1806.</desc>
+          </place>
+          <place xml:id="Capua_Gate" type="monument">
+            <placeName>Capua Gate</placeName>
+            <desc>Monumental Romanizing gateway erected by Frederick II in Capua (1234–1239).</desc>
+          </place>
+          <place xml:id="Uruk" type="city">
+            <placeName>Uruk</placeName>
+            <desc>Ancient Sumerian city in southern Mesopotamia containing the Kullaba and E-Anna precincts.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="21" xml:id="Sheet_21_Frederick_II">
+        <head>21. <name ref="Frederick_II">Frederick II</name> <name xml:id="Hohenstaufen" type="ruler">Hohenstaufen</name>: The <term xml:id="Preambulus_Antichristi" xml:lang="la" rend="italic">Preambulus Antichristi</term> and the <name ref="E-Anna">E-Anna</name>'s Neoplatonic Rebellion</head>
+
+        <div type="section" n="1">
+          <head>21.1 A Macro-Outbreak of <term ref="Sargonitis">Sargonitis</term>: The Stupor Mundi</head>
+          <p><name ref="Frederick_II">Frederick II</name> <name ref="Hohenstaufen">Hohenstaufen</name> (1194–1250) represents a systemic, macro-level outbreak of <term ref="Sargonitis">Sargonitis</term>, dwarfing the localized, poetic rebellion of <name ref="William_IX">William IX</name> of Aquitaine a century earlier. Frederick, known by his contemporaries as the <hi rend="italic" xml:lang="la">stupor mundi</hi> (wonder of the world), deliberately constructed a court in <name ref="Palermo">Palermo</name> that operated as the absolute, thermodynamic antithesis of the Catholic <name ref="Kullaba">Kullaba</name>. He exhibited all the quintessential attributes of an unrestrained <term ref="BDMB">BDMB</term>: he maintained a lavish royal <term ref="Harem">harem</term> guarded by eunuchs, paraded exotic menageries across Europe to generate intense mimetic awe among the populace, and famously employed a standing army of <name ref="Saracens">Saracens</name> from <name type="place" xml:id="Lucera">Lucera</name>. Because these Muslim mercenaries were completely immune to the Papacy's primary weapon of control—<term ref="Excommunication">excommunication</term>—they provided Frederick with a kinetic, martial fist entirely insulated from the Church's thermodynamic regulation.<note place="foot">See <bibl><author xml:id="ABULAFIA-David">David Abulafia</author>, <title level="m" rend="italic">Frederick II: A Medieval Emperor</title> (<pubPlace>London</pubPlace>: <publisher>Allen Lane</publisher>, <date when="1988">1988</date>), pp. <citedRange unit="page">146-148</citedRange></bibl>. Abulafia details the strategic brilliance of the <name ref="Lucera">Lucera</name> settlement, noting that Frederick's <name ref="Saracens">Saracen</name> troops formed the unshakeable, non-Christian core of his military power in Italy, acting entirely outside papal jurisdiction.</note></p>
+
+          <p>The cultural transmission of this <name ref="E-Anna">E-Anna</name> energy was direct and dynastic. Through his marriage to <name type="ruler" xml:id="Constance_of_Aragon">Constance of Aragon</name>, Frederick became the brother-in-law of <name type="ruler" xml:id="Alfonso_II_of_Provence">Alfonso II of Provence</name>, the husband of the powerful <term ref="Troubadour">troubadour</term> patroness <name ref="Garsenda_of_Forcalquier">Garsenda of Forcalquier</name> (see Sheets 19-20). This vital dynastic link provided a direct conduit for the <q><term ref="Stealth_Religion">stealth religion</term></q> of <term rend="italic" xml:lang="pro" ref="Fin_amor">fin'amor</term> and <name ref="Occitan">Occitan</name> lyricism to flow directly into the Sicilian court. The famed <name type="artifact" xml:id="Sicilian_School">Sicilian School</name> of poetry, which birthed the Italian sonnet, was essentially a transplant of the <name ref="E-Anna">E-Anna</name>'s charismatic literary apparatus into the imperial core, weaponized to glorify the emperor and his courtiers.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>21.2 The Anti-<name ref="Kullaba">Kullaba</name> Weapon: <term xml:id="Neoplatonism">Neoplatonism</term> and the Sicilian Bureaucracy</head>
+          <p>Frederick’s true structural genius, however, lay in realizing that a <term ref="BDMB">BDMB</term> could not effectively rule a vast empire solely with <name ref="Saracens">Saracen</name> swords and love poetry; he needed to permanently break the <name ref="Papacy">Papacy</name>'s absolute monopoly on the <term ref="First_Function">First Function</term> (literacy, law, and administration). Rather than submitting to the Catholic <name ref="Kullaba">Kullaba</name> for his administrators, Frederick decided to engineer his own, competing <name ref="E-Anna">E-Anna</name> bureaucracy. To forge its ideological foundation, he merged the <name ref="Occitan">Occitan</name> poetic tradition with a resurgent <term ref="Neoplatonism">Neoplatonism</term>.</p>
+
+          <p>He achieved this through massive state sponsorship of a translation movement. Frederick actively patronized Jewish scholars from the Holy Land, Egypt, and Tunisia, such as <name type="prophet" xml:id="ANATOLI-Jacob">Jacob Anatoli</name>,<note place="foot"><name ref="ANATOLI-Jacob">Jacob Anatoli</name> (c. 1194–1256) was a prominent Jewish scholar invited to Frederick's court in Naples and <name ref="Palermo">Palermo</name>, where he translated Ptolemy, Averroes, and Maimonides into Latin and Hebrew. See <bibl><author xml:id="SIRAT-Colette">Colette Sirat</author>, <title level="m" rend="italic">A History of Jewish Philosophy in the Middle Ages</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Cambridge University Press</publisher>, <date when="1985">1985</date>), pp. <citedRange unit="page">226-227</citedRange></bibl>.</note> alongside Christian translators with deep Arabic connections like <name type="prophet" xml:id="SCOT-Michael">Michael Scot</name>.<note place="foot"><name ref="SCOT-Michael">Michael Scot</name> (c. 1175–c. 1232) served as astrologer to <name ref="Frederick_II">Frederick II</name> and systematically translated <name ref="Aristotle">Aristotle</name> and Averroes from Arabic. See <bibl><author xml:id="HASKINS-Charles_Homer">Charles Homer Haskins</author>, <title level="m" rend="italic">Studies in the History of Mediaeval Science</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="1924">1924</date>), pp. <citedRange unit="page">272-298</citedRange></bibl>.</note> These scholars translated philosophical, scientific, and astrological texts from Arabic and Hebrew into Latin.<note place="foot">The most structurally critical of these translated texts included Aristotle's <title level="m" rend="italic">Historia Animalium</title>, <title level="m" rend="italic">De Caelo</title>, and <title level="m" rend="italic">De Anima</title> with Averroes's commentaries, Ptolemy's <title level="m" rend="italic">Almagest</title>, and the philosophical writings of Maimonides. Frederick's own masterpiece on falconry, <title level="m" rend="italic">De arte venandi cum avibus</title>, relies heavily on the Aristotelian scientific corpus translated by <name ref="SCOT-Michael">Scot</name>. See <bibl><author ref="ABULAFIA-David">David Abulafia</author>, <title level="m" rend="italic">Frederick II: A Medieval Emperor</title> (<pubPlace>London</pubPlace>: <publisher>Allen Lane</publisher>, <date when="1988">1988</date>), pp. <citedRange unit="page">254-260</citedRange></bibl>.</note> By establishing the <name type="artifact" xml:id="University_of_Naples">University of Naples</name> in 1224—history's first state university created entirely independent of the Church—Frederick built a secular factory for administrators whose loyalty was bound exclusively to the Emperor. He effectively staffed his state apparatus with his own <q><name ref="E-Anna">E-Anna</name> men,</q> completely bypassing the traditional Western literati's institutional loyalty to <name ref="Rome">Rome</name>. In so doing, <name ref="Frederick_II">Frederick II</name> continued the absorption process of Arabic philosophical culture that had started to trickle into Europe since the previous century through Sicily and Muslim Spain into Italy and the Rhineland on the one hand, and into <name ref="Occitan">Occitan</name>-speaking Southwestern France (where <term ref="Catharism">Catharism</term> had flourished) on the other.<note place="foot">For the transmission of this Arabic philosophical and scientific culture, and its role in challenging orthodox Western epistemology, see <bibl><author xml:id="MENOCAL-Maria_Rosa">María Rosa Menocal</author>, <title level="m" rend="italic">The Arabic Role in Medieval Literary History: A Forgotten Heritage</title> (<pubPlace>Philadelphia</pubPlace>: <publisher>University of Pennsylvania Press</publisher>, <date when="1987">1987</date>), pp. <citedRange unit="page">27-35</citedRange></bibl>. Menocal highlights how the <term ref="Troubadour">troubadours</term> and Cathar networks actively metabolized these Eastern esoteric and dualist undercurrents.</note></p>
+        </div>
+
+        <div type="section" n="3">
+          <head>21.3 Bolstering <name ref="ROUGEMONT-Denis_de">Rougemont</name>: The Elitist Spirit of Gnostic Dualism and <term ref="Neoplatonism">Neoplatonism</term></head>
+          <p>The philosophical climate of Frederick's court provides a striking corroboration of <name ref="ROUGEMONT-Denis_de">Denis de Rougemont</name>'s thesis linking the <term ref="Troubadour">troubadours</term> to <term ref="Catharism">Catharism</term>. While classical <term ref="Neoplatonism">Neoplatonism</term> and <term xml:id="Dualistic_Gnosticism">Dualistic Gnosticism</term> (<term ref="Catharism">Catharism</term>) possess obvious technical theological differences, structurally and sociologically they share a profound homology: they exude a knowledge-based, elitist, and mystical atmosphere that completely bypasses the orthodox, incarnational, and egalitarian theology of the Christian <name ref="Kullaba">Kullaba</name>.</p>
+
+          <p>Frederick’s inner circle of philosophers and poets did not revere him as a pious, submissive son of the Church; they effectively worshipped him as a quasi-divine, messianic intellect—an earthly embodiment of the <term xml:id="Active_Intellect">Active Intellect</term> itself.<note place="foot">See <bibl><author xml:id="KANTOROWICZ-Ernst">Ernst Kantorowicz</author>, <title level="m" rend="italic">Frederick the Second, 1194-1250</title>, trans. E. O. Lorimer (<pubPlace>New York</pubPlace>: <publisher>Frederick Ungar</publisher>, <date when="1957">1957</date>), pp. <citedRange unit="page">251-256</citedRange></bibl>. Kantorowicz masterfully captures how Frederick's court generated an aura of divine, intellectual absolutism around the Emperor, treating him as a terrestrial savior of justice and reason independent of Papal mediation.</note> This represents an incredibly sophisticated evolution of the <name ref="E-Anna">E-Anna</name> engine: substituting the physical martial-erotic goddess with the intoxicating, mimetic allure of forbidden, esoteric knowledge (the feminine <name type="deity" xml:lang="grc" rend="italic" xml:id="Sofia">Sofia</name>, the intellectualized avatar of <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>), allowing the sovereign to be directly deified by his own administrators without requiring the <term ref="Kullaba">Kullaba</term>'s permission. <name type="ruler" xml:id="Epstein_Jeffrey">Jeffrey Epstein</name>, with his dual entourage of Victoria's Secret models and theoretical physicists, is the latest heir of the self-deification tradition started by <name ref="Frederick_II">Frederick II</name>.<note place="foot">Just as <name ref="Frederick_II">Frederick II</name> bypassed the orthodox clergy by patronizing esoteric philosophers and astrologers to create a self-deifying inner circle, Epstein utilized his immense wealth to cultivate a private court where two groups mingled: elite scientists (physicists, evolutionary biologists) on the one hand and elite international models of the Victoria's Secret kind on the other. This pursuit of esoteric <q>gnosis</q> (e.g., transhumanism, eugenics) allied with classic erotic <name ref="E-Anna">E-Anna</name> prestige provided a quasi-divine aura that mimetically compelled an infinite array of top personalities to perform the ritual pilgrimage to Epstein's Island. For a structural analysis of this dynamic, see <bibl><author xml:id="MOROZOV-Evgeny">Evgeny Morozov</author>, <title level="a">The Epstein Ideology</title>, <title level="j" rend="italic">The New Republic</title> (<date when="2019">2019</date>)</bibl>, which discusses how Epstein’s cultivation of elite scientific networks functioned as an ideological shield and a modern esoteric religion.</note> This lineage of rogue BDMBs utilizing esoteric intellect to bypass the <name ref="Kullaba">Kullaba</name> includes <name type="ruler" xml:id="Malatesta_Sigismondo">Sigismondo Pandolfo Malatesta</name>,<note place="foot"><name ref="Malatesta_Sigismondo">Sigismondo Pandolfo Malatesta</name> (1417–1468), Lord of Rimini, constructed the Tempio Malatestiano, which explicitly blended <term ref="Neoplatonism">Neoplatonic</term> paganism with the deification of his mistress, Isotta degli Atti. Pope Pius II notoriously condemned him to Hell for heresy, incest, and operating a pagan cult. See <bibl><author xml:id="DELIA-Anthony_F">Anthony F. D'Elia</author>, <title level="m" rend="italic">Pagan Virtue in a Christian World: Sigismondo Malatesta and the Italian Renaissance</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="2006">2006</date>), pp. <citedRange unit="page">1-15</citedRange></bibl>.</note> <name type="ruler" xml:id="Rudolf_II">Emperor Rudolf II</name>,<note place="foot"><name ref="Rudolf_II">Rudolf II</name> (1552–1612), <name ref="Holy_Roman_Empire">Holy Roman Emperor</name>, largely abandoned Catholic <name ref="Kullaba">Kullaba</name> administration, retreating to Prague to immerse himself in alchemy, <term ref="Neoplatonism">Neoplatonic</term> occultism, and a massive collection of art and concubines. See <bibl><author xml:id="EVANS-R_J_W">R. J. W. Evans</author>, <title level="m" rend="italic">Rudolf II and His World: A Study in Intellectual History, 1576-1612</title> (<pubPlace>Oxford</pubPlace>: <publisher>Clarendon Press</publisher>, <date when="1973">1973</date>), pp. <citedRange unit="page">196-242</citedRange></bibl>.</note> <name type="ruler" xml:id="Sangro_Raimondo">Raimondo di Sangro</name>,<note place="foot"><name ref="Sangro_Raimondo">Raimondo di Sangro</name> (1710–1771), Prince of Sansevero, was a notorious Neapolitan inventor, alchemist, and freemason whose esoteric Chapel of Sansevero and rumored magical powers provoked intense conflict with the Church. See <bibl><author xml:id="ACTON-Harold">Harold Acton</author>, <title level="m" rend="italic">The Bourbons of Naples (1734-1825)</title> (<pubPlace>London</pubPlace>: <publisher>Methuen</publisher>, <date when="1956">1956</date>), pp. <citedRange unit="page">84-88</citedRange></bibl>.</note> the <name type="prophet" xml:id="Cagliostro">Count of Cagliostro</name>,<note place="foot">Alessandro <name ref="Cagliostro">Cagliostro</name> (1743–1795), occultist and founder of Egyptian Freemasonry, claimed immense esoteric power and engaged in scandalous court affairs, directly challenging orthodox ecclesiastical authority. See <bibl><author xml:id="MCCALMAN-Iain">Iain McCalman</author>, <title level="m" rend="italic">The Last Alchemist: Count Cagliostro, Master of Magic in the Age of Reason</title> (<pubPlace>New York</pubPlace>: <publisher>HarperCollins</publisher>, <date when="2003">2003</date>), pp. <citedRange unit="page">45-60</citedRange></bibl>.</note> the <name ref="Saint-Germain">Comte de Saint-Germain</name>,<note place="foot">The Comte de <name ref="Saint-Germain">Saint-Germain</name> (c. 1712–1784) was a mysterious alchemist and courtier who projected an aura of immortality and esoteric wisdom, mingling with the French royal court while bypassing conventional rational and ecclesiastical authority. See <bibl><author xml:id="WILSON-Colin">Colin Wilson</author>, <title level="m" rend="italic">The Occult: A History</title> (<pubPlace>London</pubPlace>: <publisher>Hodder &amp; Stoughton</publisher>, <date when="1971">1971</date>), pp. <citedRange unit="page">421-426</citedRange></bibl>.</note> the <name type="prophet" xml:id="Marquis_de_Sade">Marquis de Sade</name>,<note place="foot">The <name ref="Marquis_de_Sade">Marquis de Sade</name> (1740–1814) weaponized extreme, philosophical materialism to justify unrestrained, violent sexual gratification, explicitly mocking the Catholic <name ref="Kullaba">Kullaba</name> and formulating a dark anti-theology of the <term ref="BDMB">BDMB</term>. See <bibl><author xml:id="GRAY-Francine_du_Plessix">Francine du Plessix Gray</author>, <title level="m" rend="italic">At Home with the Marquis de Sade: A Life</title> (<pubPlace>New York</pubPlace>: <publisher>Simon and Schuster</publisher>, <date when="1998">1998</date>), pp. <citedRange unit="page">130-145</citedRange></bibl>.</note> and <name xml:id="CROWLEY-Aleister" type="prophet">Aleister Crowley</name><note place="foot"><name ref="CROWLEY-Aleister">Aleister Crowley</name> (1875–1947), founder of the religion of Thelema, utilized explicit sex magic and esoteric <q>gnosis</q> to create a modern, cultic <name ref="E-Anna">E-Anna</name>, actively defying Victorian and Christian moral norms. See <bibl><author xml:id="KACZYNSKI-Richard">Richard Kaczynski</author>, <title level="m" rend="italic">Perdurabo: The Life of Aleister Crowley</title> (<pubPlace>Berkeley</pubPlace>: <publisher>North Atlantic Books</publisher>, <date when="2010">2010</date>), pp. <citedRange unit="page">200-220</citedRange></bibl>.</note>, with his legion of pop music and underground imitators, one of whom, <name type="prophet" xml:id="Lou_Reed">Lou Reed</name>, might well have been one of Epstein's teachers in devilry<note place="foot">Both were from the same Jewish New York middle class background and grew up in a similar cultural environment. Reed only practiced his devilry as a pose, while Epstein went further in its implementation. Yet their physical appearance and dark persona are eerily similar.</note>.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>21.4 The <name ref="Augustus">Augustan</name> Revival and the <term ref="Preambulus_Antichristi" xml:lang="la" rend="italic">Preambulus Antichristi</term></head>
+          <p>Frederick supplemented this philosophical rebellion by heavily leveraging pre-Christian, <name ref="Augustus">Augustan</name> elements to visually bypass the papal narrative. He minted the <term xml:lang="la" rend="italic" xml:id="Augustalis">augustalis</term>, a magnificent gold coin explicitly depicting himself in the guise of a classical <name ref="Rome">Roman</name> emperor, and erected the monumental <name type="artifact" xml:id="Capua_Gate">Capua Gate</name>. This structure deliberately revived ancient imperial <name ref="Rome">Roman</name> architectural iconography to project an aura of unmediated, terrestrial supremacy directly linked to the pagan past.</p>
+
+          <p>The response from the ultimate <name ref="Kullaba">Kullaba</name>—the <name ref="Papacy">Papacy</name>—was total, apocalyptic warfare. This was not a synthesis; it was open, institutional conflict. <name type="ruler" xml:id="Gregory_IX">Pope Gregory IX</name> and his successor <name type="ruler" xml:id="Innocent_IV">Innocent IV</name> excommunicated Frederick multiple times. In a famous encyclical of 1239,<note place="foot">This encyclical explicitly drew upon Revelation 13, framing Frederick not as a secular political rival, but as an apocalyptic monstrosity emerging from the abyss to destroy the Church. See <bibl><author ref="ABULAFIA-David">David Abulafia</author>, <title level="m" rend="italic">Frederick II</title>, pp. <citedRange unit="page">345-346</citedRange></bibl>.</note> <name ref="Gregory_IX">Gregory IX</name> explicitly designated the Emperor as the <term xml:lang="la" rend="italic" ref="Preambulus_Antichristi">preambulus Antichristi</term> (the forerunner of the Antichrist), deploying apocalyptic imagery against the Emperor:</p>
+
+          <cit>
+            <quote rend="italic">A beast has risen from the sea, full of words of blasphemy... look carefully at the head, the middle and the lower parts of this beast, Frederick, the so-called Emperor.</quote>
+            <bibl><author ref="Gregory_IX">Pope Gregory IX</author>, Encyclical <title level="m" rend="italic" xml:lang="la">Ascendit de mari bestia</title> (<date when="1239">1239</date>), quoted in <bibl><author ref="KANTOROWICZ-Ernst">Ernst Kantorowicz</author>, <title level="m" rend="italic">Frederick the Second</title>, p. <citedRange unit="page">500</citedRange></bibl>.</bibl>
+          </cit>
+
+          <p>The Pope rightly recognized that Frederick was not merely a disobedient king requesting political concessions, but an existential threat operating a rival, self-sustaining <name ref="E-Anna">E-Anna</name> sovereignty engine that threatened to render the Church obsolete.</p>
+        </div>
+
+        <div type="section" n="5">
+          <head>21.5 A Retrospective Window into <name ref="Uruk">Uruk</name></head>
+          <p>The era of <name ref="Frederick_II">Frederick II</name> gives us a highly documented, retrospective window into what the original friction between the two sacred precincts of Late <term ref="Chalcolithic">Chalcolithic</term> <name ref="Uruk">Uruk</name> must have looked like. When the <name ref="Babylonians">Babylonian</name> or <name ref="Augustus">Augustan</name> synthesis fails—when the <name ref="E-Anna">E-Anna</name> refuses to wear the <name ref="Kullaba">Kullaba</name> <q>glove,</q> and the <name ref="Kullaba">Kullaba</name> refuses to legitimize the BDMB's <q>fist</q>—the result is total, unmediated institutional warfare.</p>
+
+          <p>Just as the <name ref="Papacy">Papacy</name> deployed interdicts, excommunications, <q>coalitions of the meek</q> (the <name type="people" xml:id="Lombard_League">Lombard League</name>), and apocalyptic propaganda to destroy the <name ref="Hohenstaufen">Hohenstaufen</name> <name ref="E-Anna">E-Anna</name>, we can postulate that the original <term rend="italic" ref="Ensi">ensi</term> of the <name ref="Anu">Anu</name> precinct in <name ref="Uruk">Uruk</name> deployed the divine terrors of the sky god against rogue <term rend="italic" xml:lang="sux" ref="Lugal">lugal</term> who had grown too powerful through the mimetic contagion of <name ref="Inanna-Ishtar" xml:lang="sux">Inanna</name>. Frederick's eventual defeat, and the total, ruthless annihilation of his bloodline by the Papacy's proxies after his death, empirically demonstrates why the dual sovereignty synthesis is a thermodynamic necessity: without the stabilizing mechanism of the <term ref="Kullaba">Kullaba</term>'s cosmic endorsement, the <term ref="BDMB">BDMB</term> state is eventually isolated, surrounded by hostile coalitions, and crushed.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

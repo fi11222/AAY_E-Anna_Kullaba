@@ -1,0 +1,292 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna02">Sheet 2 — Sargon of Akkad — The Ascendancy of the Ishtarian Engine</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 2 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary political, anthropological, and philological scholarship, with primary texts drawn from the ETCSL.</p>
+        <listBibl>
+          <bibl xml:id="Sargon_Legend">
+            <title level="m">The Legend of Sargon</title>
+            <note>Mesopotamian royal birth legend (preserved in Neo-Assyrian and Neo-Babylonian copies) recounting Sargon of Akkad's humble origins and election by Ishtar.</note>
+          </bibl>
+          <bibl xml:id="Curse_of_Agade">
+            <title level="m">Curse of Agade</title>
+            <note>Sumerian literary composition (Ur III period) attributing the fall of the Akkadian Empire to Naram-Sin's sacrilege against Enlil's temple at Nippur.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name xml:id="Anu" type="deity">Anu</name>
+          </item>
+          <item>
+            <name xml:id="Enlil" type="deity">Enlil</name>
+          </item>
+          <item>
+            <name xml:id="Inanna-Ishtar" type="deity">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name xml:id="Nanna" type="deity">Nanna</name>
+          </item>
+          <item>
+            <name xml:id="Ishkur" type="deity">Iškur</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Chalcolithic">Chalcolithic</term>
+          </item>
+          <item>
+            <term xml:id="Lugal">lugal</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Ensi">ensi</term>
+          </item>
+          <item>
+            <term xml:id="Sharru-kin" xml:lang="akk" rend="italic">Šarru-kīn</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="Mimetic_Triangle">mimetic triangle</term>
+          </item>
+          <item>
+            <term xml:id="Hieros_Gamos">hieros gamos</term>
+          </item>
+          <item>
+            <term xml:id="En" xml:lang="sux" rend="italic">en</term>
+          </item>
+          <item>
+            <term xml:id="Mediator">mediator</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Sargon_of_Akkad" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Akkad</roleName>
+              <forename>Sargon</forename>
+            </persName>
+            <note>Founder of the Akkadian Empire (r. c. 2334–2279 BCE).</note>
+          </person>
+          <person xml:id="LIVERANI-Mario" type="scholar">
+            <persName>
+              <forename>Mario</forename>
+              <surname>Liverani</surname>
+            </persName>
+            <note>Italian historian and Assyriologist; author of Uruk: The First City (2006) and editor of Akkad: The First World Empire (1993).</note>
+          </person>
+          <person xml:id="Ur-Zababa" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Kish</roleName>
+              <forename>Ur-Zababa</forename>
+            </persName>
+            <note>Early Dynastic Sumerian ruler of Kish whom Sargon of Akkad served as cupbearer according to Mesopotamian tradition.</note>
+          </person>
+          <person xml:id="GIRARD-Rene" type="scholar">
+            <persName>
+              <forename type="first">René</forename>
+              <forename type="middle">Noël</forename>
+              <forename type="middle">Théophile</forename>
+              <surname>Girard</surname>
+            </persName>
+            <birth when="1923-12-25"/>
+            <death when="2015-11-04"/>
+            <note>French-American historian, literary critic, and philosopher of mimetic desire.</note>
+          </person>
+          <person xml:id="Hammurabi" type="ruler">
+            <persName>
+              <forename>Hammurabi</forename>
+              <roleName type="nobility">King of Babylon</roleName>
+            </persName>
+            <birth notBefore="-1810">c. 1810 BCE</birth>
+            <death when="-1750">c. 1750 BCE</death>
+          </person>
+          <person xml:id="Enheduanna" type="source">
+            <persName>
+              <forename>Enheduanna</forename>
+              <roleName type="religious">High Priestess of Nanna at Ur</roleName>
+            </persName>
+            <note>Akkadian princess, daughter of Sargon of Akkad, and earliest named poet/author in world history (fl. c. 2285–2250 BCE).</note>
+          </person>
+          <person xml:id="BAHRANI-Zainab" type="scholar">
+            <persName>
+              <forename>Zainab</forename>
+              <surname>Bahrani</surname>
+            </persName>
+            <note>Iraqi-American art historian and archaeologist at Columbia University; author of Women of Babylon (2001).</note>
+          </person>
+          <person xml:id="Naram-Sin" type="ruler">
+            <persName>
+              <roleName type="nobility">King of Akkad</roleName>
+              <forename>Naram-Sin</forename>
+            </persName>
+            <note>Grandson of Sargon of Akkad and fourth ruler of the Akkadian Empire (r. c. 2254–2218 BCE).</note>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Akkadians" type="people">
+            <orgName>Akkadians</orgName>
+            <desc>Ancient East Semitic-speaking people of Mesopotamia centered at Akkad.</desc>
+          </org>
+          <org xml:id="Sumerians" type="people">
+            <orgName>Sumerians</orgName>
+            <desc>Ancient inhabitants of Sumer in southern Mesopotamia.</desc>
+          </org>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Indo-Europeans</orgName>
+            <desc>Prehistoric and early historic speakers of Proto-Indo-European and its descendant language branches.</desc>
+          </org>
+          <org xml:id="Assyrians" type="people">
+            <orgName>Assyrians</orgName>
+            <desc>Ancient Mesopotamian people and rulers of the Neo-Assyrian Empire.</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Akkadian-speaking inhabitants of Babylonia in central-southern Mesopotamia.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Akkad" type="region">
+            <placeName>Akkad</placeName>
+            <desc>Ancient Mesopotamian region and empire founded by Sargon of Akkad.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred and administrative precinct of ancient Uruk dedicated to the goddess Inanna-Ishtar.</desc>
+          </place>
+          <place xml:id="Uruk" type="city">
+            <placeName>Uruk</placeName>
+            <desc>Ancient city of Sumer in southern Mesopotamia, encompassing the Kullaba and E-Anna sacred precincts.</desc>
+          </place>
+          <place xml:id="Agade" type="city">
+            <placeName>Agade</placeName>
+            <desc>Capital city of the Akkadian Empire.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of ancient Uruk dedicated to the sky god Anu.</desc>
+          </place>
+          <place xml:id="Kish" type="city">
+            <placeName>Kish</placeName>
+            <desc>Ancient Sumerian city in central Mesopotamia where Sargon began his career.</desc>
+          </place>
+          <place xml:id="Mesopotamia" type="region">
+            <placeName>Mesopotamia</placeName>
+            <desc>Historical region of Western Asia situated within the Tigris–Euphrates river system.</desc>
+          </place>
+          <place xml:id="Ur" type="city">
+            <placeName>Ur</placeName>
+            <desc>Ancient Sumerian city-state in southern Mesopotamia, cult center of Nanna and capital of the Ur III Empire.</desc>
+          </place>
+          <place xml:id="Ebih" type="mountain">
+            <placeName>Mount Ebiḫ</placeName>
+            <desc>Mountain range (modern Jebel Hamrin) in Mesopotamia featured in the Sumerian poem Inana and Ebiḫ.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="2" xml:id="Sheet_Sargon_Akkad">
+        <head>2. Sargon of <name type="place" xml:id="Akkad">Akkad</name> (The Ascendancy of the Pure <name ref="E-Anna">E-Anna</name> State)</head>
+
+        <div type="section" n="1">
+          <head>2.1 Current Scholarship on the <name ref="Akkadians">Akkadian</name> Empire</head>
+          <p>The traditional historiography of the Ancient Near East identifies <name ref="Sargon_of_Akkad">Sargon of Akkad</name> (c. 2334–2279 BCE) as a watershed figure who decisively dismantled the localized, Early Dynastic city-state paradigm to forge the world's first (historically attested) territorial empire. <name ref="Uruk">Uruk</name> in the Late <term ref="Chalcolithic">Chalcolithic</term> (see Sheet 1) is also generally accepted to have been a kind of <q>empire,</q> although, because it existed in a pre-literate era, <name ref="Sargon_of_Akkad">Sargon</name>'s <name ref="Akkad">Akkad</name> qualifies as the first unambiguously attested one. Orthodox scholarship predominantly focuses on the administrative, military, and linguistic innovations of the <name ref="Akkadians">Akkadian</name> dynasty. <name ref="Sargon_of_Akkad">Sargon</name> and his successors are credited with establishing the first professional standing army, centralizing land tenure, standardizing weights and measures, and initiating the gradual replacement of <name ref="Sumerians">Sumerian</name> with <name ref="Akkadians">Akkadian</name> as the lingua franca of administration and diplomacy<note place="foot">For a comprehensive overview of the administrative and military apparatus of the <name ref="Akkadians">Akkadian</name> period, see <bibl><author xml:id="WESTENHOLZ-Aage">Aage Westenholz</author>, <title level="a">The Old Akkadian Period: History and Culture</title>, in <title level="m" rend="italic">Mesopotamia: Akkade-Zeit und Ur III-Zeit</title>, ed. Walther Sallaberger and Aage Westenholz (<pubPlace>Fribourg</pubPlace>: <publisher>Academic Press</publisher>, <date when="1999">1999</date>), pp. <citedRange unit="page">17-117</citedRange>.</bibl> <author ref="WESTENHOLZ-Aage">Westenholz</author> meticulously catalogs the bureaucratic mechanics and military innovations that underpinned <name ref="Sargon_of_Akkad">Sargon</name>'s territorial conquests.</note>. Furthermore, scholars such as <name ref="LIVERANI-Mario">Mario Liverani</name> have extensively analyzed the <name ref="Akkadians">Akkadian</name> imperial project through the lens of political economy and center-periphery dynamics, interpreting <name ref="Sargon_of_Akkad">Sargon</name>'s reign as a structural triumph of logistics, resource extraction, and the ideological synthesis of <name ref="Sumerians">Sumerian</name> and Semitic cultural matrices<note place="foot"><bibl><author ref="LIVERANI-Mario">Mario Liverani</author>, <title level="m" rend="italic">Akkad: The First World Empire: Structure, Ideology, Traditions</title> (<pubPlace>Padua</pubPlace>: <publisher>Sargon srl</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">43-66</citedRange>.</bibl> <name ref="LIVERANI-Mario">Liverani</name> emphasizes the empire's structural reliance on the violent extraction of peripheral resources to fuel the metropolitan core at <name xml:id="Agade" type="place">Agade</name>.</note>. In these standard interpretations, the religious ideology of the <name ref="Akkadians">Akkadian</name> kings is frequently treated as a secondary byproduct—a mere reflection or legitimation of pre-existing material and military realities, in traditional Marxist-materialist fashion.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>2.2 Divergence: The Thermodynamics of Usurpation</head>
+          <p>The dual sovereignty framework proposed herein fundamentally diverges from the orthodox socio-economic interpretation. Rather than viewing <name ref="Sargon_of_Akkad">Sargon</name> merely as a pragmatic administrative innovator, this model identifies him as the ultimate manifestation of the pure <term ref="Lugal">lugal</term>-<term ref="BDMB">BDMB</term> archetype—a sovereign who completely decoupled the martial-erotic engine of the <name ref="E-Anna">E-Anna</name> from the regulatory constraints of the <name ref="Kullaba">Kullaba</name>. Historically, <name ref="Sargon_of_Akkad">Sargon</name> was a usurper. Originating as a cupbearer to <name xml:id="Ur-Zababa" type="ruler">Ur-Zababa</name>, the king of <name xml:id="Kish" type="place">Kish</name>, <name ref="Sargon_of_Akkad">Sargon</name> possessed zero legal legitimacy; he lacked the dynastic pedigree, the ancestral land rights, and the structural endorsement of the established patriarchal priesthoods (the legacy of the <name ref="Anu">Anu</name>/<name ref="Enlil">Enlil</name> <term ref="Ensi">ensi</term> tradition)<note place="foot"><author xml:id="FOSTER-Benjamin_R">Benjamin R. Foster</author> highlights the structural necessity of <name ref="Sargon_of_Akkad">Sargon</name>'s ideological self-invention, noting that as a self-made usurper (his name, <term xml:lang="akk" rend="italic" xml:id="Sharru-kin">Šarru-kīn</term>, defensively translates to <q>the king is legitimate</q>), <name ref="Sargon_of_Akkad">Sargon</name> was forced to rely on personal charismatic authority rather than established dynastic institutions. See <bibl><author ref="FOSTER-Benjamin_R">Benjamin R. Foster</author>, <title level="m" rend="italic">The Age of Agade: Inventing Empire in Ancient Mesopotamia</title> (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="2015">2015</date>), p. <citedRange unit="page">3</citedRange>.</bibl></note>. Deprived of the linguistic and bureaucratic prestige of the <name ref="Kullaba">Kullaba</name>, <name ref="Sargon_of_Akkad">Sargon</name> was compelled to construct his sovereignty exclusively upon the raw, contagious charismatic capital of the <name ref="E-Anna">E-Anna</name>. He represents the ascendancy of a purely <term ref="Ishtarian">Ishtarian</term> state. By loudly proclaiming himself the chosen lover of <name ref="Inanna-Ishtar">Ishtar</name>, <name ref="Sargon_of_Akkad">Sargon</name> triggered a <name ref="GIRARD-Rene">Girardian</name> <term ref="Mimetic_Triangle">mimetic triangle</term> of unprecedented scale: the goddess's divine, erotic favor hyper-valorized the usurper, infecting his rapidly expanding military apparatus with a fanatic, testosterone-fueled devotion that effectively circumvented the traditional <name ref="Sumerians">Sumerian</name> city-state bureaucracies. Of course, in the process, <name ref="Sargon_of_Akkad">Sargon</name> forced the bureaucrat-priests to obey him and put their logistics at the service of his military endeavors, but he did not bother to seek legitimation from them. He simply terrified them into compliance. In doing so, he was not innovating, but simply walking in the footsteps of those Urukian <name ref="Proto-Indo-European" type="blocker">proto</name>-<term ref="Lugal">lugals</term> who had defied the <name ref="Kullaba">Kullaba</name> before him. <name ref="Sargon_of_Akkad">Sargon</name> succeeded where his predecessors probably had not, but not for long.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>2.3 <name ref="Inanna-Ishtar">Ishtar</name>'s Lover and the Charismatic Monopoly</head>
+          <p>To sustain this overt charismatic engine, <name ref="Sargon_of_Akkad">Sargon</name> and his dynasty explicitly leveraged the existing ideology of the sovereign as <q><name ref="Inanna-Ishtar">Ishtar</name>'s lover</q> (the <term ref="BDMB">BDMB</term> archetype), scaled it up to a doctrine of universal martial supremacy, and started the process that would lead to the fully fleshed-out <term ref="Hieros_Gamos">hieros gamos</term> of later times<note place="foot">For a comprehensive scholarly overview of the historical development and ideological function of the sacred marriage (<term ref="Hieros_Gamos">hieros gamos</term>) ritual in <name ref="Mesopotamia">Mesopotamia</name>, see <bibl><author xml:id="LAPINKIVI-Pirjo">Pirjo Lapinkivi</author>, <title level="m" rend="italic">The Sumerian Sacred Marriage in the Light of Comparative Evidence</title> (<pubPlace>Helsinki</pubPlace>: <publisher>The Neo-Assyrian Text Corpus Project</publisher>, <date when="2004">2004</date>)</bibl>; and <bibl><author xml:id="COOPER-Jerrold_S">Jerrold S. Cooper</author>, <title level="a">Sacred Marriage and Popular Cult in Early Mesopotamia</title>, in <title level="m" rend="italic">Official Cult and Popular Religion in the Ancient Near East</title>, ed. Eiko Matsushima (<pubPlace>Heidelberg</pubPlace>: <publisher>Universitätsverlag C. Winter</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">81-96</citedRange>.</bibl></note>. The famous <name xml:id="Sargon_Legend" type="source">Sargon Legend</name>—which, while extant only in <name ref="Assyrians">Neo-Assyrian</name> and <name xml="Babylonians" ref="Babylonians">Neo-Babylonian</name> copies, accurately distills the core ideological mythos of his reign—explicitly grounds his invincibility in the goddess's passion: <q rend="italic">While I was a gardener, <name ref="Inanna-Ishtar">Ishtar</name> granted me her love, and for four and ... years I exercised kingship.</q><note place="foot">For the translation and analysis of the <name ref="Sargon_Legend">Sargon Birth Legend</name> and its ideological implications regarding divine selection via erotic favor, see <bibl><author xml:id="GOODNICK_WESTENHOLZ-Joan">Joan Goodnick Westenholz</author>, <title level="m" rend="italic">Legends of the Kings of Akkade: The Texts</title> (<pubPlace>Winona Lake</pubPlace>: <publisher>Eisenbrauns</publisher>, <date when="1997">1997</date>), pp. <citedRange unit="page">36-49</citedRange>.</bibl></note> <name ref="Sargon_of_Akkad">Sargon</name> did not justify his empire through an appeal to cosmic law, accounting ledgers, or the righteous justice that <name ref="Hammurabi">Hammurabi</name> would later deploy; he justified it through the unmediated, ecstatic violence endorsed by <name ref="Inanna-Ishtar">Ishtar</name>. This generated an incredibly potent, rapidly expanding military contagion, but one that was thermodynamically unstable. Lacking the <q>fire extinguisher</q> of the <name ref="Kullaba">Kullaba</name>'s stabilizing paternal structures, the <name ref="Akkadians">Akkadian</name> empire was forced to consume constant external conquests merely to maintain its internal mimetic cohesion.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>2.4 <name ref="Enheduanna">Enheduanna</name>: The Ideological Architect of the <name ref="E-Anna">E-Anna</name></head>
+          <p>The most crucial operative in <name ref="Sargon_of_Akkad">Sargon</name>’s ideological consolidation was not a general, but his daughter, <name ref="Enheduanna">Enheduanna</name>. Installed by <name ref="Sargon_of_Akkad">Sargon</name> as the high priestess (<term ref="En">en</term>) of the moon god <name xml:id="Nanna" type="deity">Nanna</name> at <name xml:id="Ur" type="place">Ur</name>, her primary historical function was the theological synthesis of her father’s raw military power. Contrary to modern interpretations that occasionally romanticize her as an autonomous feminist icon, within the framework of the dual sovereignty engine, <name ref="Enheduanna">Enheduanna</name> functioned as the supreme propagandist for the <name ref="E-Anna">E-Anna</name> paradigm<note place="foot"><name ref="BAHRANI-Zainab">Zainab Bahrani</name> notes the immense political utility of <name ref="Enheduanna">Enheduanna</name>'s appointment, arguing that her theological poetry was a highly calculated instrument of <name ref="Akkadians">Akkadian</name> imperial consolidation, designed to superimpose <name ref="Agade">Agade</name>'s aggressive ideology over the traditional <name ref="Sumerians">Sumerian</name> religious landscape. See <bibl><author ref="BAHRANI-Zainab">Zainab Bahrani</author>, <title level="m" rend="italic">Women of Babylon: Gender and Representation in Mesopotamia</title> (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="2001">2001</date>), pp. <citedRange unit="page">114-118</citedRange>.</bibl></note>. In her surviving hymns, <name ref="Enheduanna">Enheduanna</name> systematically elevates <name ref="Inanna-Ishtar">Inanna</name> from the powerful poliad deity of <name ref="Uruk">Uruk</name> to an omnipotent, boundary-breaking cosmic force, thereby mythologizing the horrific physical violence of the <name ref="Akkadians">Akkadian</name> standing army as the divine epiphany of the goddess. Her texts brilliantly capture the contagious, terrifying mimetic escalation of the military warband:</p>
+
+          <cit>
+            <quote>Like a dragon you have deposited venom on the land. When you roar at the earth like Thunder, no vegetation can stand up to you. A flood descending from its mountain, O foremost one, you are the <name ref="Inanna-Ishtar">Inana</name> of heaven and earth! Raining flaming fire over the Land, endowed with divine powers by <name ref="Anu">Anu</name>, lady who rides upon a beast, whose words are spoken at the holy command of <name ref="Anu">An</name>! The great rites are yours: who can fathom them?</quote>
+            <bibl>
+              <author ref="BLACK-Jeremy">Jeremy Black</author>, 
+              <author ref="CUNNINGHAM-Graham">Graham Cunningham</author>, 
+              <author ref="ROBSON-Eleanor">Eleanor Robson</author>, and 
+              <author ref="ZOLYOMI-Gábor">Gábor Zólyomi</author>, 
+              <title level="a">The exaltation of Inana (Inana B)</title>, in 
+              <title level="m" rend="italic">The Electronic Text Corpus of Sumerian Literature</title> 
+              (<pubPlace>Oxford</pubPlace>: 
+              <publisher>University of Oxford</publisher>, 
+              <date when="1998">1998</date>), lines <citedRange unit="page">9-14</citedRange>.
+            </bibl>
+          </cit>
+
+          <p><name ref="Enheduanna">Enheduanna</name> explicitly weaponizes the inherently transgressive, dualistic nature of the goddess to justify the dismantling of traditional urban boundaries (city walls) by her father's forces. The annihilation of enemy infrastructure is framed not as mere secular pillaging, but as a sacred performance of the goddess's martial-erotic overdrive:</p>
+
+          <cit>
+            <quote>In the van of battle, all is struck down before you. With your strength, my lady, teeth can crush flint. You charge forward like a charging storm. You roar with the roaring storm, you continually thunder with <name xml:id="Ishkur" type="deity">Iškur</name>. You spread exhaustion with the stormwinds, while your own feet remain tireless.</quote>
+            <bibl>
+              <author ref="BLACK-Jeremy">Jeremy Black</author>, 
+              <author ref="CUNNINGHAM-Graham">Graham Cunningham</author>, 
+              <author ref="ROBSON-Eleanor">Eleanor Robson</author>, and 
+              <author ref="ZOLYOMI-Gábor">Gábor Zólyomi</author>, 
+              <title level="a">The exaltation of Inana (Inana B)</title>, in 
+              <title level="m" rend="italic">The Electronic Text Corpus of Sumerian Literature</title> 
+              (<pubPlace>Oxford</pubPlace>: 
+              <publisher>University of Oxford</publisher>, 
+              <date when="1998">1998</date>), lines <citedRange unit="page">25-30</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>Moreover, she actively portrays the horrific consequences of <name ref="Akkadians">Akkadian</name> conquest—the reduction of populations to slavery and the imposition of systemic terror—as the inevitable punishment for failing to submit to <name ref="Inanna-Ishtar">Inanna</name>'s charismatic authority. In her myth <title level="a" rend="italic">Inana and Ebiḫ</title>, the goddess destroys an entire mountain range merely because it refused to display mimetic deference to her majesty:</p>
+
+          <cit>
+            <quote>Against the magnificent mountain which did not bow down to me, against <name xml:id="Ebih" type="place">Ebiḫ</name> which did not bow down to me ... I will hurl a great storm at it ... I will make its thick clouds of dust gather in the sky ... I will plant my feet on its neck.</quote>
+            <bibl>
+              <author ref="BLACK-Jeremy">Jeremy Black</author>, 
+              <author ref="CUNNINGHAM-Graham">Graham Cunningham</author>, 
+              <author ref="ROBSON-Eleanor">Eleanor Robson</author>, and 
+              <author ref="ZOLYOMI-Gábor">Gábor Zólyomi</author>, 
+              <title level="a">Inana and Ebiḫ</title>, in 
+              <title level="m" rend="italic">The Electronic Text Corpus of Sumerian Literature</title> 
+              (<pubPlace>Oxford</pubPlace>: 
+              <publisher>University of Oxford</publisher>, 
+              <date when="1998">1998</date>), lines <citedRange unit="page">39-47</citedRange>.
+            </bibl>
+          </cit>
+        </div>
+
+        <div type="section" n="5">
+          <head>2.5 The Thermodynamic Collapse of the Pure Red State</head>
+          <p>While the pure <name ref="E-Anna">E-Anna</name> engine engineered by <name ref="Sargon_of_Akkad">Sargon</name> and articulated by <name ref="Enheduanna">Enheduanna</name> propelled the <name ref="Akkadians">Akkadian</name> state to unprecedented territorial hegemony, it was structurally doomed. The mimetic contagion of the <term ref="Ishtarian">Ishtarian</term> warband can conquer, but it cannot organically govern. Because the <name ref="Akkadians">Akkadian</name> kings relied disproportionately on overt charismatic violence rather than synthesizing their power with the stable, bureaucratic paternalism of the <name ref="Kullaba">Kullaba</name>, their empire was plagued by incessant, endemic rebellions. The <name ref="E-Anna">E-Anna</name> engine ran dangerously hot. The logical, fatal terminus of this unchecked charismatic escalation occurred under <name ref="Sargon_of_Akkad">Sargon</name>'s grandson, <name xml:id="Naram-Sin" type="ruler">Naram-Sin</name>. Dispensing entirely with the need for a divine <term ref="Mediator">mediator</term>, <name ref="Naram-Sin">Naram-Sin</name> declared himself the living god of <name ref="Agade">Agade</name>—the ultimate, hubristic short-circuit of the <term ref="Mimetic_Triangle">mimetic triangle</term><note place="foot">On <name ref="Naram-Sin">Naram-Sin</name>'s self-deification and its ideological consequences, see <bibl><author xml:id="MICHALOWSKI-Piotr">Piotr Michalowski</author>, <title level="a">Memory and Deed: The Historiography of the Political Expansion of the Akkad State</title>, in <title level="m" rend="italic">Akkad, the First World Empire</title>, ed. Mario Liverani (<pubPlace>Padua</pubPlace>: <publisher>Sargon srl</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">69-90</citedRange>.</bibl> <author ref="MICHALOWSKI-Piotr">Piotr Michalowski</author> analyzes how <name ref="Naram-Sin">Naram-Sin</name>'s unprecedented assumption of the divine determinative marked a radical, ultimately unsustainable ideological departure in Mesopotamian kingship.</note>. This hyper-alpha projection, completely untethered from the moderating, linguistic trust generated by the <name ref="Kullaba">Kullaba</name> priesthoods, eventually alienated the established religious centers and precipitated the total systemic collapse mythologized in the <name xml:id="Curse_of_Agade" type="source">Curse of Agade</name>. The <name ref="Akkadians">Akkadian</name> experiment empirically demonstrated that a pure, unalloyed <term ref="Ishtarian">Ishtarian</term> state cannot indefinitely sustain itself; it necessitates the legalist-paternal <q>glove</q> that <name ref="Hammurabi">Hammurabi</name> would later master.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

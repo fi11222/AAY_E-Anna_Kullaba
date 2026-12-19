@@ -1,0 +1,698 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna25">Sheet 25 — Epilogue: Christianity and the Postmodern Collapse — From Introspective Policing to Foucault’s Nostalgia for the BDMB and the Intersectional Critique</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 25 (Epilogue) for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from Augustinian theology, Calvinist doctrine, Weberian sociology, Girardian mimetic theory, and the biographical critique of Michel Foucault.</p>
+        <listEvent>
+          <event xml:id="Industrial_Revolution" notBefore="1760" notAfter="1840">
+            <label>Industrial Revolution</label>
+            <desc>Transition to mechanized manufacturing, fossil-fueled logistics, and modern agricultural abundance originating in 18th-century Britain.</desc>
+          </event>
+          <event xml:id="Book_of_Revelation" when="0095">
+            <label>Composition of the Book of Revelation</label>
+            <desc>Apocalyptic Christian text attributed to John of Patmos (c. 95 CE), critiquing Roman imperial theology.</desc>
+          </event>
+          <event xml:id="Code_of_Hammurabi" when="-1750">
+            <label>Promulgation of the Code of Hammurabi</label>
+            <desc>Monumental Babylonian law stele erected by King Hammurabi (c. 1750 BCE).</desc>
+          </event>
+          <event xml:id="Kumbh_Mela">
+            <label>Kumbh Mela</label>
+            <desc>Major Hindu pilgrimage and festival held periodically at four sacred river-bank sites in India.</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Rule_of_Saint_Benedict">
+            <author ref="Benedict_of_Nursia">Benedict of Nursia</author>
+            <title level="m" rend="italic">Rule of St. Benedict</title>
+            <note>6th-century monastic rule regulating prayer, labor, and introspective discipline in Western Christian monasteries.</note>
+          </bibl>
+          <bibl xml:id="Enochian_Literature">
+            <title level="m">Enochic literature (1 Enoch)</title>
+            <note>Second Temple Jewish apocalyptic corpus providing intertestamental keys to the Whore of Babylon archetype.</note>
+          </bibl>
+          <bibl xml:id="Code_of_Ur-Nammu">
+            <title level="m">Code of Ur-Nammu</title>
+            <note>Oldest extant Mesopotamian law code (c. 2100–2050 BCE, Ur III period), containing provisions against sexual violence.</note>
+          </bibl>
+          <bibl xml:id="SALLUST-Gaius_Crispus">
+            <author>Sallust (Gaius Sallustius Crispus)</author>
+            <title level="m" rend="italic">Bellum Catilinae (The War with Catiline)</title>
+            <note>1st-century BCE Roman historical monograph analyzing Catiline's mobilization of the Roman juventus against the Senate.</note>
+          </bibl>
+          <bibl xml:id="Fifty_Shades_of_Grey">
+            <author>E. L. James</author>
+            <title level="m" rend="italic">Fifty Shades of Grey</title>
+            <date when="2011">2011</date>
+            <note>Bestselling erotic romance novel and multimedia franchise.</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Whore_of_Babylon">Whore of Babylon</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Holy_Spirit">Holy Spirit</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Paraclete">Paraclete</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Parashurama">Parashurama</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Dumuzi">Dumuzi</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Juventas" xml:lang="la" rend="italic">Juventas</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Libido_Dominandi" xml:lang="la" rend="italic">libido dominandi</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="Agape" rend="italic" xml:lang="grc">agape</term>
+          </item>
+          <item>
+            <term xml:id="Porneiomachia" xml:lang="grc" rend="italic">Porneiomachia</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Porneia">porneia</term>
+          </item>
+          <item>
+            <term xml:id="Chalcolithic">Chalcolithic</term>
+          </item>
+          <item>
+            <term xml:id="The_Black">the Black</term>
+          </item>
+          <item>
+            <term xml:id="Apollonian">Apollonian</term>
+          </item>
+          <item>
+            <term xml:id="Stealth_Religion">stealth religion</term>
+          </item>
+          <item>
+            <term xml:id="Secular_Entertainment">secular entertainment</term>
+          </item>
+          <item>
+            <term xml:id="Total_Depravity">absolute depravity</term>
+          </item>
+          <item>
+            <term xml:id="Liberal_State">Liberal State</term>
+          </item>
+          <item>
+            <term xml:id="Pericope">pericopes</term>
+          </item>
+          <item>
+            <term xml:id="BDSM">BDSM</term>
+          </item>
+          <item>
+            <term xml:id="Female_Body">female body</term>
+          </item>
+          <item>
+            <term xml:id="Male_Gaze">Male Gaze</term>
+          </item>
+          <item>
+            <term xml:id="Monstrous_Feminine">Monstrous Feminine</term>
+          </item>
+          <item>
+            <term xml:id="Female_Agency">female agency</term>
+          </item>
+          <item>
+            <term xml:id="Toxic_Masculinity">Toxic Masculinity</term>
+          </item>
+          <item>
+            <term xml:id="Gangsta_Rapper">gangsta-rapper</term>
+          </item>
+          <item>
+            <term xml:id="Brahmin">Brahmins</term>
+          </item>
+          <item>
+            <term xml:id="Kar-kid" xml:lang="sux" rend="italic">kar-kid</term>
+          </item>
+          <item>
+            <term xml:id="Harimtu" xml:lang="akk" rend="italic">harīmtu</term>
+          </item>
+          <item>
+            <term xml:id="Hierodule">hierodule</term>
+          </item>
+          <item>
+            <term xml:id="Eshen" xml:lang="sux" rend="italic">ešen</term>
+          </item>
+          <item>
+            <term xml:id="Melulu" xml:lang="akk" rend="italic">mēlulu</term>
+          </item>
+          <item>
+            <term xml:id="senatus" xml:lang="la" rend="italic">senatus</term>
+          </item>
+          <item>
+            <term xml:id="Juventus" xml:lang="la" rend="italic">juventus</term>
+          </item>
+          <item>
+            <term xml:id="Senex" xml:lang="la" rend="italic">senex</term>
+          </item>
+          <item>
+            <term xml:id="First_Function">First Function</term>
+          </item>
+          <item>
+            <term xml:id="Second_Function">Second Function</term>
+          </item>
+          <item>
+            <term xml:id="Koryos">kóryos</term>
+          </item>
+          <item>
+            <term xml:id="FCNSW">Female-Centric Nietzschean Self-Worship (FCNSW)</term>
+          </item>
+          <item>
+            <term xml:id="Mediator">mediator</term>
+          </item>
+          <item>
+            <term xml:id="Ubermensch" xml:lang="de" rend="italic">Übermensch</term>
+          </item>
+          <item>
+            <term xml:id="MCNSW">Male-Centric Nietzschean Self-Worship (MCNSW)</term>
+          </item>
+          <item>
+            <term xml:id="Mimetic_Desire">mimetic desire</term>
+          </item>
+          <item>
+            <term xml:id="Metaphysical_Desire">metaphysical desire</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Augustine" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Bishop</roleName>
+              <forename>Augustine</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Hippo</placeName>
+              </addName>
+              <addName type="birth" xml:lang="la">Aurelius Augustinus</addName>
+            </persName>
+            <birth when="0354-11-13"/>
+            <death when="0430-08-28"/>
+          </person>
+          <person xml:id="Sargon_of_Akkad" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Sargon</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Akkad</placeName>
+              </addName>
+              <addName type="birth" xml:lang="akk">Šarru-kīn</addName>
+            </persName>
+            <note>Founder of the Akkadian Empire (reigned c. 2334–2279 BCE).</note>
+          </person>
+          <person xml:id="Augustus" type="ruler">
+            <persName>
+              <roleName type="imperial">Emperor</roleName>
+              <forename>Augustus</forename>
+              <addName type="birth">Gaius Octavius</addName>
+              <addName type="alias">Gaius Julius Caesar Octavianus</addName>
+            </persName>
+            <birth when="-0063-09-23">63 BCE</birth>
+            <death when="0014-08-19"/>
+          </person>
+          <person xml:id="Benedict_of_Nursia" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <forename>Benedict</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Nursia</placeName>
+              </addName>
+            </persName>
+            <birth when="0480">c. 480</birth>
+            <death when="0547">c. 547</death>
+          </person>
+          <person xml:id="WEBER-Max" type="prophet">
+            <persName>
+              <forename type="first">Karl</forename>
+              <forename type="middle">Emil</forename>
+              <forename type="middle">Maximilian</forename>
+              <surname>Weber</surname>
+              <addName type="alias">Max Weber</addName>
+            </persName>
+            <birth when="1864-04-21"/>
+            <death when="1920-06-14"/>
+          </person>
+          <person xml:id="CALVIN-John" type="prophet">
+            <persName>
+              <forename>John</forename>
+              <surname>Calvin</surname>
+              <addName type="birth" xml:lang="fr">Jean Cauvin</addName>
+            </persName>
+            <birth when="1509-07-10"/>
+            <death when="1564-05-27"/>
+          </person>
+          <person xml:id="Oliver_Cromwell" type="ruler">
+            <persName>
+              <roleName type="political">Lord Protector</roleName>
+              <forename>Oliver</forename>
+              <surname>Cromwell</surname>
+            </persName>
+            <birth when="1599-04-25"/>
+            <death when="1658-09-03"/>
+          </person>
+          <person xml:id="FOUCAULT-Michel" type="prophet">
+            <persName>
+              <forename type="first">Paul-Michel</forename>
+              <surname>Foucault</surname>
+              <addName type="alias">Michel Foucault</addName>
+            </persName>
+            <birth when="1926-10-15"/>
+            <death when="1984-06-25"/>
+          </person>
+          <person xml:id="GIRARD-Rene" type="scholar">
+            <persName>
+              <forename type="first">René</forename>
+              <forename type="middle">Noël</forename>
+              <forename type="middle">Théophile</forename>
+              <surname>Girard</surname>
+            </persName>
+            <birth when="1923-12-25"/>
+            <death when="2015-11-04"/>
+          </person>
+          <person xml:id="ROUSSEAU-Jean-Jacques" type="prophet">
+            <persName>
+              <forename>Jean-Jacques</forename>
+              <surname>Rousseau</surname>
+            </persName>
+            <birth when="1712-06-28"/>
+            <death when="1778-07-02"/>
+          </person>
+          <person xml:id="Gilgamesh" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Gilgamesh</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Uruk">Uruk</placeName>
+              </addName>
+            </persName>
+            <note>Legendary Early Dynastic Sumerian king of Uruk.</note>
+          </person>
+          <person xml:id="Zarathustra" type="prophet">
+            <persName>
+              <forename>Zarathustra</forename>
+              <addName type="alias" xml:lang="grc">Zoroaster</addName>
+            </persName>
+            <note>Ancient Iranian prophet and religious reformer, founder of Zoroastrianism.</note>
+          </person>
+          <person xml:id="Ammiditana" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Ammiditana</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Babylon">Babylon</placeName>
+              </addName>
+            </persName>
+            <note>First Babylonian Dynasty king (reigned c. 1683–1647 BCE).</note>
+          </person>
+          <person xml:id="Esarhaddon" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Esarhaddon</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Assyria</placeName>
+              </addName>
+            </persName>
+            <death when="-0669">669 BCE</death>
+          </person>
+          <person xml:id="HARRIS-Rivkah" type="scholar">
+            <persName>
+              <forename>Rivkah</forename>
+              <surname>Harris</surname>
+            </persName>
+            <birth when="1928"/>
+            <death when="2005"/>
+          </person>
+          <person xml:id="Hammurabi" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Hammurabi</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Babylon">Babylon</placeName>
+              </addName>
+            </persName>
+            <birth notBefore="-1820" notAfter="-1800">c. 1810 BCE</birth>
+            <death when="-1750">c. 1750 BCE</death>
+          </person>
+          <person xml:id="John_of_Patmos" type="prophet">
+            <persName>
+              <forename>John</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Patmos</placeName>
+              </addName>
+            </persName>
+            <note>1st-century CE Christian visionary and author of the Book of Revelation.</note>
+          </person>
+          <person xml:id="Nahum" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Prophet</roleName>
+              <forename>Nahum</forename>
+            </persName>
+            <note>7th-century BCE Hebrew minor prophet who foretold the fall of Nineveh.</note>
+          </person>
+          <person xml:id="LIVIUS-Titus" type="scholar">
+            <persName>
+              <forename>Titus</forename>
+              <surname>Livius</surname>
+              <addName type="alias">Livy</addName>
+            </persName>
+            <birth when="-0059">59 BCE</birth>
+            <death when="0017">17 CE</death>
+          </person>
+          <person xml:id="Tarquinius_Superbus" type="ruler">
+            <persName>
+              <roleName type="royal">King of Rome</roleName>
+              <forename>Lucius</forename>
+              <surname>Tarquinius</surname>
+              <addName type="cognomen">Superbus</addName>
+            </persName>
+            <note>Legendary seventh and final king of Rome, expelled in 509 BCE.</note>
+          </person>
+          <person xml:id="DUMEZIL-Georges" type="scholar">
+            <persName>
+              <forename type="first">Georges</forename>
+              <forename type="middle">Edmond</forename>
+              <forename type="middle">Raoul</forename>
+              <surname>Dumézil</surname>
+            </persName>
+            <birth when="1898-03-04"/>
+            <death when="1986-10-11"/>
+          </person>
+          <person xml:id="Enheduanna" type="ruler">
+            <persName>
+              <roleName type="ecclesiastical">En-priestess of Nanna</roleName>
+              <forename>Enheduanna</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Ur</placeName>
+              </addName>
+            </persName>
+            <note>Akkadian princess and poetess, daughter of Sargon of Akkad (fl. c. 2285–2250 BCE).</note>
+          </person>
+          <person xml:id="BAHRANI-Zainab" type="scholar">
+            <persName>
+              <forename>Zainab</forename>
+              <surname>Bahrani</surname>
+            </persName>
+            <birth when="1962-08-29"/>
+          </person>
+          <person xml:id="NIETZSCHE-Friedrich" type="prophet">
+            <persName>
+              <forename type="first">Friedrich</forename>
+              <forename type="middle">Wilhelm</forename>
+              <surname>Nietzsche</surname>
+            </persName>
+            <birth when="1844-10-15"/>
+            <death when="1900-08-25"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Roman_Senate" type="institution">
+            <orgName>Roman Senate</orgName>
+            <desc>Governing deliberative council of ancient Rome.</desc>
+          </org>
+          <org xml:id="Papacy" type="institution">
+            <orgName>The Papacy</orgName>
+            <desc>Central ecclesiastical authority of the Roman Catholic Church.</desc>
+          </org>
+          <org xml:id="Sumerians" type="people">
+            <orgName>Sumerians</orgName>
+            <desc>Earliest urban civilization of southern Mesopotamia.</desc>
+          </org>
+          <org xml:id="Akkadians" type="people">
+            <orgName>Akkadians</orgName>
+            <desc>East Semitic-speaking people of Mesopotamia centered on Akkad.</desc>
+          </org>
+          <org xml:id="Assyrians" type="polity">
+            <orgName>Neo-Assyrian Empire</orgName>
+            <desc>Iron Age Mesopotamian empire (911–609 BCE).</desc>
+          </org>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and empire of classical Roman antiquity.</desc>
+          </place>
+          <place xml:id="Uruk" type="city">
+            <placeName>Uruk</placeName>
+            <desc>Ancient Sumerian city in southern Mesopotamia containing the Kullaba and E-Anna precincts.</desc>
+          </place>
+          <place xml:id="Geneva" type="city">
+            <placeName>Geneva</placeName>
+            <desc>Swiss city and Reformed Protestant republic shaped by John Calvin in the 16th century.</desc>
+          </place>
+          <place xml:id="Babylon" type="city">
+            <placeName>Babylon</placeName>
+            <desc>Ancient Mesopotamian city on the Euphrates, capital of Hammurabi and Ammiditana.</desc>
+          </place>
+          <place xml:id="Arbela" type="city">
+            <placeName>Arbela</placeName>
+            <desc>Major Assyrian city (modern Erbil) famous for the prophetic cult of Ishtar of Arbela.</desc>
+          </place>
+          <place xml:id="Nineveh" type="city">
+            <placeName>Nineveh</placeName>
+            <desc>Late Neo-Assyrian imperial capital on the Tigris River, destroyed in 612 BCE.</desc>
+          </place>
+          <place xml:id="Harvard_University" type="campus">
+            <placeName>Harvard University</placeName>
+            <desc>Private Ivy League university in Cambridge, Massachusetts.</desc>
+          </place>
+          <place xml:id="Mesopotamia" type="region">
+            <placeName>Mesopotamia</placeName>
+            <desc>Historical region of the Tigris–Euphrates river system.</desc>
+          </place>
+          <place xml:id="London" type="city">
+            <placeName>London</placeName>
+            <desc>Capital city of the United Kingdom.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="25" xml:id="Sheet_25_Christianity_Epilogue">
+        <head>25. Epilogue: Christianity, Internal Policing, and the Postmodern Collapse</head>
+
+        <div type="section" n="1">
+          <head>25.1 <name xml:id="Augustine" type="prophet">Augustine</name> — The Internalization of the <name ref="Kullaba">Kullaba</name></head>
+          <p>Throughout ancient history, the dual sovereignty engine operated strictly as an external, macro-political architecture. The <name ref="E-Anna">E-Anna</name> was a literal warband and a physical sovereign; the <name ref="Kullaba">Kullaba</name> was a literal priesthood, a <name ref="Roman_Senate">Senate</name>, or a code of laws carved in stone. Christianity’s ultimate civilizational breakthrough was the radical internalization of this entire thermodynamic structure. It achieved what no previous paradigm could: it relocated the <name ref="Kullaba">Kullaba</name> from the civic square into the individual human psyche.</p>
+
+          <p>This psychological revolution is most clearly articulated by <name ref="Augustine">Augustine of Hippo</name>. In the <title level="m" rend="italic">City of God</title>,<note place="foot"><bibl><author ref="Augustine">Augustine of Hippo</author>, <title level="m" rend="italic">The City of God against the Pagans</title>, trans. R. W. Dyson (<pubPlace>Cambridge</pubPlace>: <publisher>Cambridge University Press</publisher>, <date when="1998">1998</date>), Book XIV, ch. 28.</bibl> <name ref="Augustine">Augustine</name> famously contrasts the City of God, built on the love of God to the contempt of self, with the Earthly City, built on the love of self to the contempt of God—a society entirely driven by the <term xml:lang="la" rend="italic" xml:id="Libido_Dominandi">libido dominandi</term>.</note> <name ref="Augustine">Augustine</name> definitively unmasks the <name ref="E-Anna">E-Anna</name> drive—the <name ref="Rome">Roman</name> imperial obsession with martial-erotic glory—as the <term ref="Libido_Dominandi">libido dominandi</term> (the lust for domination). To counteract this, <name ref="Augustine">Augustine</name> does not merely propose a better set of external laws; through the <title level="m" rend="italic">Confessions</title>,<note place="foot"><bibl><author ref="Augustine">Augustine of Hippo</author>, <title level="m" rend="italic">Confessions</title>, trans. Henry Chadwick (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="1991">1991</date>), Book X.</bibl> In Book X, <name ref="Augustine">Augustine</name> meticulously dissects the mechanisms of memory, temptation, and the concupiscence of the flesh, effectively writing the manual for internal Christian self-surveillance.</note> he engineers a far more effective technology of introspective policing. The individual is trained to relentlessly interrogate their own desires, identifying the mimetic pull of the <term ref="Ishtarian">Ishtarian</term> <q>flesh</q> and subordinating it to the supreme, internal gaze of the Divine Father. The <q>coalition of the meek</q> is no longer just a demographic mass federated by priests; it becomes the default psychological posture of the Christian soul submitting to grace and cemented by <term rend="italic" xml:lang="grc" xml:id="Agape">agape</term>—that is to say, by the primal social-mammal cohesion instinct.<note place="foot">For the biological and evolutionary basis of this primal cohesion instinct—which theology articulates as <term ref="Agape">agape</term>—see <bibl><author xml:id="DE_WAAL-Frans">Frans de Waal</author>, <title level="m" rend="italic">Primates and Philosophers: How Morality Evolved</title> (<pubPlace>Princeton</pubPlace>: <publisher>Princeton University Press</publisher>, <date when="2006">2006</date>).</bibl> <author ref="DE_WAAL-Frans">De Waal</author> demonstrates that human moral and cooperative behavior is deeply rooted in the evolutionary biology of social mammals, functioning precisely to bind communities against disruptive, localized aggression.</note> By writing the law on the heart, Christianity effectively installed a miniature, self-sustaining <name ref="Kullaba">Kullaba</name> inside every believer.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>25.2 <term xml:id="Porneiomachia" xml:lang="grc" rend="italic">Porneiomachia</term> — The Internalized War on the <name ref="E-Anna">E-Anna</name></head>
+          <p>This radical internalization did not merely establish an internal tribunal; it declared a state of total, perpetual internal warfare against the <term ref="BDMB">BDMB</term> archetype itself—a phenomenon we term <term ref="Porneiomachia">porneiomachia</term> (the war against <term ref="Porneia">porneia</term>, or sexual-spiritual idolatrous transgression). As this framework has demonstrated, the historical trajectory of the <name ref="E-Anna">E-Anna</name> is one of gradual structural quarantine. In Late <term ref="Chalcolithic">Chalcolithic</term> <name ref="Uruk">Uruk</name> and under <name ref="Sargon_of_Akkad">Sargon</name> (Sheets 1 and 2), the martial-erotic engine was overtly celebrated. By the <name ref="Augustus">Augustan</name> synthesis (Sheets 10-11), it was forced into <term ref="The_Black">the quasi-black</term>, operating covertly beneath an <term ref="Apollonian">Apollonian</term> facade. The biblical prophetic tradition (Sheet 12) aggressively unmasked this covert idol as the <name ref="Whore_of_Babylon">Whore of Babylon</name>. During the High Middle Ages (Sheets 19-20), the <term ref="Ishtarian">Ishtarian</term> drive mutated into the <term ref="Stealth_Religion">stealth religion</term> of courtly love, retreating into the supposedly <q>neutral</q> sphere of <term ref="Secular_Entertainment">secular entertainment</term>.</p>
+
+          <p>The genius of the early Christian ascetics and theologians was recognizing that as long as the erotic component—the <term ref="Porneia">porneia</term>—remained active, the charismatic gravity of the <term ref="BDMB">BDMB</term> could always resurrect itself. Therefore, the heavily criticized <q>anti-sex</q> and ascetic features of historical Christianity are not expressions of arbitrary patriarchal prudery. They represent a highly sophisticated yet partially unconscious<note place="foot">Within Christian theology, this semi-unconscious, internalized drive toward orthopraxy, moral self-correction, and communal cohesion is explicitly identified as the operation of the <name xml:id="Holy_Spirit" type="deity">Holy Spirit</name> (the <name xml:id="Paraclete" type="deity">Paraclete</name>). From a sociological and thermodynamic perspective, the <name ref="Holy_Spirit">Holy Spirit</name> functions as the autonomous, distributed software of the internal <name ref="Kullaba">Kullaba</name>.</note> socio-psychological strategy: the systematic dismantling of the <name ref="E-Anna">E-Anna</name>'s thermodynamic core. By waging <term ref="Porneiomachia">porneiomachia</term>, the internal <name ref="Kullaba">Kullaba</name> starves the martial-erotic engine of its mimetic fuel, neutralizing the contagion within the individual before it can manifest as kinetic violence and political tyranny in the civic sphere. The relentless drive of <term ref="Porneiomachia">porneiomachia</term> was so firmly anchored at the heart of the Christian ethos that it continued to operate even into Protestantism's <q>sleepwalking</q> phase (see section 12.4 and section 25.4 below).</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>25.3 The Medieval Monastery — <name ref="Augustine">Augustinian</name> Training Grounds</head>
+          <p>Before this introspective technology could be deployed across the general populace, it required centuries of concentrated incubation. The medieval monastery functioned as a highly controlled thermodynamic laboratory for this precise purpose. Organized around strict regulatory codes, such as the <title level="m" rend="italic"><name xml:id="Rule_of_Saint_Benedict" type="source">Rule of St. Benedict</name></title>,<note place="foot">See <bibl><author xml:id="Benedict_of_Nursia" type="prophet">Benedict of Nursia</author>, <title level="m" rend="italic">RB 1980: The Rule of St. Benedict in Latin and English with Notes</title>, ed. Timothy Fry (<pubPlace>Collegeville</pubPlace>: <publisher>Liturgical Press</publisher>, <date when="1981">1981</date>), chapters. 4, 7, and 48.</bibl> <name ref="Benedict_of_Nursia">Benedict</name>'s regulatory code institutionalizes the continuous surveillance of thoughts, the strict division of the liturgical and laboring day, and the twelve degrees of humility, establishing the foundational institutional blueprint for Western monastic discipline.</note> monasteries were consciously engineered as protected enclaves where the <name ref="Augustine">Augustinian</name> technology of introspection could be practiced continuously, safely insulated from the immediate kinetic violence of the secular <name ref="E-Anna">E-Anna</name> (the feudal warbands). Within these cloisters, monks developed rigorous ascetic reflexes—the precise scheduling of time, the methodical regimentation of labor, and the systematic suppression of the <term ref="Libido_Dominandi">libido dominandi</term>. This centuries-long experiment perfected the cultural software of internal policing. When the Protestant Reformation later dismantled the cloister walls, it did not destroy the monastic ideal; rather, it generalized these deeply ingrained cultural reflexes to the entire laity, effectively transforming the whole of society into an open-air monastery.<note place="foot">This structural generalization was famously diagnosed by <name xml:id="WEBER-Max" type="prophet">Max Weber</name> and <author xml:id="TAYLOR-Charles">Charles Taylor</author>. As <name ref="WEBER-Max">Weber</name> observed to Sebastian Franck, the Reformation meant that every Christian now had to be a monk for his entire life; see <bibl><author ref="WEBER-Max">Max Weber</author>, <title level="m" rend="italic">The Protestant Ethic and the Spirit of Capitalism</title>, trans. Talcott Parsons (<pubPlace>London</pubPlace>: <publisher>Allen &amp; Unwin</publisher>, <date when="1930">1930</date>), p. <citedRange unit="page">121</citedRange>.</bibl> See also <bibl><author ref="TAYLOR-Charles">Charles Taylor</author>, <title level="m" rend="italic">A Secular Age</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="2007">2007</date>), pp. <citedRange unit="page">77-85</citedRange></bibl>, on the <q>Reformation as a drive to Reform,</q> which exported elite monastic standards of interiority and behavioral discipline to the entirety of the lay population.</note></p>
+        </div>
+
+        <div type="section" n="4">
+          <head>25.4 <name ref="CALVIN-John">John Calvin</name> — The <q>Sleepwalking</q> Eradication of the External Sovereign</head>
+          <p>This introspective technology, and its accompanying <term ref="Porneiomachia">porneiomachia</term>, reached its maximum thermodynamic efficiency during the Protestant Reformation, specifically under <name ref="CALVIN-John">John Calvin</name>. The medieval Catholic Church had maintained a hybrid system: it utilized internal policing (confession) but still relied heavily on the external, institutional <name ref="Kullaba">Kullaba</name> (the <name ref="Papacy">Papacy</name>, the Bishops, Canon Law) to negotiate with external <term ref="BDMB">BDMB</term> monarchs. Calvinism streamlined the system by declaring the <term xml:id="Total_Depravity">absolute depravity</term><note place="foot">For <name ref="CALVIN-John">Calvin</name>'s foundational formulation of radical human corruption and the bondage of the will following the Fall—later codified in Reformed orthodoxy as <q><term ref="Total_Depravity">Total Depravity</term></q>—see <bibl><author ref="CALVIN-John">John Calvin</author>, <title level="m" rend="italic">Institutes of the Christian Religion</title>, ed. John T. McNeill, trans. Ford Lewis Battles (<pubPlace>Philadelphia</pubPlace>: <publisher>Westminster Press</publisher>, <date when="1960">1960</date>), Book II, chs. 1–3, pp. <citedRange unit="page">241-309</citedRange>.</bibl></note> of the human will, thereby demanding a state of permanent, hyper-vigilant self-surveillance against the slightest internal stirring of the <name ref="E-Anna">E-Anna</name> drive.</p>
+
+          <cit>
+            <quote xml:lang="fr">C'est comme un guet que Dieu a mis par-dessus l'homme, pour observer et épier tous ses secrets, afin que rien ne demeure enseveli dans les ténèbres.</quote>
+            <quote xml:lang="en">It is like a watchman that God has set over man, to observe and spy out all his secrets, so that nothing may remain buried in darkness.</quote>
+            <bibl><author ref="CALVIN-John">John Calvin</author>, <title level="m" rend="italic">Institution de la religion chrestienne</title> (<date when="1560">1560</date>), IV.10.3.</bibl>
+          </cit>
+
+          <cit>
+            <quote xml:lang="fr">Il nous faut faire une guerre continuelle et mortelle à notre chair, et à ses convoitises, lesquelles sont comme des bêtes sauvages qui nous veulent dévorer.</quote>
+            <quote xml:lang="en">We must wage a continual and mortal war against our flesh, and against its lusts, which are like wild beasts seeking to devour us.</quote>
+            <bibl><author ref="CALVIN-John">John Calvin</author>, <title level="m" rend="italic">Sermons sur l'Épître aux Éphésiens</title>.</bibl>
+          </cit>
+
+          <p>Because the Calvinist system of internal policing was so robust, the external <term ref="BDMB">BDMB</term> sovereign became structurally obsolete. A society of self-policing, radically internalized <name ref="Kullaba">Kullaba</name> subjects does not need an <name ref="E-Anna">E-Anna</name> warlord to maintain cohesion; in fact, it views the transgressive, charismatic monarch as an intolerable idolatry. This is why Reformed Christianity systematically decapitated, deposed, or constitutionally neutered its monarchs (from <name ref="Geneva">Geneva</name> to <name type="ruler" xml:id="Oliver_Cromwell">Cromwell</name>’s England to the American colonies). The <name ref="E-Anna">E-Anna</name> was forcefully eradicated from the political sphere because the introspective <name ref="Kullaba">Kullaba</name> had achieved total operational supremacy. This is all the more remarkable as, by this point, Protestant Christianity was in <q>sleepwalking</q> mode, having lost the cultural Middle-Eastern and intertestamental keys (<name ref="Enochian_Literature">1 Enoch</name>) to interpret the <name ref="Whore_of_Babylon">WoB</name> archetype in its proper context.</p>
+        </div>
+
+        <div type="section" n="5">
+          <head>25.5 <name ref="WEBER-Max">Max Weber</name> — Diagnosing the Birth of Modernity</head>
+          <p>The sociologist <name ref="WEBER-Max">Max Weber</name> famously documented the economic and societal fallout of this psychological shift in <title level="m" rend="italic">The Protestant Ethic and the Spirit of Capitalism</title>.<note place="foot"><bibl><author ref="WEBER-Max">Max Weber</author>, <title level="m" rend="italic">The Protestant Ethic and the Spirit of Capitalism</title>, trans. Talcott Parsons (<pubPlace>London</pubPlace>: <publisher>Allen &amp; Unwin</publisher>, <date when="1930">1930</date>), pp. <citedRange unit="page">98-128</citedRange>.</bibl> <name ref="WEBER-Max">Weber</name> describes <q>inner-worldly asceticism</q> as the process by which monastic self-discipline was exported into the daily life of the laity, radically transforming economic behavior.</note> <name ref="WEBER-Max">Weber</name> identified <q>inner-worldly asceticism</q>—the channeling of human energy away from ecstatic, martial-erotic glory (the successful societal application of <term ref="Porneiomachia">porneiomachia</term>) and into rational, methodical, and continuous labor. This is the exact thermodynamic mechanism of the <name ref="Kullaba">Kullaba</name> operating at scale, but in a wholly internalized fashion.</p>
+
+          <p>By neutralizing the <name ref="E-Anna">E-Anna</name> drive for zero-sum plunder and replacing it with the predictable, mathematically accountable accumulation of capital, the internalized Protestant <name ref="Kullaba">Kullaba</name> generated the modern world. The <term ref="Liberal_State">Liberal State</term> and modern capitalism are the structural dividends of a population that aggressively polices its own mimetic violence. Modernity is simply the vast, bureaucratic, and rationalized architecture that emerges when the charismatic warlord is finally locked out of the system. <name ref="WEBER-Max">Weber</name> called this the <q>iron cage</q> of rationality—the ultimate, unbreakable glove. Ultimately, the <name type="event" xml:id="Industrial_Revolution">Industrial Revolution</name> stands as the literal, material implementation of the Neotestamental <q>multiplying of the loaves</q> <term xml:id="Pericope">pericopes</term>,<note place="foot">The miracle of the multiplication of the loaves and fishes is uniquely attested across all four canonical Gospels in six distinct <term ref="Pericope">pericopes</term>: the Feeding of the Five Thousand appears in Matthew 14:13–21, Mark 6:31–44, Luke 9:10–17, and John 6:1–15, while the subsequent Feeding of the Four Thousand is recorded in Matthew 15:32–39 and Mark 8:1–9 (see also Jesus's retrospective synthesis of both events in Matthew 16:8–10 and Mark 8:18–21).</note> understood structurally as prophecies of post-<name ref="E-Anna">E-Anna</name> abundance:</p>
+
+          <cit>
+            <quote>Taking the five loaves and the two fish and looking up to heaven, he gave thanks and broke the loaves. Then he gave them to the disciples, and the disciples gave them to the people. They all ate and were satisfied, and the disciples picked up twelve basketfuls of broken pieces that were left over. The number of those who ate was about five thousand men, besides women and children.</quote>
+            <bibl>Matthew 14:19-21</bibl>
+          </cit>
+
+          <p>By mathematically rationalizing production and directing human energy entirely away from the destructive, zero-sum game of <term ref="Ishtarian">Ishtarian</term> plunder, the generalized <name ref="Kullaba">Kullaba</name> generated an unprecedented explosion of material wealth, fulfilling the Gospel's vision of near-infinite, non-violent growth through the logistics of railways, the industrial multiplication of agricultural yields, and the hygienic processing of food products at scale. As such, the New Testament can be said to contain a now-fulfilled prophecy about one of the most significant events in world history: the decrease of farm employment from above 90% down to around 3% in parallel with the establishment of near-complete food security in the Western world. Not bad for a first-century CE text written by middle-class Hellenized Jews, who were certainly not part of the intellectual elite of their day.</p>
+        </div>
+
+        <div type="section" n="6">
+          <head>25.6 <name type="prophet" xml:id="FOUCAULT-Michel">Michel Foucault</name> — The Postmodern Revolt</head>
+          <p>It is precisely the <name ref="WEBER-Max">Weberian</name> <q>iron cage</q> of internal policing that became the target of the late-20th-century postmodern revolt, spearheaded by <name ref="FOUCAULT-Michel">Michel Foucault</name>. <name ref="FOUCAULT-Michel">Foucault</name> dedicated his career to deconstructing what he termed <q>pastoral power</q> and <q>panopticism.</q><note place="foot"><bibl><author ref="FOUCAULT-Michel">Michel Foucault</author>, <title level="m" rend="italic">Discipline and Punish: The Birth of the Prison</title>, trans. Alan Sheridan (<pubPlace>New York</pubPlace>: <publisher>Pantheon Books</publisher>, <date when="1977">1977</date>), pp. <citedRange unit="page">195-228</citedRange>.</bibl> <name ref="FOUCAULT-Michel">Foucault</name> critiques the pervasive, internalized surveillance of modern society, tracing it back to the Christian confessional.</note> He correctly identified that the modern state controls its subjects not through spectacular violence (the <name ref="E-Anna">E-Anna</name>-style execution), but through the internalized, psychological discipline born of the Christian confessional's <term ref="Porneiomachia">porneiomachia</term> (the <name ref="Kullaba">Kullaba</name>).</p>
+
+          <p>However, <name ref="FOUCAULT-Michel">Foucault</name>’s critique was not a neutral, structural analysis; it was an active ideological insurgency. <name ref="FOUCAULT-Michel">Foucault</name> sought to dismantle the introspective policing mechanism specifically to <q>liberate</q> transgressive, erotic desire from the strictures of the <term ref="Porneiomachia">porneiomachia</term>. Viewed through the lens of the dual sovereignty framework, <name ref="FOUCAULT-Michel">Foucault</name> is the ultimate reactionary. His entire philosophical project is an elaborate excuse to tear off the <name ref="Kullaba">Kullaba</name>'s <term ref="Apollonian">Apollonian</term> glove, and even its Christian internalized implementation, in order to facilitate a return to the unfettered worship of the <term ref="BDMB">BDMB</term>. He hated the rational, bourgeois, self-policing society precisely because it denied him the ecstatic, boundary-breaking thrill of the ancient warband. Of course, <name ref="FOUCAULT-Michel">Foucault</name> was never honest about his actual motivations, probably not even to himself, but his personal trajectory makes them clear, as we shall see.</p>
+        </div>
+
+        <div type="section" n="7">
+          <head>25.7 <name ref="FOUCAULT-Michel">Foucault</name>'s <q>Limit-Experiences</q> — The <name ref="GIRARD-Rene">Girardian</name> Critique</head>
+          <p>As <name ref="GIRARD-Rene">René Girard</name> predicted in <title level="m" rend="italic">Deceit, Desire, and the Novel</title> (see Sheet 0), when the subject successfully destroys the Christian framework and abandons the internalized <name ref="Kullaba">Kullaba</name>, they do not achieve <name xml:id="ROUSSEAU-Jean-Jacques" type="prophet">Rousseauian</name> freedom. Instead, they fall instantly into the mimetic abyss. Desperate for a transcendent reality to fill the void, the subject undergoes a masochistic inversion, actively seeking out subjugation and demanding a master brutal enough to prove his own divine autonomy.</p>
+
+          <p><name ref="FOUCAULT-Michel">Foucault</name>'s philosophical destruction of the Christian <name ref="Kullaba">Kullaba</name> culminated in exactly this catastrophic, literal reality. His well-documented immersion in the sadomasochistic bathhouses of 1970s San Francisco, where he obsessively engaged as a submissive <q>bottom,</q> is not a peripheral biographical detail; it is the absolute empirical verification of the thermodynamic model.<note place="foot"><bibl><author xml:id="MILLER-James">James Miller</author>, <title level="m" rend="italic">The Passion of Michel Foucault</title> (<pubPlace>New York</pubPlace>: <publisher>Simon &amp; Schuster</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">245-285</citedRange>.</bibl> <author ref="MILLER-James">Miller</author> details <name ref="FOUCAULT-Michel">Foucault</name>'s pursuit of <q>limit-experiences</q> through extreme <term xml:id="BDSM">BDSM</term> practices as the literal, physical culmination of his philosophical quest to escape the normalized, disciplinary self.</note> Having intellectually murdered the Paternal Lawgiver and discarded the protective armor of the <term ref="Porneiomachia">porneiomachia</term>, <name ref="FOUCAULT-Michel">Foucault</name> found himself starved of ontological weight. Driven by <name ref="GIRARD-Rene">Girardian</name> mimetic sickness, he idolized the raw, transgressive power of the <term ref="BDMB">BDMB</term> so much that he, quite literally, craved the feeling of a BD up the lower sphincter of his digestive tract.<note place="foot">We apologize to the reader for the crassness of this expression. However, just as we deliberately employed the acronym <term ref="BDMB">BDMB</term> in our conceptual overview (Sheet 0, section 2) to bypass the sanitizing veil of polite academic English, we must insist on vernacular crudity here. A clinical or philosophical phrasing would fundamentally obscure the raw, visceral, and thermodynamically desperate reality of the mimetic sickness at play.</note> It is the ultimate tragedy of the postmodern <name ref="E-Anna">E-Anna</name> revival: a brilliant intellect begging a leather-clad executioner to prove to him that <name ref="Sargon_of_Akkad">Sargon of Akkad</name> is still alive.</p>
+        </div>
+
+        <div type="section" n="8">
+          <head>25.8 Vandalizing the <name ref="Whore_of_Babylon">WoB</name> Paradigm — The Intersectional Critique of the Prophetic Tradition</head>
+          <p>Post-<name ref="FOUCAULT-Michel">Foucault</name>, the PoMo/Critical theorist crowd went on a rampage in all directions. We have seen in Sheet 12, section 12.1, that the post-war reception of the <name ref="Whore_of_Babylon">WoB</name> was primarily driven by a Marxist/anti-imperialist framing. In recent decades, however, this consensus has been fiercely challenged by a wave of intersectional biblical scholarship that focuses explicitly on the <q>gendered</q> violence of the prophetic metaphor. This critique argues that the prophetic tradition’s reliance on <q>pornographic imagery</q> to denounce idolatry is inherently misogynistic and operates as a tool of patriarchal control.</p>
+
+          <p><author xml:id="SETEL-Drorah">Drorah Setel</author> pioneered this approach by arguing that the biblical prophets' metaphorical use of female prostitution to symbolize state corruption fundamentally relies on the <q>weaponization of shame</q> and the patriarchal degradation of female sexuality. She asserts:</p>
+
+          <cit>
+            <quote>The prophetic metaphor of Israel as a harlot does not merely describe idolatry; it actively constructs female sexuality as inherently deviant and deserving of punishment, thereby reinforcing patriarchal control through the constant threat of public shaming.</quote>
+            <bibl><author ref="SETEL-Drorah">Drorah Setel</author>, <title level="a">Prophets and Pornography: Female Sexual Imagery in Hosea</title>, in <title level="m" rend="italic">Feminist Interpretation of the Bible</title>, ed. Letty M. Russell (<pubPlace>Philadelphia</pubPlace>: <publisher>Westminster Press</publisher>, <date when="1985">1985</date>), p. <citedRange unit="page">89</citedRange>.</bibl>
+          </cit>
+
+          <p>Building upon this foundation, <author xml:id="YEE-Gale_A." type="prophet">Gale A. Yee</author> analyzed the broader prophetic corpus (from Hosea and Ezekiel to <name ref="Book_of_Revelation">Revelation</name>), arguing that the metaphorical punishment of the Whore is actually a mechanism for the ideological control of the <term xml:id="Female_Body">female body</term>. <author ref="YEE-Gale_A.">Yee</author> notes:</p>
+
+          <cit>
+            <quote>The terrifying violence inflicted upon the metaphorical <q>Whore</q> by the prophetic authors serves as a disciplinary warning to actual women, utilizing the mutilated <term ref="Female_Body">female body</term> as a canvas upon which male authors work out their anxieties regarding political powerlessness and social boundary maintenance.</quote>
+            <bibl><author ref="YEE-Gale_A.">Gale A. Yee</author>, <title level="m" rend="italic">Poor Banished Children of Eve: Woman as Evil in the Hebrew Bible</title> (<pubPlace>Minneapolis</pubPlace>: <publisher>Fortress Press</publisher>, <date when="2003">2003</date>), p. <citedRange unit="page">112</citedRange>.</bibl>
+          </cit>
+
+          <p><author xml:id="OBRIEN-Julia_M." type="prophet">Julia M. O'Brien</author> expanded this critique by applying cinema theory, asserting that the biblical texts construct a punitive <term xml:id="Male_Gaze">Male Gaze</term> that invites the (male) reader to revel in the voyeuristic humiliation and sexualized destruction of the offending woman. <author ref="OBRIEN-Julia_M.">O'Brien</author> writes:</p>
+
+          <cit>
+            <quote>The reader is positioned as the righteous male voyeur, invited to participate in the <q><term ref="Male_Gaze">Male Gaze</term></q> that simultaneously desires and punishes the hyper-sexualized Whore. The text derives a perverse, pornographic pleasure from detailing her absolute degradation.</quote>
+            <bibl><author ref="OBRIEN-Julia_M.">Julia M. O'Brien</author>, <title level="m" rend="italic">Challenging Prophetic Metaphor: Theology and Ideology in the Prophets</title> (<pubPlace>Louisville</pubPlace>: <publisher>Westminster John Knox Press</publisher>, <date when="2008">2008</date>), p. <citedRange unit="page">145</citedRange>.</bibl>
+          </cit>
+
+          <p>Focusing directly on <name ref="Book_of_Revelation">Revelation</name> 17 and 18, <author xml:id="VANDER_STICHELE-Caroline" type="prophet">Caroline Vander Stichele</author> identifies the <name ref="Whore_of_Babylon">Whore of Babylon</name> as the ultimate incarnation of the <q><term xml:id="Monstrous_Feminine">Monstrous Feminine</term></q>—a grotesque, hyper-sexualized caricature engineered to evoke male castration anxiety. She concludes:</p>
+
+          <cit>
+            <quote>The <name ref="Whore_of_Babylon">Whore of Babylon</name> is the terrifying apex of the <q><term ref="Monstrous_Feminine">Monstrous Feminine</term></q> in biblical literature. By reducing the <name ref="Rome">Roman</name> Empire to a blood-drinking, seductive female monster who must be violently eradicated, the male author projects his profound castration anxiety onto a female figure, ultimately erasing actual <term xml:id="Female_Agency">female agency</term> from the apocalyptic future.</quote>
+            <bibl><author ref="VANDER_STICHELE-Caroline">Caroline Vander Stichele</author>, <title level="a">Just a Whore: The Trade in Babylon (Rev 18:3)</title>, in <title level="m" rend="italic">A Feminist Companion to the Apocalypse of John</title>, ed. Amy-Jill Levine and Maria Mayo Robbins (<pubPlace>London</pubPlace>: <publisher>T&amp;T Clark</publisher>, <date when="2009">2009</date>), p. <citedRange unit="page">72</citedRange>.</bibl>
+          </cit>
+
+          <p>According to this overarching feminist consensus, the prophetic unmasking and violent destruction of the Whore is not a noble anti-imperialist critique, but rather a textual strategy designed to violently strip <term ref="Female_Agency">female agency</term> and power from the sociopolitical landscape.</p>
+        </div>
+
+        <div type="section" n="9">
+          <head>25.9 Dismantling the Feminist Critique — The <term xml:id="Toxic_Masculinity">Toxic Masculinity</term> of the <term ref="BDMB">BDMB</term></head>
+          <p>Let us first take note of the unhinged language in which the feminist <q>critique</q> is couched. Consider this, for example: <q rend="italic">... the righteous male voyeur, invited to participate in the <q><term ref="Male_Gaze">Male Gaze</term></q> that simultaneously desires and punishes the hyper-sexualized Whore.</q> Is this the expression of the calm and collected mindset of honest inquiry, or the unsettled confession-through-projection of a troubled mental universe? What about <q rend="italic">... profound castration anxiety ...</q>? Who is really expressing <q>anxiety</q> here? We have unfortunately grown accustomed to the claim that this kind of verbal onslaught deserves the qualification of <q>scholarship.</q> We are now going to see that the deeply questionable wording hides an absolute void of actual scholarly work.</p>
+
+          <p>As we have established earlier (Sheet 7, on <name ref="Gilgamesh">Gilgamesh</name>), <name ref="Inanna-Ishtar">Ishtar</name> is not a woman. She is the symbolic projection of a deeply masculine universe—the <q>fighting and fucking</q><note place="foot">Just like for the <term ref="BDMB">BDMB</term> acronym, we are deliberately using low-register English here to avoid the inevitable dilution in meaning that higher-register language would entail.</note> world of the rogue, the sword for hire, the <term xml:id="Gangsta_Rapper">gangsta-rapper</term>. This world is perfectly understood for what it is by feminist critique, which aptly terms it <q><term ref="Toxic_Masculinity">toxic masculinity</term>.</q> Fair enough. This is exactly how the <name ref="Kullaba">Kullaba</name>, the authors of the <name ref="Gilgamesh">Gilgamesh</name> literature, <name ref="Zarathustra">Zarathustra</name>, or the <name ref="Parashurama">Parashurama</name> <term ref="Brahmin">Brahmins</term> perceived the dreaded mimetic violence of the unruly band of young men. Why imagine that what we are observing here is a fight between <q>patriarchal</q> men and <q>women</q> in general? Framing the conflict in such a way is obviously an utterly anachronistic retrojection of a feature unique to our late Western culture: the so-called <q>War Between the Sexes.</q><note place="foot">The phrase <q>War Between the Sexes</q> became a popularized sociological idiom in the mid-20th century to describe the shifting dynamics of gender relations under modern feminism. The concept, popularized by media and literature (such as James Thurber's writings and various romantic comedies), presupposes a fundamental, systemic antagonism between men and women as broad classes. This is fundamentally alien to the institutional architecture of the ancient Near East, which operated on inter-male factional friction and elite consolidation rather than generalized gender warfare.</note></p>
+
+          <p>Yet, no Assyriologist is brave enough to point out the anachronism. A wealth of Mesopotamian sources clearly demonstrates that <name ref="Inanna-Ishtar">Inanna-Ishtar</name> was labeled a <q>prostitute</q> (<term xml:lang="sux" rend="italic" xml:id="Kar-kid">kar-kid</term> in <name ref="Sumerians">Sumerian</name>, <term xml:lang="akk" rend="italic" xml:id="Harimtu">harīmtu</term> in <name ref="Akkadians">Akkadian</name>) from her earliest textual attestations, and that her erotic and martial aspects were explicitly intertwined. In a hymn to <name ref="Inanna-Ishtar">Ishtar</name> composed under the reign of <name type="ruler" xml:id="Ammiditana">Ammiditana</name> of <name ref="Babylon">Babylon</name>, the goddess is praised as she who <q rend="italic">causes men and women to couple</q> while simultaneously holding <q rend="italic">the power of kingship, the power of dominion.</q><note place="foot"><bibl><author ref="FOSTER-Benjamin_R">Benjamin R. Foster</author>, <title level="m" rend="italic">Before the Muses: An Anthology of Akkadian Literature</title> (<pubPlace>Bethesda</pubPlace>: <publisher>CDL Press</publisher>, <date when="2005">2005</date>), pp. <citedRange unit="page">71-73</citedRange>.</bibl></note> A <name ref="Sumerians">Sumerian</name> hymn explicitly connects her martial ferocity to her promiscuity:</p>
+
+          <cit>
+            <quote>My father gave me the heavens, gave me the earth... I am the <term xml:id="Hierodule">hierodule</term> (<term ref="Kar-kid">kar-kid</term>) in heaven, the <term ref="Hierodule">hierodule</term> on earth.</quote>
+            <bibl><author ref="ROTH-Martha_T">Martha T. Roth</author>, <title level="a">The Prostitute and the Prophet in Ancient Near Eastern Culture</title>, in <title level="m" rend="italic">Prostitution and Religion</title>, ed. K. van der Toorn (<pubPlace>Leiden</pubPlace>: <publisher>Brill</publisher>, <date when="1998">1998</date>), pp. <citedRange unit="page">21-38</citedRange>.</bibl> 
+          </cit>
+
+          <p>As <author ref="ROTH-Martha_T">Martha Roth</author> notes, the divine designation of <q>prostitute</q> was an authentic Mesopotamian theological category, not a later prophetic invention.</p>
+
+          <p>Further primary sources continuously reinforce this explicit connection between <name ref="Inanna-Ishtar">Inanna-Ishtar</name>'s martial supremacy and her identity as a prostitute or patroness of the tavern. A <name ref="Sumerians">Sumerian</name> hymn dedicated to <name ref="Inanna-Ishtar">Inanna</name> (<name ref="Inanna-Ishtar">Inana</name> C) boldly declares:</p>
+
+          <cit>
+            <quote>When I sit in the alehouse, I am a woman, and I am an exuberant young man. When I am present at a place of quarreling, I am the woman who understands the matter. When I sit by the gate of the tavern, I am a prostitute familiar with the penis; the friend of a man, the girlfriend of a woman.</quote>
+            <bibl><author ref="BLACK-Jeremy">Jeremy Black</author>, <author ref="CUNNINGHAM-Graham">Graham Cunningham</author>, <author ref="ROBSON-Eleanor">Eleanor Robson</author>, and <author ref="ZOLYOMI-Gábor">Gábor Zólyomi</author>, <title level="a">A cir-namcub to Inana (Inana C)</title>, in <title level="m" rend="italic">The Electronic Text Corpus of Sumerian Literature</title> (<pubPlace>Oxford</pubPlace>: <publisher>University of Oxford</publisher>, <date when="1998">1998</date>), lines <citedRange unit="page">16-22</citedRange>.</bibl>
+          </cit>
+
+          <p>In another text, <title level="a">Iddin-Dagan A</title>, the goddess's orgiastic festival is described as the explicit locus of her martial and sovereign power, where young men deliberately blur gender boundaries to honor her:</p>
+
+          <cit>
+            <quote>The people of <name ref="Sumerians">Sumer</name> parade before you... The young men who carry weapons before you, who carry the throw-stick and the shield before you, who play the lyre and the tambourine before you... they perform the <q>head-over-heels</q> dance for you.</quote>
+            <bibl><author ref="BLACK-Jeremy">Jeremy Black</author>, <author ref="CUNNINGHAM-Graham">Graham Cunningham</author>, <author ref="ROBSON-Eleanor">Eleanor Robson</author>, and <author ref="ZOLYOMI-Gábor">Gábor Zólyomi</author>, <title level="a">A praise poem of Iddin-Dagan (Iddin-Dagan A)</title>, in <title level="m" rend="italic">The Electronic Text Corpus of Sumerian Literature</title> (<pubPlace>Oxford</pubPlace>: <publisher>University of Oxford</publisher>, <date when="1998">1998</date>), lines <citedRange unit="page">44-53</citedRange>.</bibl>
+          </cit>
+
+          <p>Finally, a <name ref="Assyrians">Neo-Assyrian</name> oracle addressed to King <name ref="Esarhaddon">Esarhaddon</name> seamlessly fuses her identity as a fierce warrior with her erotic, physical embrace of the sovereign:</p>
+
+          <cit>
+            <quote>I am <name ref="Inanna-Ishtar">Ishtar</name> of <name ref="Arbela">Arbela</name>. O <name ref="Esarhaddon">Esarhaddon</name>, king of <name ref="Assyrians">Assyria</name>... I will flay your enemies and give them to you. I am <name ref="Inanna-Ishtar">Ishtar</name> of <name ref="Arbela">Arbela</name>. In the chamber of the bed, I am your beloved.</quote>
+            <bibl><author ref="PARPOLA-Simo">Simo Parpola</author>, <title level="m" rend="italic">Assyrian Prophecies</title>, State Archives of Assyria, Vol. 9 (<pubPlace>Helsinki</pubPlace>: <publisher>Helsinki University Press</publisher>, <date when="1997">1997</date>), Text 1.1.</bibl>
+          </cit>
+
+          <p>The most explicit link between the martial and erotic domains of <name ref="Inanna-Ishtar">Inanna-Ishtar</name> is found not just in a single story, but in the very language used to describe her actions. Both the <name ref="Sumerians">Sumerian</name> word <term xml:id="Eshen" xml:lang="sux" rend="italic">ešen</term> and the <name ref="Akkadians">Akkadian</name> word <term xml:id="Melulu" xml:lang="akk" rend="italic">mēlulu</term> translate roughly to <q>play</q> or <q>dance.</q> In Mesopotamian literature, this specific <q>play</q> is used interchangeably as a euphemism for two things: sexual intercourse and physical combat. In love poetry, <name ref="Dumuzi">Dumuzi</name> (her consort) is invited to partake in her <term ref="Eshen">ešen</term> (sexual play). In war poetry, the battlefield is repeatedly referred to as the <q>Dance of <name ref="Inanna-Ishtar">Inanna</name></q> or the <q>Playground of <name ref="Inanna-Ishtar">Ishtar</name>.</q> To engage in mortal combat was to participate in her terrifying, ecstatic dance.<note place="foot">For the linguistic conflation of sexual intercourse and battle through the terminology of <q>play</q> and <q>dance</q> (<term ref="Eshen">ešen</term> or <hi rend="italic" xml:lang="sux">ešemen</hi> in <name ref="Sumerians">Sumerian</name>, and <term ref="Melulu">mēlulu</term> in <name ref="Akkadians">Akkadian</name>), see <bibl><author ref="HARRIS-Rivkah">Rivkah Harris</author>, <title level="a">Inanna-Ishtar as Paradox and a Coincidence of Opposites</title>, <title level="m" rend="italic">History of Religions</title> <biblScope unit="volume">30</biblScope>, no. 3 (<date when="1991">1991</date>): <citedRange unit="page">261-278</citedRange>.</bibl> <name ref="HARRIS-Rivkah">Harris</name> explores how the goddess's volatile nature unifies these extremes, noting that the texts explicitly identify battle as the <q>dance of <name ref="Inanna-Ishtar">Inanna</name>.</q> See also <bibl><author ref="LEICK-Gwendolyn">Gwendolyn Leick</author>, <title level="m" rend="italic">Sex and Eroticism in Mesopotamian Literature</title> (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="1994">1994</date>), pp. <citedRange unit="page">64-65</citedRange></bibl>, which details how the <q>play</q> of the goddess seamlessly bridges the realms of the bedchamber and lethal combat.</note></p>
+
+          <p>So whose <q><term ref="Male_Gaze">male gaze</term></q> are we talking about here? That of the <q>patriarchal</q> <name ref="Kullaba">Kullaba</name> or that of the rape-prone <name ref="E-Anna">E-Anna</name> warband? Whose <q><term ref="Monstrous_Feminine">monstrous feminine</term></q> are we talking about? The complete silence on these questions from the ranks of the intersectional <q>theorists</q> exposes their <q>scholarship</q> for what it is: shallow journalistic propaganda.</p>
+
+          <p>Furthermore, it was the <name ref="Kullaba">Kullaba</name> side of Mesopotamian culture that was genuinely concerned with sexual violence and legislated against it. The <name xml:id="Code_of_Ur-Nammu" type="source">Code of Ur-Nammu</name> and the <name ref="Code_of_Hammurabi">Code of Hammurabi</name> both contain explicit provisions protecting virgin women from rape, demonstrating that the patriarchal state apparatus sought to suppress the very sexual chaos that the warband embodied.<note place="foot">See <bibl><author ref="ROTH-Martha_T">Martha T. Roth</author>, <title level="m" rend="italic">Law Collections from Mesopotamia and Asia Minor</title> (<pubPlace>Atlanta</pubPlace>: <publisher>Scholars Press</publisher>, <date when="1995">1995</date>)</bibl>, Laws of <name ref="Code_of_Ur-Nammu">Ur-Nammu</name> §7 and Laws of <name ref="Hammurabi">Hammurabi</name> §130.</note> There is therefore ample evidence that <name ref="Inanna-Ishtar">Ishtar-Inanna</name>, the archetype of the <name ref="Whore_of_Babylon">Whore of Babylon</name>, was intimately linked with leaders of rape-prone armies, like <name ref="Sargon_of_Akkad">Sargon of Akkad</name>, while the anti-rape party was that of the <q>patriarchal</q> <name ref="Kullaba">Kullaba</name>. Furthermore, <name ref="John_of_Patmos">John of Patmos</name> obviously knew of all this because of <name ref="Nahum">Nahum</name>'s indictment of <name ref="Nineveh">Nineveh</name> in explicitly anti-<name ref="Inanna-Ishtar">Ishtar</name> language.<note place="foot"><name ref="Nahum">Nahum</name> 3:4-5. <name ref="Nahum">Nahum</name> directly indicts <name ref="Nineveh">Nineveh</name>: <q rend="italic">Because of the multitude of the harlotries of the well-favored harlot, the mistress of sorceries, who sells nations through her harlotries.</q> This prophetic language is a direct, structural critique of the <name ref="Assyrians">Assyrian</name> state's reliance on the <term ref="Ishtarian">Ishtarian</term> charismatic engine.</note> The existence of this material, including the consistent association of <name ref="Inanna-Ishtar">Ishtar</name> with prostitution in ancient texts, directly contradicts the attempts of feminist hermeneutics of <name ref="Book_of_Revelation">Revelation</name> to read a specifically patriarchal pornographic <q><term ref="Male_Gaze">male gaze</term></q> into it.<note place="foot">Even within mainstream biblical scholarship, the methodological flaws and anachronisms of the <q>pornoprophetic</q> school have drawn pointed criticism. <author xml:id="SLOANE-Andrew">Andrew Sloane</author> demonstrates that reading prophetic harlotry imagery through the lens of modern pornography and voyeuristic <q><term ref="Male_Gaze">male gaze</term></q> theory fundamentally distorts the rhetorical and theological function of these texts, which were designed to provoke covenantal horror rather than erotic arousal; see <bibl><author ref="SLOANE-Andrew">Andrew Sloane</author>, <title level="a">Aberrant Textuality? The Case of Ezekiel the (Porno) Prophet</title>, <title level="m" rend="italic">Tyndale Bulletin</title> <biblScope unit="volume">59</biblScope>, no. 1 (<date when="2008">2008</date>): <citedRange unit="page">53-76</citedRange></bibl>. Similarly, <author xml:id="MOUGHTIN_MUMBY-Sharon">Sharon Moughtin-Mumby</author> critiques the reductive feminist assumption of a monolithic, literalized <q>marriage metaphor,</q> showing how such readings flatten complex, context-specific rhetorical attacks on political and cultic apostasy; see <bibl><author ref="MOUGHTIN_MUMBY-Sharon">Sharon Moughtin-Mumby</author>, <title level="m" rend="italic">Sexual and Marital Metaphors in Hosea, Jeremiah, Isaiah, and Ezekiel</title> (<pubPlace>Oxford</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="2008">2008</date>), pp. <citedRange unit="page">1-30</citedRange></bibl>. For a parallel critique of applying reductive gender binaries to the <name ref="Whore_of_Babylon">Whore of Babylon</name> in <name ref="Book_of_Revelation">Revelation</name> 17–18, demonstrating that the figure targets imperial politico-economic seduction rather than actual women, see <bibl><author xml:id="SCHUSSLER_FIORENZA-Elisabeth">Elisabeth Schüssler Fiorenza</author>, <title level="m" rend="italic">The Book of Revelation: Justice and Judgment</title>, 2nd ed. (<pubPlace>Minneapolis</pubPlace>: <publisher>Fortress Press</publisher>, <date when="1998">1998</date>), pp. <citedRange unit="page">210-226</citedRange>.</bibl></note> Yet, why does it persist? We will attempt to answer this question in the next section.</p>
+
+          <p>Before we do that, let us go back to actual historical scholarship for a brief moment. As we have amply illustrated in a long series of examples in Sheets 0 through 24, the structural friction animating ancient history is not a war between <q>Patriarchy</q> and <q>women.</q> It is the existential, institutional conflict between the <name ref="Kullaba">Kullaba</name> and the <name ref="E-Anna">E-Anna</name>—between the <term xml:lang="la" rend="italic" xml:id="senatus">senatus</term> (the elder council, rooted in law, deliberation, and linguistic trust) and the <term xml:lang="la" rend="italic" xml:id="Juventus">juventus</term><note place="foot">In classical Latin historiography, <term xml:lang="la" rend="italic" ref="senatus">senatus</term> (derived from <term xml:lang="la" rend="italic" xml:id="Senex">senex</term>, <q>old man</q>) and <term xml:lang="la" rend="italic" ref="Juventus">juventus</term> (the collective body of military-age young men, cognate with the goddess <name xml:lang="la" rend="italic" ref="Juventas">Juventas</name>) frequently operate as structurally opposed sociopolitical poles. <name ref="LIVIUS-Titus">Titus Livius</name> (<name ref="LIVIUS-Titus">Livy</name>) repeatedly frames the internal convulsions of the early <name ref="Rome">Roman</name> Republic as a generational and institutional clash between the sober, legalistic restraint of the <hi xml:lang="la" rend="italic">seniores</hi> in the <name ref="Roman_Senate">Senate</name> and the volatile, war-hungry, or seditious impulses of the <term xml:lang="la" rend="italic" ref="Juventus">juventus</term> (especially the patrician youth who nostalgically favored the <name ref="Tarquinius_Superbus">Tarquinian</name> monarchy); see Titus Livius, <hi xml:lang="la" rend="italic">Ab Urbe Condita</hi>, trans. B. O. Foster (Cambridge: <name xml:id="Harvard_University" type="place">Harvard University</name> Press, 1919), 2.3–4, 2.28–30, and 3.11–15. Similarly, <name xml:id="SALLUST-Gaius_Crispus" type="source">Sallust</name> diagnoses the terminal collapse of the Republic in the <hi xml:lang="la" rend="italic">Bellum Catilinae</hi> by detailing how the rogue aristocrat Catiline specifically targeted and mobilized the <name ref="Rome">Roman</name> <term ref="Juventus">juventus</term>—corrupting them through luxury, debt, and illicit erotic entanglements—to forge a fanatical, transgressive warband aimed at slaughtering the <term ref="senatus">senatus</term>; see <name ref="SALLUST-Gaius_Crispus">Sallust</name>, <hi rend="italic">The War with Catiline. The War with Jugurtha</hi>, trans. J. C. Rolfe, Loeb Classical Library 116 (Cambridge: <name ref="Harvard_University">Harvard University</name> Press, 1921), chs. 14–16 and 37–38. As <name ref="DUMEZIL-Georges">Georges Dumézil</name> demonstrated, this Latin binary preserves the archaic <name ref="Proto-Indo-European">Indo-European</name> tension between the <term ref="First_Function">First Function</term> elders and the <term ref="Second_Function">Second Function</term> ✶<term ref="Koryos">kóryos</term> brotherhood.</note> (the martial warband, fueled by excess testosterone, territorial aggression, and mimetic frenzy). The <term ref="Ishtarian">Ishtarian</term> goddess is the ideological patron of this rape-prone, violent warband, arrayed behind their bombastic <term ref="BDMB">BDMB</term> leader. Her erotic allure is not <q><term ref="Female_Agency">female agency</term>.</q> It is the mimetic gravitational pull that mesmerizes the young warrior and paralyzes civic opposition. Furthermore, <name ref="Inanna-Ishtar">Inanna</name> is in fact a self-declared whore, if we are to trust the poetry of another <q>feminist icon,</q> <name ref="Enheduanna">Enheduanna</name>.<note place="foot">A glaring ideological contradiction splits contemporary feminist engagement with the ancient Near East. While feminist biblical scholars vehemently lambast the Hebrew prophets and <name ref="John_of_Patmos">John of Patmos</name> for their <q>pornoprophetic</q> attacks on the <name ref="Whore_of_Babylon">Whore of Babylon</name>, feminist art historians and Assyriologists—most notably <name ref="BAHRANI-Zainab">Zainab Bahrani</name>—simultaneously celebrate her direct Mesopotamian prototype, <name ref="Inanna-Ishtar">Inanna-Ishtar</name>, along with her chief imperial propagandist <name ref="Enheduanna">Enheduanna</name>. In <hi rend="italic">Women of <name ref="Babylon">Babylon</name></hi>, <name ref="BAHRANI-Zainab">Bahrani</name> explicitly rehabilitates <name ref="Inanna-Ishtar">Ishtar</name>'s transgressive, hyper-sexualized, and violent persona, framing her as a subversive, boundary-breaking figure of unbridled female autonomy—effectively retrojecting a modern, Hollywood-style <q>strong independent woman</q> trope onto antiquity; see <name ref="BAHRANI-Zainab">Zainab Bahrani</name>, <hi rend="italic">Women of <name ref="Babylon">Babylon</name>: Gender and Representation in <name ref="Mesopotamia">Mesopotamia</name></hi> (<name xml:id="London" type="place">London</name>: Routledge, 2001), pp. 141-160. By romanticizing the exact deity whose historical function was to sanctify <name ref="Sargon_of_Akkad">Sargon</name>'s standing army and fuel the mimetic frenzy of the warband, feminist scholarship inadvertently gives its enthusiastic blessing to the supreme ancient patroness of <term ref="Toxic_Masculinity">toxic masculinity</term>.</note> Therefore, the prophetic <q>pornographic</q> critique is not an attack on <q>the <term ref="BDMB">female body</term>,</q> but a deliberate, surgical unmasking of the state's erotic-martial engine. By exposing the self-declared whore’s <q>nakedness</q> and stripping away her luxurious theatricality, the prophet breaks the mimetic spell of the <term ref="BDMB">BDMB</term>'s seductive propaganda, revealing the brutal, rapacious war machine hidden beneath. The biblical prophetic and apostolic critique of the <name ref="E-Anna">E-Anna</name> is the most effective condemnation of <q><term ref="Toxic_Masculinity">Toxic Masculinity</term></q> ever put to writing. Why <q>most effective</q>? Because instead of being motivated by secret envy (see below), it stems from genuine repentance: the sincere desire to <q>turn away</q> from the temptation of the martial-erotic goddess and her never-ending promises of triumphant pride. This call to repentance is addressed to men: the men of the <term ref="Juventus" xml:lang="la" rend="italic">juventus</term> whom she could tempt into mistreating, among others, women.</p>
+
+          <p>By inviting the <name ref="E-Anna">E-Anna</name> back into religious-societal discourse, intersectional critical theory is endangering all the <q>oppressed</q> categories it vows to protect by unwittingly validating the worst possible <q>oppressor,</q> the toxic <term ref="BDMB">BDMB</term>. Nowhere is this more visible than in <term ref="The_Black">the black</term> impoverished neighborhoods where the worst menace faced by residents is not the white man, but the local drug lord with his <q><term ref="Gangsta_Rapper">gangsta-rapper</term></q> persona. In this context, the <name ref="Inanna-Ishtar">Ishtar</name>-fueled <term ref="BDMB">BDMB</term> is back at the center of society.</p>
+        </div>
+
+        <div type="section" n="10">
+          <head>25.10 The Current Religious Landscape</head>
+          <p>We asked above why it is that the defective scholarship described above persists and even tends to increase in influence. The answer to this question is that intersectional <q>critique</q> only has the appearance of scholarship. In fact, it is a form of apologetics for a rogue, unacknowledged religion. This religion may be called <q>Female-Centric Nietzschean Self-Worship (<term xml:id="FCNSW">FCNSW</term>).</q> <name ref="NIETZSCHE-Friedrich">Nietzsche</name> was famously misogynistic, but this is by no means an obstacle. On the contrary, <term ref="FCNSW">FCNSW</term> is disguised male-worship. No need for Freudian <q>Penis Envy</q> here.<note place="foot">Freudian <q>Penis Envy</q> posits a biological deficit at the core of female psychology. In the <name ref="GIRARD-Rene">Girardian</name> framework, however, the envy is strictly <hi rend="italic">mimetic</hi>—it is the desire to possess the ontological weight and charismatic autonomy perceived in the hyper-masculine <term ref="BDMB">BDMB</term> <term ref="Mediator">mediator</term>, having nothing to do with literal anatomy.</note> The Nietzschean <term xml:id="Ubermensch" xml:lang="de" rend="italic">Übermensch</term> was initially, and almost immediately, received in the wider context of Western culture as <q><term xml:id="MCNSW">Male-Centric Nietzschean Self-Worship (MCNSW)</term>,</q> which gave us the SS and the attendant mid-20th-century horrors. Its female version, <term ref="FCNSW">FCNSW</term>, is simply <name ref="GIRARD-Rene">Girardian</name> <term ref="Mimetic_Desire">mimetic desire</term> for the fantasized <term ref="MCNSW">MCNSW</term>-constructed <term ref="Ubermensch">Übermensch</term>. As <name ref="GIRARD-Rene">René Girard</name> pointed out in <title level="m" rend="italic">Deceit, Desire, and the Novel</title>, in the world of <term ref="The_Black">the Black</term>, where overt idolatry is no longer possible, the impulse towards the <term ref="Mediator">mediator</term> can only turn into the most intense hatred.<note place="foot"><bibl><author ref="GIRARD-Rene">René Girard</author>, <title level="m" rend="italic">Deceit, Desire, and the Novel: Self and Other in Literary Structure</title>, trans. Yvonne Freccero (<pubPlace>Baltimore</pubPlace>: <publisher>Johns Hopkins Press</publisher>, <date when="1965">1965</date>), p. <citedRange unit="page">41</citedRange>.</bibl> <name ref="GIRARD-Rene">Girard</name> observes: <q rend="italic">The subject is torn between two opposite feelings toward his model—the most submissive reverence and the most intense malice. This is the passion we call hatred.</q></note> It is this hatred-laced <term xml:id="Metaphysical_Desire">metaphysical desire</term> that the language of the quotations highlighted in the first paragraph of the previous section expresses. Like Catholicism, <term ref="FCNSW">FCNSW</term> has its inquisition, which can deprive those who challenge it of their professional reputation and livelihood (sometimes their freedom). The persistent spread of propagandistic-journalistic feminist <q>critical scholarship</q> in academia (where it consistently violates all norms of actual scholarship) and in the media is a testament to the intimidation power of this inquisitorial apparatus.</p>
+
+          <p>One recent illustration of the potency of <term ref="FCNSW">FCNSW</term> as a popular religion is the cult-like following of the <title level="m" rend="italic"><name xml:id="Fifty_Shades_of_Grey" type="source">Fifty Shades of Grey</name></title> franchise. This business conglomerate sold over 165 million books and 150 million cinema tickets to primarily female buyers who thus took part in the biggest-ever virtual pilgrimage (far bigger than the Hindu <name type="event" xml:id="Kumbh_Mela">Kumbh Mela</name><note place="foot">The Maha <name ref="Kumbh_Mela">Kumbh Mela</name> is widely recognized as the largest peaceful religious gathering in human history, with modern festivals drawing an estimated 120 to 150 million pilgrims over a span of several weeks. See <bibl><author xml:id="MACLEAN-Kama">Kama Maclean</author>, <title level="m" rend="italic">Pilgrimage and Power: The Kumbh Mela in Allahabad, 1765-1954</title> (<pubPlace>New York</pubPlace>: <publisher>Oxford University Press</publisher>, <date when="2008">2008</date>), pp. <citedRange unit="page">3-15</citedRange>.</bibl> The fact that the commercial metrics of the <title level="m" rend="italic"><name ref="Fifty_Shades_of_Grey">Fifty Shades</name></title> phenomenon outstrip even these staggering physical congregations underscores its unprecedented scale as a decentralized, globalized mimetic event.</note>) honoring the goddess and her <term ref="MCNSW">male</term> double, Christian Grey. The <term ref="BDSM">BDSM</term> element in this religious celebration was also predicted by <name ref="GIRARD-Rene">René Girard</name>. In <title level="m" rend="italic">Deceit, Desire, and the Novel</title>, <name ref="GIRARD-Rene">Girard</name> demonstrates that when the subject's project of <term ref="MCNSW">self</term>-deification (frustrated mastery) inevitably collapses into inner emptiness, the subject undergoes a masochistic inversion. Desperate to locate a transcendent reality to fill the void, the subject actively seeks out subjugation, demanding an ever more cruel master whose capacity to inflict pain seems to guarantee his unshakeable, divine autonomy, as we have seen with <name ref="FOUCAULT-Michel">Foucault</name>. <name ref="GIRARD-Rene">Girard</name> explicitly diagnoses this search for the <q>real god</q> (who, in this modern context, takes the form of the <term ref="MCNSW">MCNSW</term> <term ref="Ubermensch">Übermensch</term>, i.e., <q><term ref="Toxic_Masculinity">toxic masculinity</term></q>):</p>
+
+          <cit>
+            <quote>The subject turns toward the only master who can still fascinate him, the one who makes him suffer. [...] The masochist asks his executioner to prove to him that he is a god.</quote>
+            <bibl>
+              <author ref="GIRARD-Rene">René Girard</author>, 
+              <title level="m" rend="italic">Deceit, Desire, and the Novel: Self and Other in Literary Structure</title>, trans. Yvonne Freccero 
+              (<pubPlace>Baltimore</pubPlace>: <publisher>Johns Hopkins Press</publisher>, <date when="1965">1965</date>), pp. <citedRange unit="page">176, 178</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>In the context of the <term ref="FCNSW">FCNSW</term> phenomenon, when the female subject's own pursuit of autonomous deification rings hollow, she mimetically conjures the absolute, sadistic dominance of the <term ref="BDMB">BDMB</term> billionaire to forcefully reinstate the ontological weight she lacks.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

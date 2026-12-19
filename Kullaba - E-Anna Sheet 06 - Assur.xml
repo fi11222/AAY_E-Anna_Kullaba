@@ -1,0 +1,312 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna06">Sheet 6 — The Neo-Assyrian Empire — From Merchant Republic to Ishtarian Monster and Mimetic Conflagration</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 6 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary political, anthropological, and philological scholarship, with primary texts drawn from Neo-Assyrian prophecies and biblical sources.</p>
+        <listEvent>
+          <event xml:id="Assyrian_Annals" notBefore="-0911" notAfter="-0612">
+            <label>Composition of the Neo-Assyrian Royal Annals</label>
+            <desc>Official imperial inscriptions chronicling the military campaigns and state ideology of the Neo-Assyrian kings.</desc>
+          </event>
+          <event xml:id="Fall_of_Nineveh" when="-0612">
+            <label>Fall of Nineveh</label>
+            <desc>Siege and total destruction of the Assyrian capital Nineveh in 612 BCE by a coalition of Babylonians and Medes.</desc>
+          </event>
+        </listEvent>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Assur">Assur</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Enlil">Enlil</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Whore_of_Babylon">Whore of Babylon</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Kullaba_E-Anna_Model">Kullaba-E-Anna</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="Deus_Otiosus" xml:lang="la" rend="italic">deus otiosus</term>
+          </item>
+          <item>
+            <term xml:id="Lugal" xml:lang="sux" rend="italic">lugal</term>
+          </item>
+          <item>
+            <term xml:id="Issiakku" xml:lang="akk" rend="italic">iššiakku</term>
+          </item>
+          <item>
+            <term xml:id="Priest-King">priest-king</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Raggamu" xml:lang="akk" rend="italic">Raggamu</term>
+          </item>
+          <item>
+            <term xml:id="Mimetic_Loop">mimetic loop</term>
+          </item>
+          <item>
+            <term xml:id="Daiva" xml:lang="ae" rend="italic">daiva</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Samuel" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Prophet</roleName>
+              <forename>Samuel</forename>
+            </persName>
+            <note>Biblical Israelite prophet and last judge who anointed Saul and David.</note>
+          </person>
+          <person xml:id="Esarhaddon" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Esarhaddon</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Assyria</placeName>
+              </addName>
+            </persName>
+            <death when="-0669">669 BCE</death>
+          </person>
+          <person xml:id="Ashurbanipal" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Ashurbanipal</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Assyria</placeName>
+              </addName>
+            </persName>
+            <birth when="-0685">c. 685 BCE</birth>
+            <death when="-0631">c. 631 BCE</death>
+          </person>
+          <person xml:id="GIRARD-Rene" type="scholar">
+            <persName>
+              <forename type="first">René</forename>
+              <forename type="middle">Noël</forename>
+              <forename type="middle">Théophile</forename>
+              <surname>Girard</surname>
+            </persName>
+            <birth when="1923-12-25"/>
+            <death when="2015-11-04"/>
+          </person>
+          <person xml:id="Nabopolassar" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Nabopolassar</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Babylon</placeName>
+              </addName>
+            </persName>
+            <death when="-0605">605 BCE</death>
+          </person>
+          <person xml:id="Cyaxares" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Cyaxares</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Media</placeName>
+              </addName>
+            </persName>
+            <death when="-0585">585 BCE</death>
+          </person>
+          <person xml:id="Nahum" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Prophet</roleName>
+              <forename>Nahum</forename>
+            </persName>
+            <note>7th-century BCE Hebrew minor prophet who foretold the fall of Nineveh.</note>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Assyrians" type="polity">
+            <orgName>Assyrians (Old, Middle, and Neo-Assyrian Periods)</orgName>
+            <desc>Ancient Semitic-speaking inhabitants and imperial polity of northern Mesopotamia centered on Assur and Nineveh.</desc>
+          </org>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+          <org xml:id="Indo-Iranians" type="people">
+            <orgName>Indo-Iranians</orgName>
+            <desc>Eastern branch of Indo-European peoples comprising Indo-Aryans and Iranians.</desc>
+          </org>
+          <org xml:id="Indo-Aryans" type="people">
+            <orgName>Indo-Aryans</orgName>
+            <desc>Indo-Iranian peoples speaking Indo-Aryan languages who expanded into South Asia and Mitanni.</desc>
+          </org>
+          <org xml:id="Hittites" type="people">
+            <orgName>Hittites</orgName>
+            <desc>Anatolian Indo-European people who ruled a Bronze Age empire centered at Hattusa.</desc>
+          </org>
+          <org xml:id="Medes" type="people">
+            <orgName>Medes</orgName>
+            <desc>Ancient Iranian people inhabiting Media in northwestern Iran who allied with Babylon to destroy Nineveh.</desc>
+          </org>
+          <org xml:id="Babylonians" type="people">
+            <orgName>Babylonians</orgName>
+            <desc>Ancient Semitic-speaking inhabitants of Babylonia.</desc>
+          </org>
+          <org xml:id="Zoroastrians" type="religion">
+            <orgName>Zoroastrians</orgName>
+            <desc>Adherents of Zoroastrianism following the reforms of Zarathustra.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Kanesh" type="city">
+            <placeName>Kanesh</placeName>
+            <desc>Ancient Anatolian city (Kültepe) housing the central Old Assyrian kārum trading colony.</desc>
+          </place>
+          <place xml:id="Anatolia" type="region">
+            <placeName>Anatolia</placeName>
+            <desc>Peninsular landmass of western Asia (Asia Minor).</desc>
+          </place>
+          <place xml:id="Mitanni" type="kingdom">
+            <placeName>Mitanni</placeName>
+            <desc>Hurrian-speaking Bronze Age kingdom ruled by an Indo-Aryan chariot aristocracy.</desc>
+          </place>
+          <place xml:id="Arbela" type="city">
+            <placeName>Arbela</placeName>
+            <desc>Major Assyrian city (modern Erbil) famous for the prophetic cult of Ishtar of Arbela.</desc>
+          </place>
+          <place xml:id="Nineveh" type="city">
+            <placeName>Nineveh</placeName>
+            <desc>Late Neo-Assyrian imperial capital on the Tigris River, destroyed in 612 BCE.</desc>
+          </place>
+          <place xml:id="Calah" type="city">
+            <placeName>Calah</placeName>
+            <desc>Major Assyrian royal city (modern Nimrud) south of Nineveh.</desc>
+          </place>
+          <place xml:id="Akkad" type="region">
+            <placeName>Akkad</placeName>
+            <desc>Northern Babylonia and imperial realm in Mesopotamia.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and polity of ancient Rome.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="6" xml:id="Sheet_06_Neo_Assyrian_Empire">
+        <head>6. The <name ref="Assyrians">Neo-Assyrian Empire</name>: The Mimetic Conflagration of the <name ref="E-Anna">E-Anna</name></head>
+
+        <p>We start this sheet with an account of the <name ref="Assyrians">Neo-Assyrian State</name> as it acts as the main pivot between ancient Mesopotamian culture and the <name ref="Proto-Indo-European">Indo-European</name> polities that will succeed it both on the <name ref="Indo-Iranians">Iranian</name> and the Greek side. Its widespread geographical reach acted as a key transmission channel of the <term ref="Kullaba_E-Anna_Model">Kullaba-E-Anna</term> ideology.</p>
+
+        <div type="section" n="1">
+          <head>6.1 The <name ref="Assyrians">Old Assyrian</name> <name ref="Kullaba">Kullaba</name>: A Merchant Republic</head>
+          <p>To comprehend the sheer magnitude of the thermodynamic collapse that obliterated the <name ref="Assyrians">Neo-Assyrian Empire</name>, one must first examine its origins. In the early second millennium BCE, during the <name ref="Assyrians">Old Assyrian</name> period, the city of <name ref="Assur">Assur</name> was the absolute antithesis of a militaristic, <term ref="Ishtarian">Ishtarian</term> state. It functioned essentially as an austere merchant republic—an oligarchy dominated by trading families orchestrating a vast network of commercial colonies, such as the <hi xml:lang="akk" rend="italic">kārum</hi> at <name xml:id="Kanesh" type="place">Kanesh</name> in <name ref="Anatolia">Anatolia</name>. Its political theology was a virtually unalloyed manifestation of the <name ref="Kullaba">Kullaba</name> paradigm.</p>
+
+          <p>In this early configuration, the god <name ref="Assur">Assur</name> was conceptualized strictly as a civic, paternal deity of justice and commerce, functioning largely as a <term ref="Deus_Otiosus" xml:lang="la" rend="italic">deus otiosus</term>. Strikingly, the human ruler was not designated as a <term ref="Lugal" xml:lang="sux" rend="italic">lugal</term> (king/warlord) but was merely titled the <term xml:lang="akk" rend="italic" xml:id="Issiakku">iššiakku</term> (vice-regent) or <hi xml:lang="akk" rend="italic">waklum</hi> (overseer). He served as the earthly steward of the god, explicitly bound by the legal rulings of the <hi xml:lang="akk" rend="italic">puḫrum</hi> (city assembly). The state expanded its influence not through the kinetic violence of a martial <name ref="E-Anna">E-Anna</name> warband, but through the non-violent, linguistic trust of oaths, contracts, and reliable logistics.</p>
+
+          <cit>
+            <quote>The political system at <name ref="Assur">Assur</name> was a kind of oligarchy where power was shared between the king, who functioned as the executive officer and chief <term ref="Priest-King">priest</term> of the national god, and the City Assembly, which represented the wealthy merchant families... the true 'king' of <name ref="Assur">Assur</name> was the god himself.</quote>
+            <bibl>
+              <author xml:id="LARSEN-Mogens_Trolle">Mogens Trolle Larsen</author>, 
+              <title level="m" rend="italic">The Old Assyrian City-State and its Colonies</title> 
+              (<pubPlace>Copenhagen</pubPlace>: <publisher>Akademisk Forlag</publisher>, <date when="1976">1976</date>), p. <citedRange unit="page">109</citedRange>.
+            </bibl>
+          </cit>
+        </div>
+
+        <div type="section" n="2">
+          <head>6.2 The Imperial Pivot: Adopting the <term ref="Ishtarian">Ishtarian</term> Engine</head>
+          <p>This pacific, mercantile equilibrium was violently ruptured in the <name ref="Assyrians">Middle Assyrian period</name> by the existential threat posed by expanding territorial empires. Confronted by the hyper-aggressive, chariot-riding <name ref="Indo-Aryans">Indo-Aryan</name> warbands of the <name ref="Mitanni">Mitanni</name> and the <name ref="Hittites">Hittites</name>, the merchant republic was structurally forced to militarize to survive. The <name ref="Assyrians">Assyrians</name> adopted the dual sovereignty engine, transforming the modest <term ref="Issiakku" xml:lang="akk" rend="italic">iššiakku</term> into a terrifying, coercive <term ref="BDMB">BDMB</term>. To provide cosmic justification for this new martial overdrive, the previously localized god <name ref="Assur">Assur</name> was violently syncretized with <name ref="Enlil">Enlil</name>, adopting the latter's universal imperial mandate.<note place="foot">This structural pivot is closely analogous to the emergence of the Israelite monarchy as described in the First Book of <name xml:id="Samuel" type="prophet">Samuel</name>, which arose in response to another <name ref="Proto-Indo-European">Indo-European</name> military threat: the Philistines. In that narrative, the prophet <name ref="Samuel">Samuel</name> explicitly enumerates the coercive, martial-erotic (<term ref="Ishtarian">Ishtarian</term>) attributes of kingship to ensure the Israelites fully comprehend the consequences before adopting such a model. See <bibl>1 Samuel 8:10-18</bibl>.</note></p>
+
+          <p>However, the actual kinetic fuel for this new military machine was derived from the overt integration of the <name ref="E-Anna">E-Anna</name> martial-erotic engine. The energy of <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>—specifically localized as the fiercely ecstatic <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> of <name ref="Arbela">Arbela</name> and <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> of <name xml:id="Nineveh" type="place">Nineveh</name>—was elevated to the very center of the imperial cult. By the time the <name ref="Assyrians">Neo-Assyrian Empire</name> reached its zenith, the austere merchant republic had fully mutated into the most terrifying, overt <term ref="Ishtarian">Ishtarian</term> monster the ancient world had yet witnessed.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>6.3 The <term ref="Raggamu" xml:lang="akk" rend="italic">Raggamu</term> and State-Sponsored Ecstasy</head>
+          <p>In the <name ref="Assyrians">Neo-Assyrian</name> configuration under rulers such as <name xml:id="Esarhaddon" type="ruler">Esarhaddon</name> and <name xml:id="Ashurbanipal" type="ruler">Ashurbanipal</name>, the mimetic contagion of the <name ref="E-Anna">E-Anna</name> was no longer a covert or supplementary force; it was the explicitly broadcasted psychological foundation of the king’s invincibility. This power was channeled directly through the <term ref="Raggamu" xml:lang="akk" rend="italic">raggamu</term>—female prophets who entered states of radical, ecstatic possession to deliver oracles directly from the goddess. These oracles generated an intensely intimate, martial-erotic bond between <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> and the sovereign, transferring her terrifying charisma directly to the <name ref="Assyrians">Assyrian</name> war machine.</p>
+
+          <cit>
+            <quote>I am <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> of <name ref="Arbela">Arbela</name>. O <name ref="Esarhaddon">Esarhaddon</name>, king of Assyria, in <name ref="Assur">Assur</name>, <name ref="Nineveh">Nineveh</name>, <name xml:id="Calah" type="place">Calah</name> and <name ref="Arbela">Arbela</name> I have granted you long days and everlasting years... I will flay your enemies and give them to you. I am <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> of <name ref="Arbela">Arbela</name>. I will go before you and behind you. Fear not!</quote>
+            <bibl>
+              <author xml:id="PARPOLA-Simo">Simo Parpola</author>, 
+              <title level="m" rend="italic">Assyrian Prophecies</title>, State Archives of Assyria, Vol. 9 
+              (<pubPlace>Helsinki</pubPlace>: <publisher>Helsinki University Press</publisher>, <date when="1997">1997</date>), Text 1.1, lines <citedRange unit="page">12-25</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>This dynamic constitutes a pure expression of the <name ref="GIRARD-Rene">Girardian</name> <term ref="Mimetic_Loop">mimetic loop</term>. By publicly disseminating these oracles, the king broadcasted the goddess's obsessive, protective desire for him, which instantaneously infected the standing army with fanatical devotion. The soldiers fought not merely out of duty to Assur's cosmic order, but fueled by the ecstatic, contagious bloodlust guaranteed by <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>6.4 Thermodynamic Overload and Mimetic Blowback</head>
+          <p>The <name ref="Assyrians">Neo-Assyrian</name> kings attempted to maintain a structural <q>glove</q> of order—the famous <name ref="Assyrian_Annals">Annals</name> incessantly frame their conquests as the righteous execution of Assur's justice against oath-breakers. Yet, the <name ref="E-Anna">E-Anna</name> engine was running catastrophically hot. To enforce submission, the <name ref="Assyrians">Assyrian</name> military deployed a highly calculated theatricality of extreme terror: mass flayings, impalements, and the wholesale deportation of populations. Mario Liverani notes that this was not blind sadism, but a deliberate <q>ideology of terror</q> intended to paralyze resistance.<note place="foot">See <bibl><author ref="LIVERANI-Mario">Mario Liverani</author>, <title level="a">The Ideology of the Assyrian Empire</title>, in <title level="m" rend="italic">Power and Propaganda: A Symposium on Ancient Empires</title>, ed. Mogens Trolle Larsen (<pubPlace>Copenhagen</pubPlace>: <publisher>Akademisk Forlag</publisher>, <date when="1979">1979</date>), pp. <citedRange unit="page">297-317</citedRange>.</bibl></note></p>
+
+          <p>Thermodynamically, however, it was a fatal miscalculation. While the terror successfully crushed localized uprisings, it entirely failed to generate a sustainable <q>coalition of the meek.</q> Instead of producing the submissive compliance fostered by a genuine <name ref="Kullaba">Kullaba</name> framework (such as Hammurabi's), the extreme, overt violence of the <name ref="Assyrians">Assyrian</name> <name ref="E-Anna">E-Anna</name> generated a massive, subterranean reservoir of mimetic resentment. The terrorized victims did not submit; they became deeply infected by the very same frenzied, annihilating violence that the <name ref="Assyrians">Assyrians</name> projected.</p>
+        </div>
+
+        <div type="section" n="5">
+          <head>6.5 The <name xml:id="Medes" type="people">Medes</name> and the Conflagration of <name ref="Nineveh">Nineveh</name></head>
+          <p>The inevitable rupture occurred in the late 7th century BCE. The accumulated mimetic rage of the Near East erupted in a spectacular coalition between the resurgent <name ref="Babylonians">Babylonians</name> under <name xml:id="Nabopolassar" type="ruler">Nabopolassar</name> and the <name ref="Medes">Medes</name>, led by <name xml:id="Cyaxares" type="ruler">Cyaxares</name>. The participation of the <name ref="Medes">Medes</name> is of paramount structural significance: as an <name ref="Indo-Iranians">Iranian</name> people intervening for the first time in Mesopotamian affairs, they carried the deep cultural DNA of the <name ref="Indo-Iranians">Indo-Iranian</name> matrix. While perhaps not strictly <name ref="Zoroastrians">Zoroastrian</name> at this stage, they possessed the tribal, martial capacity of the steppe coupled with an ancestral, systemic revulsion toward the overt, ✶<term ref="Daiva" xml:lang="ae" rend="italic">daiva</term>-like excesses of the <term ref="Ishtarian">Ishtarian</term> paradigm.</p>
+
+          <cit>
+            <quote>The king of <name ref="Akkad">Akkad</name> and <name ref="Cyaxares">Cyaxares</name>... encamped against <name ref="Nineveh">Nineveh</name>. From the month Sivan until the month Av—for three months—they subjected the city to a heavy siege... They carried off the vast booty of the city and the temple, and turned the city into a ruin mound and heaps of debris.</quote>
+            <bibl>
+              <author xml:id="GRAYSON-A_K">A. K. Grayson</author>, 
+              <title level="m" rend="italic">Assyrian and Babylonian Chronicles</title>, Chronicle 3 (Fall of Nineveh Chronicle) 
+              (<pubPlace>Locust Valley</pubPlace>: <publisher>J.J. Augustin</publisher>, <date when="1975">1975</date>), p. <citedRange unit="page">94</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>When this coalition besieged <name ref="Nineveh">Nineveh</name> in 612 BCE during the <name xml:id="Fall_of_Nineveh" type="event">Fall of Nineveh</name>, it was not a conventional war of territorial acquisition; it was an act of total mimetic extermination. The city that had broadcasted unalloyed terror was swallowed whole by the very frenzy it had cultivated. The profound relief and recognition of the structural nature of the <name ref="Assyrians">Assyrian</name> beast is perfectly captured in biblical prophecy. <name xml:id="Nahum" type="prophet">Nahum</name> explicitly identifies the destruction of <name ref="Nineveh">Nineveh</name> not merely as the fall of a military power, but as the execution of a demonic, <term ref="Ishtarian">Ishtarian</term> engine of seduction and violence:</p>
+
+          <cit>
+            <quote>Because of the multitude of the harlotries of the well-favored harlot, the mistress of sorceries, who sells nations through her harlotries, and families through her sorceries. Behold, I am against you, says the Lord of hosts; I will lift your skirts over your face, I will show the nations your nakedness, and the kingdoms your shame.</quote>
+            <bibl>
+              <author ref="Nahum">Nahum</author> 3:4-5 (New King James Version).
+            </bibl>
+          </cit>
+
+          <p>The prophetic denunciation of the <q>harlot</q> perfectly unmasks the core mechanics of the <name ref="Assyrians">Neo-Assyrian Empire</name>, acting as a clear precursor to the <name ref="Whore_of_Babylon">Whore of Babylon</name> imagery in Revelation (directed against the triumphant <name ref="Rome">Rome</name> Empire in the latter case). It had ceased to be the paternal, law-giving <name ref="Kullaba">Kullaba</name> of its <name ref="Assyrians">Old Assyrian</name> ancestors; it had become the absolute, unrestrained avatar of the <name ref="E-Anna">E-Anna</name>. Consequently, it perished in the largest thermodynamic conflagration the ancient world had yet seen. <name ref="Nineveh">Nineveh</name> was never rebuilt.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

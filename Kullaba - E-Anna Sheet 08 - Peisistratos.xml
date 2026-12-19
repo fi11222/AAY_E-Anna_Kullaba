@@ -1,0 +1,298 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna08">Sheet 8 — Peisistratos of Athens — Tyranny, the Mock Athena, and the Misunderstood Epiphany</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheet 8 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from secondary classical historiography, political theory, and primary accounts from Herodotus and Aristotle.</p>
+        <listEvent>
+          <event xml:id="Enlightenment" notBefore="1685" notAfter="1815">
+            <label>Enlightenment</label>
+            <desc>18th-century European intellectual movement emphasizing reason, empiricism, and individual autonomy.</desc>
+          </event>
+        </listEvent>
+        <listBibl>
+          <bibl xml:id="Herodotus">
+            <author>Herodotus</author>
+            <title level="m" rend="italic">Histories</title>
+            <note>5th-century BCE Greek historical work recording the rise of Peisistratos and the Phye episode (Book 1.60).</note>
+          </bibl>
+        </listBibl>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Athena">Athena</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Cadmus">Cadmus</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Apollo">Apollo</name>
+          </item>
+          <item>
+            <name xml:id="Shamash" type="deity">Shamash</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Isis-Aphrodite">Isis-Aphrodite</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Durga">Durga</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="First_Function">First Function</term>
+          </item>
+          <item>
+            <term xml:id="Second_Function">Second Function</term>
+          </item>
+          <item>
+            <term xml:id="Polis" xml:lang="grc" rend="italic">polis</term>
+          </item>
+          <item>
+            <term xml:id="Aristoi" xml:lang="grc" rend="italic">aristoi</term>
+          </item>
+          <item>
+            <term xml:id="Apollonian">Apollonian</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="Männerbund" xml:lang="de" rend="italic">Männerbund</term>
+          </item>
+          <item>
+            <term xml:id="Mantis" xml:lang="grc" rend="italic">manteis</term>
+          </item>
+          <item>
+            <term xml:id="Tyrannos" xml:lang="grc" rend="italic">Tyrannos</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Promachos" xml:lang="grc" rend="italic">Promachos</term>
+          </item>
+          <item>
+            <term xml:id="Hieros_Gamos" xml:lang="grc" rend="italic">Hieros Gamos</term>
+          </item>
+          <item>
+            <term xml:id="Shakti" xml:lang="sa" rend="italic">Shakti</term>
+          </item>
+          <item>
+            <term xml:id="Tantric">Tantric</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="Peisistratos" type="ruler">
+            <persName>
+              <roleName type="political">Tyrant of Athens</roleName>
+              <forename>Peisistratos</forename>
+              <addName type="patronymic">son of Hippocrates</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Athens">Athens</placeName>
+              </addName>
+            </persName>
+            <birth when="-0600">c. 600 BCE</birth>
+            <death when="-0527">527 BCE</death>
+          </person>
+          <person xml:id="Elijah" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Prophet</roleName>
+              <forename>Elijah</forename>
+            </persName>
+            <note>9th-century BCE Israelite prophet and miracle-worker in the Books of Kings.</note>
+          </person>
+          <person xml:id="Elisha" type="prophet">
+            <persName>
+              <roleName type="ecclesiastical">Prophet</roleName>
+              <forename>Elisha</forename>
+            </persName>
+            <note>9th-century BCE Israelite prophet, disciple and successor of Elijah.</note>
+          </person>
+          <person xml:id="Phye" type="ruler">
+            <persName>
+              <forename>Phye</forename>
+              <addName type="patronymic">daughter of Socrates</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Paeania</placeName>
+              </addName>
+            </persName>
+            <note>6th-century BCE Athenian woman who impersonated Athena during Peisistratos's return to Athens.</note>
+          </person>
+          <person xml:id="Joan_of_Arc" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <forename>Joan</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Arc</placeName>
+              </addName>
+              <addName type="epithet" xml:lang="fr">La Pucelle</addName>
+              <addName type="birth" xml:lang="fr">Jeanne d'Arc</addName>
+            </persName>
+            <birth when="1412">c. 1412</birth>
+            <death when="1431-05-30"/>
+          </person>
+          <person xml:id="Aristotle" type="prophet">
+            <persName>
+              <forename>Aristotle</forename>
+              <addName type="patronymic">son of Nicomachus</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Stagira</placeName>
+              </addName>
+            </persName>
+            <birth when="-0384">384 BCE</birth>
+            <death when="-0322">322 BCE</death>
+          </person>
+          <person xml:id="DUMEZIL-Georges" type="scholar">
+            <persName>
+              <forename type="first">Georges</forename>
+              <forename type="middle">Edmond</forename>
+              <forename type="middle">Raoul</forename>
+              <surname>Dumézil</surname>
+            </persName>
+            <birth when="1898-03-04"/>
+            <death when="1986-10-11"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+          <org xml:id="Patricians" type="people">
+            <orgName>Roman Patricians</orgName>
+            <desc>Hereditary aristocratic clans who founded and dominated the early Roman Republic.</desc>
+          </org>
+          <org xml:id="Roman_Senate" type="institution">
+            <orgName>Roman Senate</orgName>
+            <desc>Governing deliberative council of ancient Rome.</desc>
+          </org>
+          <org xml:id="Levantines" type="people">
+            <orgName>Levantines</orgName>
+            <desc>Peoples of the Eastern Mediterranean (Phoenicians, Syrians, Canaanites) influential during the Orientalizing Period.</desc>
+          </org>
+          <org xml:id="Greeks" type="people">
+            <orgName>Greeks (Hellenic)</orgName>
+            <desc>Hellenic peoples of the Greek city-states and Hellenistic kingdoms.</desc>
+          </org>
+          <org xml:id="Proto-Indo-Aryans" type="people">
+            <orgName>Aryan / Proto-Indo-Aryans</orgName>
+            <desc>Term referenced in 19th-century historiographical models ("Aryan Model") of classical civilization.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Athens" type="city">
+            <placeName>Athens</placeName>
+            <desc>Classical Greek city-state in Attica.</desc>
+          </place>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Western sacred precinct of Anu in Uruk; analytical label for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Eastern sacred precinct of Inanna-Ishtar in Uruk; analytical label for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Rome" type="city">
+            <placeName>Rome</placeName>
+            <desc>Capital city and polity of ancient Rome.</desc>
+          </place>
+        </listPlace>
+        <listObject>
+          <object xml:id="Areopagus" type="monument">
+            <objectName>Areopagus</objectName>
+            <desc>Rocky hill northwest of the Acropolis in Athens, seat of the archaic aristocratic council of elders.</desc>
+          </object>
+        </listObject>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="8" xml:id="Sheet_08_Peisistratos_Athens">
+        <head>8. <name ref="Peisistratos">Peisistratos</name> of <name ref="Athens">Athens</name>: The Tyrant and the Mock <name ref="Athena">Athena</name></head>
+
+        <div type="section" n="1">
+          <head>8.1 The Mediterranean <name ref="Proto-Indo-European">Indo-European</name> Evolution: Warriors into Elders</head>
+          <p>To understand the structural mechanics of Greek tyranny, we must first analyze the unique evolution of the <name ref="Proto-Indo-European">Indo-European</name> dual sovereignty model in the Mediterranean basin. In early <name ref="Proto-Indo-European">Indo-European</name> societies, the tension typically existed between a dedicated priestly caste (the <term ref="First_Function">First Function</term>, analogous to the <name ref="Kullaba">Kullaba</name>) and a distinct martial warband (the <term ref="Second_Function">Second Function</term>, analogous to the <name ref="E-Anna">E-Anna</name>). However, in the archaic Greek <term ref="Polis" xml:lang="grc" rend="italic">polis</term>—and later in the <name ref="Rome">Rome</name> Republic—this dynamic underwent a profound sociological mutation. The warlords and chariot-riding champions of the Bronze and Dark Ages gradually settled, accumulated vast agricultural estates, and aged into oligarchic councils.</p>
+
+          <p>These former martial elites transformed themselves into the <term xml:lang="grc" rend="italic" xml:id="Aristoi">aristoi</term> (the <q>best men</q>), effectively abandoning their raw, <term ref="Second_Function">Second Function</term> violence to monopolize the <term ref="First_Function">First Function</term>. In cities like <name ref="Athens">Athens</name>, institutions such as the <name xml:id="Areopagus" type="artifact">Areopagus</name> became archetypal <name ref="Kullaba">Kullaba</name> assemblies of elders. They governed not through ecstatic charismatic force, but through linguistic prestige, constitutional law, collegiate deliberation, and the projection of <term ref="Apollonian">Apollonian</term> predictability. The <name ref="Patricians">Patricians</name> of the <name ref="Roman_Senate">Roman Senate</name> would later perfectly replicate this evolution. In both instances, the ruling class was composed of retired BDMBs who had structurally suppressed the very <term ref="Ishtarian">Ishtarian</term> mechanics that originally brought their ancestors to power, seeking instead to <q>freeze</q> the sociopolitical hierarchy through rigid, patriarchal jurisprudence.</p>
+
+          <p>The precise mechanism for this structural evolution—the domestication of the <term ref="Männerbund" xml:lang="de" rend="italic">Männerbund</term> into a law-giving council—remains partially obscured by the scarcity of early written sources. However, the catalyst was likely the influx of Near Eastern ideologies during the so-called <q>Orientalizing Period.</q> It is highly probable that the key agents of this transformation were itinerant <name xml:id="Levantines" type="people">Levantine</name> seers and prophets—figures analogous to the biblical <name xml:id="Elijah" type="prophet">Elijah</name> and <name xml:id="Elisha" type="prophet">Elisha</name>—who traversed the Mediterranean networks as Greece emerged from the Dark Ages. As <author xml:id="BURKERT-Walter">Walter Burkert</author> has comprehensively demonstrated, migrant charismatic craftsmen and purificatory priests (<term xml:lang="grc" rend="italic" xml:id="Mantis">manteis</term>) from the East played a foundational role in shaping Greek religion.<note place="foot">See <bibl><author ref="BURKERT-Walter">Walter Burkert</author>, <title level="m" rend="italic">The Orientalizing Revolution: Near Eastern Influence on Greek Culture in the Early Archaic Age</title>, trans. Margaret E. Pinder and Walter Burkert (<pubPlace>Cambridge</pubPlace>: <publisher>Harvard University Press</publisher>, <date when="1992">1992</date>), pp. <citedRange unit="page">41-87</citedRange>.</bibl></note> This eastern infusion is deeply encoded in Greek legendary material, such as the myth of <name xml:id="Cadmus" type="deity">Cadmus</name> introducing the Phoenician alphabet. Furthermore, the crystallization of the cult of <name ref="Apollo">Apollo</name> during this epoch likely served as the primary ideological vehicle for transmitting <name ref="Shamash">Shamash</name>-type values of righteousness, purification, and cosmic law. <name ref="Apollo">Apollo</name> provided the emerging <term ref="Aristoi" xml:lang="grc" rend="italic">aristoi</term> with the necessary patriarchal, <name ref="Kullaba">Kullaba</name>-esque theology to legitimate their transition from violent warlords to solemn arbiters of the <term ref="Polis" xml:lang="grc" rend="italic">polis</term>.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>8.2 The <term xml:lang="grc" rend="italic" xml:id="Tyrannos">Tyrannos</term> as the Resurgence of the <name ref="E-Anna">E-Anna</name></head>
+          <p>As the Middle East had experienced repeatedly over the millennia, the <name ref="E-Anna">E-Anna</name> engine cannot be permanently legislated out of existence; when the <name ref="Kullaba">Kullaba</name> oligarchy becomes excessively stagnant, oppressive, or internally fractured, the latent mimetic energy of the populace (and of the aristocrats' own sons) seeks an outlet. Enter the Greek <term ref="Tyrannos" xml:lang="grc" rend="italic">tyrannos</term>. While modern political theory defines tyranny primarily as unconstitutional autocracy, within our framework, the tyrant is the structural reactivation of the <name ref="E-Anna">E-Anna</name> <term ref="BDMB">BDMB</term>. He is typically a rogue aristocrat who breaks ranks with the <name ref="Kullaba">Kullaba</name> consensus, appealing directly to the marginalized masses by projecting raw, charismatic, martial-erotic authority.</p>
+
+          <p>Because the tyrant lacks the constitutional legitimacy of the established oligarchic councils, he must synthesize his own justification from the outside. To short-circuit the linguistic authority of the elders, he must trigger a massive mimetic contagion among the populace—a spectacle of divine endorsement that renders the laws of the <term ref="Polis" xml:lang="grc" rend="italic">polis</term> psychologically obsolete.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>8.3 <name ref="Peisistratos">Peisistratos</name> and the Theatrical Epiphany</head>
+          <p>The most spectacular and structurally explicit manifestation of this dynamic occurred during the mid-sixth century BCE, when <name ref="Peisistratos">Peisistratos</name> sought to seize control of <name ref="Athens">Athens</name> for the second time. Recognizing that he could not overcome the established aristocratic factions through conventional legal or purely military means, <name ref="Peisistratos">Peisistratos</name> engineered a masterpiece of <term ref="Ishtarian">Ishtarian</term> theatricality.</p>
+
+          <p>According to historical accounts, <name ref="Peisistratos">Peisistratos</name> found a remarkably tall and beautiful woman named <name ref="Phye">Phye</name>. He arrayed her in full, resplendent hoplite armor, placed her in a chariot alongside himself, and rode into the center of <name ref="Athens">Athens</name>. Heralds were sent ahead to announce that <name ref="Athena">Athena</name> herself was personally escorting <name ref="Peisistratos">Peisistratos</name> back to the acropolis to assume rule. The populace, gripped by the sudden visual magnitude of the event, fell down in worship and submitted to his authority.</p>
+
+          <cit>
+            <quote>They dressed her in full armor, put her in a chariot, and having shown her how to strike the most graceful poses, drove into the city... The people in the city, believing that the woman was the goddess herself, worshipped this human creature and welcomed Peisistratus.</quote>
+            <bibl>
+              <author ref="Herodotus">Herodotus</author>, 
+              <title level="m" rend="italic">The Histories</title>, trans. Aubrey de Sélincourt 
+              (<pubPlace>London</pubPlace>: <publisher>Penguin Books</publisher>, <date when="1954">1954</date>), Book 1.60, p. <citedRange unit="page">25</citedRange>.
+            </bibl>
+          </cit>
+
+          <p>Although classical Greek theology had successfully <q>Apollonianized</q> <name ref="Athena">Athena</name> into a virgin goddess of wisdom and civic defense (safely integrating her into the <name ref="Kullaba">Kullaba</name>), her archaic core was that of a fierce, martial <term xml:lang="grc" rend="italic" xml:id="Promachos">Promachos</term>. In this highly orchestrated procession, <name ref="Athena">Athena</name> was temporarily forced back into the structural role of <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name>. By parading a living surrogate, <name ref="Peisistratos">Peisistratos</name> simulated the <term ref="Hieros_Gamos" xml:lang="grc" rend="italic">hieros gamos</term>—a direct, physical, and implicitly martial-erotic endorsement by the patron goddess, instantly elevating him to semi-divine status and completely short-circuiting the rationalist laws of the Athenian <name ref="Kullaba">Kullaba</name>. We may note here that when absorbed into an <name ref="Proto-Indo-European">Indo-European</name> cultural environment, the holistic Near Eastern archetype of <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> frequently bifurcates into dual, specialized deities: a warrior-virgin on one hand, and a sexually explicit, orgiastic goddess on the other. In the <name ref="Greeks">Hellenic</name> West, this manifests as the division between <name ref="Athena">Athena</name> and <name ref="Isis-Aphrodite">Aphrodite</name>; in India, it is echoed in the distinctions between <name ref="Durga">Durga</name> and <term ref="Shakti" xml:lang="sa" rend="italic">Shakti</term> (in her <term ref="Tantric">Tantric</term> avatars).<note place="foot">For an analysis of how the multifaceted domains of the Near Eastern <name ref="Inanna-Ishtar" xml:lang="sux">Inanna-Ishtar</name> (encompassing both martial violence and sexual love) were partitioned and domesticated into separate deities within the <name ref="Proto-Indo-European">Indo-European</name> Greek pantheon to accommodate stricter patriarchal categories, see <bibl><author xml:id="PENGLASE-Charles">Charles Penglase</author>, <title level="m" rend="italic">Greek Myths and Mesopotamia: Parallels and Influence in the Homeric Hymns and Hesiod</title> (<pubPlace>London</pubPlace>: <publisher>Routledge</publisher>, <date when="1994">1994</date>), pp. <citedRange unit="page">234-237</citedRange>.</bibl></note> Phye’s Mock <name ref="Athena">Athena</name> would even find a striking historical echo two millennia later in the figure of <name ref="Joan_of_Arc">Joan of Arc</name> (see Sheets 22-23), once again illustrating the stubborn, recurring persistence of the <name ref="E-Anna">E-Anna</name>'s charismatic <term ref="BDMB">BDMB</term> archetype.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>8.4 The Secularized Kullaba’s Misunderstanding</head>
+          <p>The historiographical reception of this event is profoundly revealing. Writing in the subsequent century, <name ref="Herodotus">Herodotus</name> recounts the <name ref="Phye">Phye</name> incident with deep embarrassment and incredulity. He prefaces the story by marveling at how the <name ref="Greeks">Greeks</name>, supposedly the most rational of all peoples, could fall for the <q>silliest trick in history.</q> <name xml:id="Aristotle" type="prophet">Aristotle</name> later echoes this sentiment, treating the event as a bizarre anomaly of populist gullibility.</p>
+
+          <cit>
+            <quote>The <name ref="Greeks">Greeks</name> have never been simpletons; for centuries past they have been distinguished from other nations by superior wits... yet Peisistratus devised a remarkably silly trick to take them in.</quote>
+            <bibl>
+              <author ref="Herodotus">Herodotus</author>, 
+              <title level="m" rend="italic">The Histories</title>, Book 1.60, p. <citedRange unit="page">25</citedRange>.
+            </bibl>
+          </cit>
+
+          <p><name ref="Herodotus">Herodotus</name> and <name ref="Aristotle">Aristotle</name> were writing from the perspective of a highly developed, secularized <name ref="Kullaba">Kullaba</name>. The classical <term ref="Polis" xml:lang="grc" rend="italic">polis</term> had successfully defanged its civic religion, reducing it to a series of orderly, state-managed festivals designed to reinforce the status quo. From this hyper-rationalist vantage point, they could no longer intuitively comprehend the sheer thermodynamic power of the <name ref="E-Anna">E-Anna</name>'s mimetic engine. They evaluated the <name ref="Phye">Phye</name> incident as a failed cognitive test—a cheap deception that the masses were simply too stupid to see through.</p>
+
+          <p>In reality, Peisistratos's success had nothing to do with intellectual gullibility. Mimetic contagion operates sub-rationally. The Athenians did not pull out measuring tapes to verify Phye's divinity; they were swept up by the visceral, intoxicating gravity of the spectacle. The theatrical presentation of the <term ref="BDMB">BDMB</term> escorted by the martial goddess provided the exact charismatic spark required to shatter the stasis of the oligarchy. The classical historians completely misunderstood the event because they mistakenly believed that human sovereignty is ultimately founded upon rational consent, utterly blinding themselves to the primal, contagious engine of desire that <name ref="Peisistratos">Peisistratos</name> so masterfully manipulated.</p>
+        </div>
+
+        <div type="section" n="5">
+          <head>8.5 The Comparativism Allergy of <q>Classical</q> Scholars</head>
+          <p>As previously noted by <name ref="DUMEZIL-Georges">Georges Dumézil</name>, it is nowhere more difficult to have a specialist scholar drink the comparatist's elixir than in the so-called classical studies.<note place="foot">See <bibl><author ref="DUMEZIL-Georges">Georges Dumézil</author>, <title level="m" rend="italic">Archaic Roman Religion</title>, trans. Philip Krapp (<pubPlace>Baltimore</pubPlace>: <publisher>Johns Hopkins University Press</publisher>, <date when="1996">1996</date>), pp. <citedRange unit="page">3-15</citedRange>.</bibl> In his prolegomena, <name ref="DUMEZIL-Georges">Dumézil</name> routinely critiqued the ingrained hostility of classical philologists toward comparative methodologies, describing their preference for treating Greco-<name ref="Rome">Roman</name> antiquity as an immaculate, unbridgeable isolate.</note> Greece and <name ref="Rome">Rome</name> have to remain the unconquered bastions of exceptionalism and sheer originality that Western Culture always wanted them to be in order to justify its universalizing pretensions. This is unfortunate, of course, but sadly predictable. For centuries, post-<name xml:id="Enlightenment" type="event">Enlightenment</name> historiography fiercely guarded the <q>Greek Miracle</q> as an autochthonous European genesis, actively erasing the structural and ideological debts owed to the Ancient Near East.<note place="foot">For the definitive critique of this ideological construction, see <bibl><author xml:id="BERNAL-Martin">Martin Bernal</author>, <title level="m" rend="italic">Black Athena: The Afroasiatic Roots of Classical Civilization</title> (<pubPlace>New Brunswick</pubPlace>: <publisher>Rutgers University Press</publisher>, <date when="1987">1987</date>).</bibl> While Bernal's linguistic conclusions remain controversial, his historiographical unmasking of the <q><name xml:id="Proto-Indo-Aryans" type="people">Aryan</name> Model</q>—the systematic 19th-century erasure of Near Eastern and Egyptian influence on Greece—remains foundational.</note> Acknowledging that the revered democratic <term ref="Polis" xml:lang="grc" rend="italic">polis</term> and the <name ref="Roman_Senate">Roman Senate</name> were merely Mediterranean iterations of a broader, thoroughly Near Eastern and <name ref="Proto-Indo-European">Indo-European</name> dual-sovereignty engine shatters this illusion of immaculate conception. Fortunately, recent scholarship has begun to dismantle this artificial quarantine. Classicists such as <author ref="BURKERT-Walter">Walter Burkert</author> and <author ref="WEST-Martin_L">M. L. West</author> have meticulously documented the profound literary and religious debts early Greece owed to its neighbors, proving the Mediterranean was never a closed system.<note place="foot">See <bibl><author ref="WEST-Martin_L">M. L. West</author>, <title level="m" rend="italic">The East Face of Helicon: West Asiatic Elements in Greek Poetry and Myth</title> (<pubPlace>Oxford</pubPlace>: <publisher>Clarendon Press</publisher>, <date when="1997">1997</date>).</bibl> <author ref="WEST-Martin_L">West</author> decisively demonstrates that archaic Greece actively metabolized the myths, technologies, and institutional paradigms of the <name ref="Levantines">Levantine</name> and Mesopotamian spheres.</note> Accepting the structural homology between Peisistratos's Mock <name ref="Athena">Athena</name> and Sargon's <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> forces the classicist to concede that the philosophical <q>West</q> was built upon the exact same thermodynamic engine of mimetic terror and patriarchal containment that governed the supposedly <q>Despotic East.</q></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

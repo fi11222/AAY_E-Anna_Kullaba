@@ -1,0 +1,458 @@
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title level="a" xml:id="Kullaba_E-Anna19-20">Sheet 19-20 — The Troubadours and Stealth Religion — From Sargonitis to Secular Entertainment in the High Middle Ages</title>
+      </titleStmt>
+      <sourceDesc>
+        <biblStruct>
+          <monogr>
+            <title level="m" xml:id="Kullaba_E-Anna">Kullaba / E-Anna — The Paradigm of Dual Sovereignty Justification</title>
+            <author ref="REIMEN_Nicolas">Nicolas Reimen</author>
+          </monogr>
+        </biblStruct>
+      </sourceDesc>
+      <publicationStmt>
+        <p>Generated as Sheets 19 and 20 for the Dual Sovereignty Justification framework.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Synthesized from medieval historiography, literary criticism, the poetry of the troubadours, and the theoretical frameworks of Denis de Rougemont and René Girard.</p>
+        <listEvent>
+          <event xml:id="Gregorian_Reform" notBefore="1050" notAfter="1085">
+            <label>Gregorian Reform</label>
+            <desc>11th-century movement of moral and institutional reform within the Catholic Church associated with Pope Gregory VII.</desc>
+          </event>
+          <event xml:id="Albigensian_Crusade" from="1209" to="1229">
+            <label>Albigensian Crusade</label>
+            <desc>Papally sanctioned military campaign to eradicate Catharism in Languedoc.</desc>
+          </event>
+        </listEvent>
+        <list type="deity">
+          <item>
+            <name type="deity" xml:id="Virgin_Mary">Virgin Mary</name>
+          </item>
+          <item>
+            <name type="deity" xml:id="Inanna-Ishtar">Inanna-Ishtar</name>
+          </item>
+        </list>
+        <list type="term">
+          <item>
+            <term xml:id="Troubadour">Troubadours</term>
+          </item>
+          <item>
+            <term xml:id="Sargonitis">Sargonitis</term>
+          </item>
+          <item>
+            <term xml:id="Stealth_Religion">stealth religion</term>
+          </item>
+          <item>
+            <term xml:id="Bellator" rend="italic" xml:lang="la">bellatores</term>
+          </item>
+          <item>
+            <term xml:id="BDMB">BDMB</term>
+          </item>
+          <item>
+            <term xml:id="Ishtarian">Ishtarian</term>
+          </item>
+          <item>
+            <term xml:id="Hieros_Gamos" xml:lang="grc" rend="italic">hieros gamos</term>
+          </item>
+          <item>
+            <term xml:id="Porneia" xml:lang="grc" rend="italic">porneia</term>
+          </item>
+          <item>
+            <term xml:id="The_Red">the red</term>
+          </item>
+          <item>
+            <term xml:id="Fin_amor" xml:lang="pro" rend="italic">fin'amor</term>
+          </item>
+          <item>
+            <term xml:id="Midons" xml:lang="pro" rend="italic">midons</term>
+          </item>
+          <item>
+            <term xml:id="Catharism">Catharism</term>
+          </item>
+          <item>
+            <term xml:id="Secular_Entertainment">Secular Entertainment</term>
+          </item>
+          <item>
+            <term xml:id="Analogia_Entis" xml:lang="la" rend="italic">analogia entis</term>
+          </item>
+          <item>
+            <term xml:id="Univocatio_Entis" xml:lang="la" rend="italic">univocatio entis</term>
+          </item>
+          <item>
+            <term xml:id="Aswaran" xml:lang="peo" rend="italic">aswārān</term>
+          </item>
+          <item>
+            <term xml:id="Dehqan" xml:lang="peo" rend="italic">dehqān</term>
+          </item>
+          <item>
+            <term xml:id="Trobairitz" xml:lang="pro" rend="italic">trobairitz</term>
+          </item>
+        </list>
+      </sourceDesc>
+    </fileDesc>
+    <profileDesc>
+      <particDesc>
+        <listPerson>
+          <person xml:id="William_IX" type="ruler">
+            <persName>
+              <roleName type="nobility">Duke of Aquitaine</roleName>
+              <forename>William</forename>
+              <genName type="regnal">IX</genName>
+              <addName type="epithet">the Troubadour</addName>
+            </persName>
+            <birth when="1071-10-22"/>
+            <death when="1126-02-10"/>
+          </person>
+          <person xml:id="Eleanor_of_Provence" type="ruler">
+            <persName>
+              <roleName type="royal">Queen of England</roleName>
+              <forename>Eleanor</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Provence</placeName>
+              </addName>
+            </persName>
+            <birth when="1223">c. 1223</birth>
+            <death when="1291-06-24"/>
+          </person>
+          <person xml:id="Naram-Sin" type="ruler">
+            <persName>
+              <roleName type="royal">King</roleName>
+              <forename>Naram-Sin</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Akkad</placeName>
+              </addName>
+            </persName>
+            <note>Akkadian ruler (reigned c. 2254–2218 BCE).</note>
+          </person>
+          <person xml:id="Mark_Antony" type="ruler">
+            <persName>
+              <forename>Marcus</forename>
+              <surname>Antonius</surname>
+            </persName>
+            <birth when="-0083-01-14">83 BCE</birth>
+            <death when="-0030-08-01">30 BCE</death>
+          </person>
+          <person xml:id="Eleanor_of_Aquitaine" type="ruler">
+            <persName>
+              <roleName type="nobility">Duchess of Aquitaine</roleName>
+              <roleName type="royal">Queen of France and England</roleName>
+              <forename>Eleanor</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Aquitaine</placeName>
+              </addName>
+            </persName>
+            <birth when="1122">c. 1122</birth>
+            <death when="1204-04-01"/>
+          </person>
+          <person xml:id="Marie_de_Champagne" type="ruler">
+            <persName>
+              <roleName type="nobility">Countess of Champagne</roleName>
+              <forename>Marie</forename>
+              <addName type="toponymic">
+                <nameLink>de</nameLink>
+                <placeName>Champagne</placeName>
+              </addName>
+              <addName type="birth">Marie of France</addName>
+            </persName>
+            <birth when="1145"/>
+            <death when="1198-03-11"/>
+          </person>
+          <person xml:id="Chretien_de_Troyes" type="scholar">
+            <persName>
+              <forename>Chrétien</forename>
+              <addName type="toponymic">
+                <nameLink>de</nameLink>
+                <placeName>Troyes</placeName>
+              </addName>
+            </persName>
+            <birth when="1130">c. 1130</birth>
+            <death when="1191">c. 1191</death>
+          </person>
+          <person xml:id="Plato" type="scholar">
+            <persName>
+              <forename>Plato</forename>
+              <addName type="patronymic">son of Ariston</addName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName ref="Athens">Athens</placeName>
+              </addName>
+              <addName type="birth">Aristocles</addName>
+            </persName>
+            <birth notBefore="-0428" notAfter="-0427">c. 428/427 BCE</birth>
+            <death notBefore="-0348" notAfter="-0347">c. 348/347 BCE</death>
+          </person>
+          <person xml:id="Bernard_of_Clairvaux" type="prophet">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="ecclesiastical">Abbot</roleName>
+              <forename>Bernard</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Clairvaux</placeName>
+              </addName>
+            </persName>
+            <birth when="1090"/>
+            <death when="1153-08-20"/>
+          </person>
+          <person xml:id="ROUGEMONT-Denis_de" type="scholar">
+            <persName>
+              <forename>Denis</forename>
+              <nameLink>de</nameLink>
+              <surname>Rougemont</surname>
+            </persName>
+            <birth when="1906-09-08"/>
+            <death when="1985-12-06"/>
+          </person>
+          <person xml:id="Garsenda_of_Forcalquier" type="ruler">
+            <persName>
+              <roleName type="nobility">Countess of Forcalquier</roleName>
+              <forename>Garsenda</forename>
+              <nameLink>de</nameLink>
+              <surname>Sabran</surname>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Forcalquier</placeName>
+              </addName>
+            </persName>
+            <birth when="1180">c. 1180</birth>
+            <death when="1242">c. 1242</death>
+          </person>
+          <person xml:id="DUNS_SCOTUS-John" type="scholar">
+            <persName>
+              <forename>John</forename>
+              <surname>Duns</surname>
+              <addName type="toponymic">Scotus</addName>
+              <addName type="epithet" xml:lang="la">Doctor Subtilis</addName>
+            </persName>
+            <birth notBefore="1265" notAfter="1266">c. 1265/1266</birth>
+            <death when="1308-11-08"/>
+          </person>
+          <person xml:id="Thomas_Aquinas" type="scholar">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <forename>Thomas</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Aquino</placeName>
+              </addName>
+              <addName type="epithet" xml:lang="la">Doctor Angelicus</addName>
+            </persName>
+            <birth when="1225"/>
+            <death when="1274-03-07"/>
+          </person>
+          <person xml:id="MILBANK-John" type="scholar">
+            <persName>
+              <forename>John</forename>
+              <surname>Milbank</surname>
+              <addName type="full">Alasdair John Milbank</addName>
+            </persName>
+            <birth when="1952-10-23"/>
+          </person>
+          <person xml:id="Ramon_Berenguer_V" type="ruler">
+            <persName>
+              <roleName type="nobility">Count of Provence</roleName>
+              <forename type="first">Ramon</forename>
+              <forename type="middle">Berenguer</forename>
+              <genName type="regnal">V</genName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Provence</placeName>
+              </addName>
+            </persName>
+            <birth when="1198"/>
+            <death when="1245-08-19"/>
+          </person>
+          <person xml:id="Margaret_of_Provence" type="ruler">
+            <persName>
+              <roleName type="royal">Queen of France</roleName>
+              <forename>Margaret</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Provence</placeName>
+              </addName>
+            </persName>
+            <birth when="1221"/>
+            <death when="1295-12-20"/>
+          </person>
+          <person xml:id="Louis_IX" type="ruler">
+            <persName>
+              <roleName type="honorific">Saint</roleName>
+              <roleName type="royal">King of France</roleName>
+              <forename>Louis</forename>
+              <genName type="regnal">IX</genName>
+              <addName type="epithet">Saint Louis</addName>
+            </persName>
+            <birth when="1214-04-25"/>
+            <death when="1270-08-25"/>
+          </person>
+          <person xml:id="Henry_III" type="ruler">
+            <persName>
+              <roleName type="royal">King of England</roleName>
+              <forename>Henry</forename>
+              <genName type="regnal">III</genName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Winchester</placeName>
+              </addName>
+            </persName>
+            <birth when="1207-10-01"/>
+            <death when="1272-11-16"/>
+          </person>
+          <person xml:id="Sanchia_of_Provence" type="ruler">
+            <persName>
+              <roleName type="royal">Queen of the Romans</roleName>
+              <forename>Sanchia</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Provence</placeName>
+              </addName>
+            </persName>
+            <birth when="1225">c. 1225</birth>
+            <death when="1261-11-09"/>
+          </person>
+          <person xml:id="Richard_of_Cornwall" type="ruler">
+            <persName>
+              <roleName type="nobility">Earl of Cornwall</roleName>
+              <roleName type="royal">King of Germany</roleName>
+              <forename>Richard</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Cornwall</placeName>
+              </addName>
+            </persName>
+            <birth when="1209-01-05"/>
+            <death when="1272-04-02"/>
+          </person>
+          <person xml:id="Alfonso_X" type="ruler">
+            <persName>
+              <roleName type="royal">King of Castile</roleName>
+              <forename>Alfonso</forename>
+              <genName type="regnal">X</genName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Castile</placeName>
+              </addName>
+              <addName type="epithet" xml:lang="es">el Sabio</addName>
+            </persName>
+            <birth when="1221-11-23"/>
+            <death when="1284-04-04"/>
+          </person>
+          <person xml:id="Beatrice_of_Provence" type="ruler">
+            <persName>
+              <roleName type="nobility">Countess of Provence</roleName>
+              <roleName type="royal">Queen of Sicily</roleName>
+              <forename>Beatrice</forename>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Provence</placeName>
+              </addName>
+            </persName>
+            <birth when="1229">c. 1229</birth>
+            <death when="1267-09-23"/>
+          </person>
+          <person xml:id="Charles_I_of_Anjou" type="ruler">
+            <persName>
+              <roleName type="royal">King of Sicily</roleName>
+              <forename>Charles</forename>
+              <genName type="regnal">I</genName>
+              <addName type="toponymic">
+                <nameLink>of</nameLink>
+                <placeName>Anjou</placeName>
+              </addName>
+            </persName>
+            <birth when="1227-03-21"/>
+            <death when="1285-01-07"/>
+          </person>
+        </listPerson>
+        <listOrg>
+          <org xml:id="Proto-Indo-European" type="people">
+            <orgName>Proto-Indo-European</orgName>
+            <desc>Reconstructed prehistoric ethnolinguistic community speaking Proto-Indo-European.</desc>
+          </org>
+          <org xml:id="Papacy" type="institution">
+            <orgName>The Papacy</orgName>
+            <desc>Central ecclesiastical authority of the Roman Catholic Church under the Bishop of Rome.</desc>
+          </org>
+          <org xml:id="Occitan" type="people">
+            <orgName>Occitan</orgName>
+            <desc>Ethnolinguistic community and Romance language of southern France (the Languedoc/Midi).</desc>
+          </org>
+          <org xml:id="Cathars" type="sect">
+            <orgName>Cathars</orgName>
+            <desc>Dualist Christian movement flourishing in 12th–13th century Languedoc and northern Italy.</desc>
+          </org>
+        </listOrg>
+      </particDesc>
+      <settingDesc>
+        <listPlace>
+          <place xml:id="Kullaba" type="precinct">
+            <placeName>Kullaba</placeName>
+            <desc>Sacred temple precinct of Anu in Uruk; used analytically for the legalist/priestly pole of sovereignty.</desc>
+          </place>
+          <place xml:id="E-Anna" type="precinct">
+            <placeName>E-Anna</placeName>
+            <desc>Sacred temple precinct of Inanna-Ishtar in Uruk; used analytically for the charismatic/martial-erotic pole of sovereignty.</desc>
+          </place>
+          <place xml:id="Sassanid_Empire" type="empire">
+            <placeName>Sassanid Empire</placeName>
+            <desc>Last pre-Islamic Persian empire (224–651 CE).</desc>
+          </place>
+          <place xml:id="Holy_Roman_Empire" type="empire">
+            <placeName>Holy Roman Empire</placeName>
+            <desc>Central European imperial polity from 800/962 to 1806.</desc>
+          </place>
+        </listPlace>
+      </settingDesc>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="sheet" n="19-20" xml:id="Sheet_19_20_Troubadours_and_Stealth_Religion">
+        <head>19-20. The <term ref="Troubadour">Troubadours</term>: <term xml:id="Sargonitis">Sargonitis</term>, Courtly Love, and the Invention of <term xml:id="Stealth_Religion">Stealth Religion</term></head>
+
+        <div type="section" n="1">
+          <head>19.1 <name ref="William_IX">William IX</name> and the Outbreak of <term ref="Sargonitis">Sargonitis</term></head>
+          <p>By the late 11th century, the Catholic Church (the Western <name ref="Kullaba">Kullaba</name>) had initiated the <name type="event" xml:id="Gregorian_Reform">Gregorian Reform</name>, an aggressive attempt to impose strict paternal-legalist order, eradicate clerical marriage, and firmly subjugate the violence of the feudal <term rend="italic" xml:lang="la" ref="Bellator">bellatores</term> to ecclesiastical authority. It was in this environment of tightening religious regulation that a spectacular, overt flare-up of the ancient <name ref="E-Anna">E-Anna</name> engine occurred in southern France. Its most famous catalyst was <name ref="William_IX">William IX</name>, Duke of Aquitaine (1071–1126), the first historically attested <term ref="Troubadour">troubadour</term>.<note place="foot">For the historical context of <name ref="William_IX">William IX</name> and the emergence of <term ref="Troubadour">troubadour</term> lyric in the politically fragmented environment of the Midi, alongside the encroaching pressures of ecclesiastical reform, see <bibl><author xml:id="PATERSON-Linda_M">Linda M. Paterson</author>, <title level="m" rend="italic">The World of the Troubadours: Medieval Occitan Society, c. 1100-c. 1300</title> (<pubPlace>Cambridge</pubPlace>: <publisher>Cambridge University Press</publisher>, <date when="1993">1993</date>), pp. <citedRange unit="page">1-15</citedRange></bibl>.</note></p>
+
+          <p><name ref="William_IX">William IX</name> represents a virulent, localized outbreak of what we might term <q><term ref="Sargonitis">Sargonitis</term></q>—the irrepressible urge of the <term ref="BDMB">BDMB</term> warlord to explicitly and publicly ground his sovereignty in raw martial-erotic conquest, defiantly bypassing the <name ref="Kullaba">Kullaba</name>. William’s poetry is shockingly carnal, openly boasting of his sexual exploits and mocking the Church's moral constraints.<note place="foot">See <bibl><author ref="PATERSON-Linda_M">Linda M. Paterson</author>, <title level="m" rend="italic">The World of the Troubadours</title>, pp. <citedRange unit="page">28-32</citedRange></bibl>. Paterson discusses William IX's scandalous behavior, his excommunications, and his poetry, which oscillates between refined <name ref="Proto-Indo-European" type="blocker">proto</name>-courtliness and boastful obscenity.</note> He famously painted an image of his mistress on his shield so he could bear her in battle, a perfect, literal reincarnation of the <term ref="Ishtarian">Ishtarian</term> <term xml:lang="grc" rend="italic" ref="Hieros_Gamos">hieros gamos</term> paradigm. For William, the Lady was not a chaste spiritual ideal; she was conquered territory, a visceral manifestation of overt <term xml:lang="grc" rend="italic" ref="Porneia">porneia</term> granting him the charismatic swagger needed to lead his warband. This was the <name ref="E-Anna">E-Anna</name> operating in <term ref="The_Red">the red</term> once again, for a brief moment.</p>
+        </div>
+
+        <div type="section" n="2">
+          <head>19.2 The <name xml:id="Eleanor_of_Provence" type="ruler">Eleanor</name> Synthesis: Taming the <name ref="E-Anna">E-Anna</name></head>
+          <p>However, as history has repeatedly demonstrated (from <name ref="Naram-Sin">Naram-Sin</name> to <name ref="Mark_Antony">Mark Antony</name>), an overt, unalloyed <q>red</q> state is thermodynamically unsustainable, especially when surrounded by a massive, hostile <name ref="Kullaba">Kullaba</name> apparatus like the medieval <name ref="Papacy">Papacy</name>. The raw <term ref="Sargonitis">Sargonitis</term> of <name ref="William_IX">William IX</name> required immediate structural containment. This synthesis was catalyzed in the subsequent generation by his granddaughter, <name ref="Eleanor_of_Aquitaine">Eleanor of Aquitaine</name>, and her daughter, <name type="ruler" xml:id="Marie_de_Champagne">Marie de Champagne</name>.<note place="foot">For the pivotal role of <name ref="Eleanor_of_Provence">Eleanor</name> and Marie in institutionalizing and refining the courtly love ethos across Northern European courts, transitioning it from raw <name xml:id="Occitan" type="people">Occitan</name> lyric into the sophisticated romances of <name xml:id="Chretien_de_Troyes" type="source">Chrétien de Troyes</name>, see <bibl><author xml:id="JAEGER-C_Stephen">C. Stephen Jaeger</author>, <title level="m" rend="italic">The Origins of Courtliness: Civilizing Trends and the Formation of Courtly Ideals, 939-1210</title> (<pubPlace>Philadelphia</pubPlace>: <publisher>University of Pennsylvania Press</publisher>, <date when="1985">1985</date>), pp. <citedRange unit="page">211-235</citedRange></bibl>.</note></p>
+
+          <p>Under their patronage, the raw, carnal lust of the early <term ref="Troubadour">troubadours</term> was systematically refined and sublimated into <term xml:lang="pro" rend="italic" ref="Fin_amor">fin'amor</term>.<note place="foot">The <name ref="Occitan">Occitan</name> term <term rend="italic" xml:lang="pro" ref="Fin_amor">fin'amor</term> translates literally as <q>refined love</q> or <q>pure love,</q> distinguishing it conceptually from <hi rend="italic" xml:lang="pro">fals'amor</hi> (false, purely carnal love), and signaling the deliberate ideological sublimation of raw <hi rend="italic" xml:lang="grc">eros</hi> into a spiritually and socially elevating aristocratic ethos.</note> The sexually available woman of William's poetry was elevated into the <term xml:lang="pro" rend="italic" ref="Midons">midons</term><note place="foot">The term <term rend="italic" xml:lang="pro" ref="Midons">midons</term> is a grammatical anomaly in Old <name ref="Occitan">Occitan</name>. Derived from the Latin <hi rend="italic" xml:lang="la">meus dominus</hi> (<q>my lord</q>), it is a masculine noun applied to a female object of devotion, explicitly mapping the hierarchical, political subjugation of the feudal vassal onto the erotic submission of the lover.</note> (my lord)—a <name ref="Plato">Platonic</name>, inaccessible ideal. This ideological operation masterfully blended the <name ref="E-Anna">E-Anna</name>'s charismatic allure with the <term ref="Kullaba">Kullaba</term>'s demand for chastity, heavily utilizing Marian overtones to sanitize the idolatry.<note place="foot">For the complex interplay and mutual borrowing between the secular veneration of the <term rend="italic" xml:lang="pro" ref="Midons">midons</term> and the escalating monastic theology surrounding the <name xml:id="Virgin_Mary" type="deity">Virgin Mary</name>, particularly championed by figures like <name type="prophet" xml:id="Bernard_of_Clairvaux">Bernard of Clairvaux</name>, see <bibl><author xml:id="PELIKAN-Jaroslav">Jaroslav Pelikan</author>, <title level="m" rend="italic">Mary Through the Centuries: Her Place in the History of Culture</title> (<pubPlace>New Haven</pubPlace>: <publisher>Yale University Press</publisher>, <date when="1996">1996</date>), pp. <citedRange unit="page">137-152</citedRange></bibl>.</note> The violent, rape-prone energy of the knight was redirected into a posture of perpetual, unconsummated, subservient devotion to the Lady. The <name ref="E-Anna">E-Anna</name> engine was still running—generating immense mimetic devotion and martial prestige for the aristocratic caste—but the fist had been safely placed back inside a velvet, Christian-looking glove.</p>
+        </div>
+
+        <div type="section" n="3">
+          <head>20.1 <term xml:id="Catharism">Catharism</term>, Rougemont, and the Birth of <term ref="Stealth_Religion">Stealth Religion</term></head>
+          <p>This sublimation of the <name ref="E-Anna">E-Anna</name> reached its most complex psychological phase in the late 12th and early 13th centuries, against the backdrop of the <term ref="Catharism">Cathar</term> heresy in Languedoc. In his seminal work <title level="m" rend="italic">Love in the Western World</title>, <name type="scholar" xml:id="ROUGEMONT-Denis_de">Denis de Rougemont</name> identified profound structural affinities between the refined poetry of the <term ref="Troubadour">troubadours</term> and the dualistic, flesh-rejecting theology of the <name xml:id="Cathars" type="people">Cathars</name>.<note place="foot"><bibl><author ref="ROUGEMONT-Denis_de">Denis de Rougemont</author>, <title level="m" rend="italic">Love in the Western World</title>, trans. Montgomery Belgion (<pubPlace>New York</pubPlace>: <publisher>Pantheon Books</publisher>, <date when="1956">1956</date>), pp. <citedRange unit="page">77-110</citedRange></bibl>. <name ref="ROUGEMONT-Denis_de">Rougemont</name> famously argued that the <q>Lady</q> of the <term ref="Troubadour">troubadours</term> was a coded representation of the Cathar Church of Love, and that courtly love was a fundamentally heretical death-drive.</note> While historians have hotly debated whether the <term ref="Troubadour">troubadours</term> were literal crypto-heretics, the dual sovereignty framework renders a literal conspiracy theory unnecessary. What emerged under the patronage of figures like <name ref="Garsenda_of_Forcalquier">Garsenda of Forcalquier</name>—especially after the <name type="event" xml:id="Albigensian_Crusade">Albigensian Crusade</name> brutally crushed overt religious heterodoxy—was something much more sophisticated: the invention of <q><term ref="Stealth_Religion">stealth religion</term></q>.</p>
+
+          <p><term ref="Stealth_Religion">Stealth religion</term> is a psychological, semi-conscious trick. It allows the individual to safely claim the civic and social identity of a <q>good, orthodox Christian</q> (submitting to the <name ref="Kullaba">Kullaba</name>) while simultaneously indulging in the transgressive, mimetic theology of the <name ref="E-Anna">E-Anna</name>. The knight or poet worships an inaccessible idol-lady with the exact same ecstatic, all-consuming devotion previously reserved for <name ref="Inanna-Ishtar" xml:lang="sux">Ishtar</name> (or the <term ref="Catharism">Cathar</term> <q>Church of Love</q>), but because the idol is conceptually severed from official state theology, the Inquisition cannot easily prosecute it. The aristocracy absorbed the rebellious, elitist spirit of the <term ref="Catharism">Cathar</term> episode, but deployed it as an internalized, psychological aesthetic rather than a rival Church.</p>
+        </div>
+
+        <div type="section" n="4">
+          <head>20.2 The <q><term xml:id="Secular_Entertainment">Secular Entertainment</term></q> Loophole — Virtualizing the <name ref="E-Anna">E-Anna</name></head>
+          <p>The key to successfully operating this <term ref="Stealth_Religion">stealth religion</term> is the framing device. The medieval aristocracy achieved this massive cognitive dissonance by cordoning off their <name ref="E-Anna">E-Anna</name> worship under the newly minted category of <term ref="Secular_Entertainment">secular entertainment</term> and <q>lyrical poetry.</q> By insisting that the passionate, idolizing, and often adulterous devotion to the Lady was merely a game of the courts, a literary fiction, or a performance of innocent-looking <term rend="italic" xml:lang="pro" ref="Fin_amor">fin'amor</term>, the <term rend="italic" xml:lang="la" ref="Bellator">bellatores</term> created a massive juridical loophole.</p>
+
+          <p>The Catholic <name ref="Kullaba">Kullaba</name>, which excelled at identifying and crushing overt rival cults (like the <name ref="Cathars">Cathars</name>), was poorly equipped to prosecute <q>fiction.</q> This brilliant liminal adaptation allowed the martial caste to retain their autonomous, charismatic <name ref="E-Anna">E-Anna</name> ideology—the very engine that made them feel like demigods—while remaining integrated within the Catholic political structure. This concept of <q><term ref="Secular_Entertainment">secular entertainment</term></q> as a Trojan horse for covert <name ref="E-Anna">E-Anna</name> idolatry is a momentous historical innovation. It is a psychological technology promised to a spectacularly bright future in Western culture, eventually mutating into the modern cults of celebrity, romantic cinema, and pop-culture fandom, where the masses <q>safely</q> worship BDMBs and <term ref="Ishtarian">Ishtarian</term> avatars under the unassailable alibi of <q>just consuming media.</q></p>
+
+          <p>With the three Orders (Sheet 18) and the <term ref="Stealth_Religion">stealth religion</term> of <term rend="italic" xml:lang="pro" ref="Fin_amor">fin'amor</term>, Medieval Western Christianity comes very close to emulating <name ref="Sassanid_Empire">Sassanid Persia</name> (Sheet 13). By this point, Western Christianity has come as close as it could to an overt <name ref="E-Anna">E-Anna</name>, while it is also developing quasi-gnostic theology (<name xml:id="DUNS_SCOTUS-John" type="prophet">Duns Scotus</name><note place="foot">The Franciscan theologian John <name ref="DUNS_SCOTUS-John">Duns Scotus</name> radically departed from the <name xml:id="Thomas_Aquinas" type="prophet">Thomistic</name> tradition of the <term xml:id="Analogia_Entis" xml:lang="la" rend="italic">analogia entis</term> (analogy of being) by asserting the <q>univocity of being</q> (<term xml:id="Univocatio_Entis" xml:lang="la" rend="italic">univocatio entis</term>)—the proposition that the concept of <q>being</q> possesses the exact same fundamental meaning whether applied to God or to created entities. Scholars associated with the Radical Orthodoxy movement, such as <name type="scholar" xml:id="MILBANK-John">John Milbank</name>, have argued that this conceptual flattening inadvertently resuscitated a form of intellectual gnosis within Christian theology. By encapsulating God and creation within a single overarching metaphysical category, Scotus circumvented the transcendent apophatic mystery of the divine, implying that human rational faculties could directly and conceptually grasp God's essence. This reduction dismantled the participatory ontology of the earlier medieval synthesis, paving the way for nominalism, modern secularism, and an essentially gnostic confidence in human reason's capacity to master reality. See <bibl><author ref="MILBANK-John">John Milbank</author>, <title level="m" rend="italic">Theology and Social Theory: Beyond Secular Reason</title> (<pubPlace>Oxford</pubPlace>: <publisher>Blackwell</publisher>, <date when="1990">1990</date>), pp. <citedRange unit="page">302-306</citedRange></bibl>.</note>) and the ever more pharisaic Canon Law. It is clearly ripe for reform.</p>
+
+          <p>It is noteworthy that the resemblance between the <name ref="Sassanid_Empire">Sassanian</name> period in Iran and medieval Europe is not only religious. <name ref="Sassanid_Empire">Sassanian</name> Iran also had its military gentry class of heavy cavalrymen who formed the backbone of the Royal army and lived in fortified manors. These elite mounted warriors, the <term xml:lang="peo" rend="italic" xml:id="Aswaran">aswārān</term>, drawn primarily from the <term xml:lang="peo" rend="italic" xml:id="Dehqan">dehqān</term> class of landed nobility, structurally mirrored the feudal <term xml:lang="la" rend="italic" ref="Bellator">bellatores</term>. This deep sociological parallel created a nearly identical martial ecosystem, pulling the West towards similar ideological patterns to integrate a powerful, localized warrior elite into the broader religious and political order.<note place="foot">For detailed historical scholarship on the Sassanian military gentry, their role as the heavily armored cavalry backbone of the army, and their socioeconomic foundation in rural fortified manors, see <bibl><author xml:id="FARROKH-Kaveh">Kaveh Farrokh</author>, <title level="m" rend="italic">Sassanian Elite Cavalry AD 224-642</title> (<pubPlace>Oxford</pubPlace>: <publisher>Osprey Publishing</publisher>, <date when="2005">2005</date>)</bibl>; and <bibl><author ref="DARYAEE-Touraj">Touraj Daryaee</author>, <title level="m" rend="italic">Sasanian Persia: The Rise and Fall of an Empire</title> (<pubPlace>London</pubPlace>: <publisher>I.B. Tauris</publisher>, <date when="2009">2009</date>), pp. <citedRange unit="page">45-51</citedRange></bibl>.</note></p>
+        </div>
+
+        <div type="section" n="5">
+          <head>20.3 The <q>House of <name ref="Garsenda_of_Forcalquier">Garsenda</name></q></head>
+          <p>The staggering sociopolitical efficacy of this new, sublimated <name ref="E-Anna">E-Anna</name> engine is empirically verifiable in the dynastic trajectory of its primary operators. A striking illustration of this phenomenon was highlighted by <author xml:id="BAKER-Matt">Matt Baker</author>, the host of the <title level="m" rend="italic">UsefulCharts</title> educational platform.<note place="foot">See <bibl><author ref="BAKER-Matt">Matt Baker</author>, <title level="a">The Most Powerful Matrilineal Dynasty in History</title>, <title level="m" rend="italic">UsefulCharts</title> (<publisher>YouTube</publisher>, <date when="2020">2020</date>), <ref target="https://www.youtube.com/watch?v=sl4WtajjMks">https://www.youtube.com/watch?v=sl4WtajjMks</ref>.</bibl></note> <author ref="BAKER-Matt">Baker</author> traced a massive, highly influential <q>Matrilineal Dynasty</q> directly back to <name ref="Garsenda_of_Forcalquier">Garsenda of Forcalquier</name>—the aforementioned patroness of the <term ref="Troubadour">troubadours</term> (and a <term xml:lang="pro" rend="italic" xml:id="Trobairitz">trobairitz</term> herself) who was deeply embedded in the <q><term ref="Stealth_Religion">stealth religion</term></q> culture of the South of France.</p>
+
+          <p>Reinforcing this genealogical finding is the remarkable fate of Garsenda's four granddaughters (the daughters of her son, <name type="ruler" xml:id="Ramon_Berenguer_V">Ramon Berenguer V of Provence</name>). Despite not possessing overwhelmingly vast territorial dowries, all four sisters married into the highest echelons of European royalty: <name type="ruler" xml:id="Margaret_of_Provence">Margaret</name> married <name type="ruler" xml:id="Louis_IX">Louis IX of France</name>; <name ref="Eleanor_of_Provence">Eleanor</name> married <name type="ruler" xml:id="Henry_III">Henry III of England</name>; <name type="ruler" xml:id="Sanchia_of_Provence">Sanchia</name> married <name type="ruler" xml:id="Richard_of_Cornwall">Richard of Cornwall</name> (King of Germany, who contested the <name ref="Holy_Roman_Empire">Holy Roman Empire</name> with <name type="ruler" xml:id="Alfonso_X">Alfonso X of Castile</name>); and <name type="ruler" xml:id="Beatrice_of_Provence">Beatrice</name> married <name type="ruler" xml:id="Charles_I_of_Anjou">Charles I of Anjou</name> (King of Sicily).<note place="foot">For a detailed historical account of the spectacular marital alliances of the four daughters of <name ref="Ramon_Berenguer_V">Ramon Berenguer V</name> and <name ref="Beatrice_of_Provence">Beatrice</name> of Savoy (Garsenda's daughter-in-law), and the subsequent political influence they wielded across thirteenth-century Europe, see <bibl><author xml:id="HOWELL-Margaret">Margaret Howell</author>, <title level="m" rend="italic">Eleanor of Provence: Queenship in Thirteenth-Century England</title> (<pubPlace>Oxford</pubPlace>: <publisher>Blackwell</publisher>, <date when="1998">1998</date>), pp. <citedRange unit="page">1-13</citedRange></bibl>.</note> Within the dual sovereignty framework, this spectacular dynastic success is not a mere coincidence; it is the direct consequence of the enormous <term ref="Ishtarian">Ishtarian</term> prestige generated by the literary activity of their grandmother and the cultural phenomenon of <term rend="italic" xml:lang="pro" ref="Fin_amor">fin'amor</term>. <name ref="Garsenda_of_Forcalquier">Garsenda</name> and her descendants effectively monopolized the <q>stealth <name ref="E-Anna">E-Anna</name></q> charismatic capital of the era. The most powerful monarchs in Europe (the ultimate BDMBs) inherently recognized that aligning their dynasties with the <q>House of <name ref="Garsenda_of_Forcalquier">Garsenda</name></q> provided access to the premier source of sublimated martial-erotic legitimacy available in the High Middle Ages. This mechanism explains how the <q><term ref="Secular_Entertainment">secular entertainment</term></q> loophole and its associated covert-in-plain-sight <name ref="E-Anna">E-Anna</name> engine spread like wildfire through the European nobility.</p>
+        </div>
+      </div>
+    </body></text></TEI>
